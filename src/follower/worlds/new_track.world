@@ -1,0 +1,270 @@
+<?xml version="1.0"?>
+<sdf version="1.6">
+  <world name="default">
+
+    <include>
+      <uri>model://ground_plane</uri>
+    </include>
+
+    <include>
+      <uri>model://sun</uri>
+    </include>
+
+    <scene>
+      <shadows>false</shadows>
+    </scene>
+
+    <gui fullscreen='0'>
+      <camera name='user_camera'>
+        <pose frame=''>0.319654 -0.235002 9.29441 0 1.5138 0.009599</pose>
+        <view_controller>orbit</view_controller>
+        <projection_type>perspective</projection_type>
+      </camera>
+    </gui>
+
+    <physics type="ode">
+      <real_time_update_rate>1000.0</real_time_update_rate>
+      <max_step_size>0.001</max_step_size>
+      <real_time_factor>5</real_time_factor>
+      <ode>
+        <solver>
+          <type>quick</type>
+          <iters>150</iters>
+          <precon_iters>0</precon_iters>
+          <sor>1.400000</sor>
+          <use_dynamic_moi_rescaling>1</use_dynamic_moi_rescaling>
+        </solver>
+        <constraints>
+          <cfm>0.00001</cfm>
+          <erp>0.2</erp>
+          <contact_max_correcting_vel>2000.000000</contact_max_correcting_vel>
+          <contact_surface_layer>0.01000</contact_surface_layer>
+        </constraints>
+      </ode>
+    </physics>
+
+    <model name="Track2">
+      <static>1</static>
+      <include>
+        <pose>0 0 0.002 0.0 0.0 0.0</pose>
+        <uri>model://track2</uri>
+      </include>
+    </model>
+     
+    <include>
+      <pose>-1.289 0.53 0.008445 0 0 -1.57</pose>
+      <uri>model://custom_turtlebot</uri>
+    </include>
+
+    <!-- Obstacles: 2 hexagons, 2 cubes, 2 spheres (radius ~0.16 m) -->
+
+    <!-- Hexagon 1: extruded polyline (height 0.108 m, R≈0.072 m) -->
+    <model name="obstacle_hex1">
+      <static>1</static>
+      <pose>-0.514 0.136 0 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <polyline>
+              <height>0.22</height>
+              <point>0.0288 0.0</point>
+              <point>0.0144 0.0249416</point>
+              <point>-0.0144 0.0249416</point>
+              <point>-0.0288 0.0</point>
+              <point>-0.0144 -0.0249416</point>
+              <point>0.0144 -0.0249416</point>
+            </polyline>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <polyline>
+              <height>0.22</height>
+              <point>0.0288 0.0</point>
+              <point>0.0144 0.0249416</point>
+              <point>-0.0144 0.0249416</point>
+              <point>-0.0288 0.0</point>
+              <point>-0.0144 -0.0249416</point>
+              <point>0.0144 -0.0249416</point>
+            </polyline>
+          </geometry>
+          <material>
+            <ambient>0.8 0.2 0.2 1</ambient>
+            <diffuse>0.8 0.2 0.2 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- Hexagon 2: (height 0.108 m, R≈0.072 m) -->
+    <model name="obstacle_hex2">
+      <static>1</static>
+      <pose>1.06 -0.4 0 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <polyline>
+              <height>0.22</height>
+              <point>0.0288 0.0</point>
+              <point>0.0144 0.0249416</point>
+              <point>-0.0144 0.0249416</point>
+              <point>-0.0288 0.0</point>
+              <point>-0.0144 -0.0249416</point>
+              <point>0.0144 -0.0249416</point>
+            </polyline>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <polyline>
+              <height>0.22</height>
+              <point>0.0288 0.0</point>
+              <point>0.0144 0.0249416</point>
+              <point>-0.0144 0.0249416</point>
+              <point>-0.0288 0.0</point>
+              <point>-0.0144 -0.0249416</point>
+              <point>0.0144 -0.0249416</point>
+            </polyline>
+          </geometry>
+          <material>
+            <ambient>0.2 0.2 0.8 1</ambient>
+            <diffuse>0.2 0.2 0.8 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- Cube 1: 0.144 x 0.144 x 0.108 (scaled 0.6) -->
+    <model name="obstacle_cube1">
+      <static>1</static>
+      <pose>0.208 -0.444 0.12 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>0.0576 0.0576 0.24</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.0576 0.0576 0.24</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.2 0.8 0.2 1</ambient>
+            <diffuse>0.2 0.8 0.2 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- Cube 2: 0.144 x 0.144 x 0.108 (scaled 0.6) -->
+    <model name="obstacle_cube2">
+      <static>1</static>
+      <pose>1.212 0.458 0.12 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>0.0576 0.0576 0.24</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.0576 0.0576 0.24</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.8 0.8 0.2 1</ambient>
+            <diffuse>0.8 0.8 0.2 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- Sphere 1: radius 0.072 m (scaled 0.6) -->
+    <model name="obstacle_sphere1">
+      <static>1</static>
+      <pose>-0.543 -0.595 0.12 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <cylinder>
+              <radius>0.0288</radius>
+              <length>0.24</length>
+            </cylinder>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <cylinder>
+              <radius>0.0288</radius>
+              <length>0.24</length>
+            </cylinder>
+          </geometry>
+          <material>
+            <ambient>0.8 0.2 0.8 1</ambient>
+            <diffuse>0.8 0.2 0.8 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- Sphere 2: radius 0.072 m (scaled 0.6) -->
+    <model name="obstacle_sphere2">
+      <static>1</static>
+      <pose>0.274 0.148 0.12 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <cylinder>
+              <radius>0.0288</radius>
+              <length>0.24</length>
+            </cylinder>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <cylinder>
+              <radius>0.0288</radius>
+              <length>0.24</length>
+            </cylinder>
+          </geometry>
+          <material>
+            <ambient>0.2 0.8 0.8 1</ambient>
+            <diffuse>0.2 0.8 0.8 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- Gate 1: Blue gate positioned on the track -->
+    <include>
+      <pose>0.5 0.0 0.0 0 0 0</pose>
+      <uri>model://gate1</uri>
+    </include>
+
+    <!-- Gate 2: Red gate positioned on the track -->
+    <include>
+      <pose>-0.5 0.0 0.0 0 0 0</pose>
+      <uri>model://gate2</uri>
+    </include>
+
+    <!-- Gate 3: Green gate positioned on the track -->
+    <include>
+      <pose>0.0 0.5 0.0 0 0 1.57</pose>
+      <uri>model://gate3</uri>
+    </include>
+
+    <!-- Screen: Display screen positioned near the track -->
+    <include>
+      <pose>1.0 1.0 0.0 0 0 0</pose>
+      <uri>model://screen</uri>
+    </include>
+
+  </world>
+</sdf>

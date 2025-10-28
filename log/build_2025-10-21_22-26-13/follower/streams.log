@@ -1,0 +1,25 @@
+[1.463s] Invoking command in '/home/polaris0x45/ros2_ws/src/follower': PYTHONPATH=/home/polaris0x45/ros2_ws/build/follower/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/polaris0x45/ros2_ws/install/follower/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/follower build --build-base /home/polaris0x45/ros2_ws/build/follower/build install --record /home/polaris0x45/ros2_ws/build/follower/install.log --install-scripts $base/lib/follower --single-version-externally-managed install_data
+[1.948s] /usr/lib/python3/dist-packages/setuptools/dist.py:723: UserWarning: Usage of dash-separated 'script-dir' will not be supported in future versions. Please use the underscore name 'script_dir' instead
+[1.948s]   warnings.warn(
+[1.967s] running egg_info
+[1.968s] writing ../../build/follower/follower.egg-info/PKG-INFO
+[1.969s] writing dependency_links to ../../build/follower/follower.egg-info/dependency_links.txt
+[1.969s] writing entry points to ../../build/follower/follower.egg-info/entry_points.txt
+[1.969s] writing requirements to ../../build/follower/follower.egg-info/requires.txt
+[1.970s] writing top-level names to ../../build/follower/follower.egg-info/top_level.txt
+[1.975s] reading manifest file '../../build/follower/follower.egg-info/SOURCES.txt'
+[1.975s] adding license file 'NOTICE'
+[1.977s] writing manifest file '../../build/follower/follower.egg-info/SOURCES.txt'
+[1.978s] running build
+[1.978s] running build_py
+[1.978s] running install
+[1.979s] running install_lib
+[1.982s] running install_data
+[1.984s] running install_egg_info
+[1.988s] removing '/home/polaris0x45/ros2_ws/install/follower/lib/python3.10/site-packages/follower-0.0.0-py3.10.egg-info' (and everything under it)
+[1.989s] Copying ../../build/follower/follower.egg-info to /home/polaris0x45/ros2_ws/install/follower/lib/python3.10/site-packages/follower-0.0.0-py3.10.egg-info
+[1.993s] running install_scripts
+[2.041s] Installing follower_node script to /home/polaris0x45/ros2_ws/install/follower/lib/follower
+[2.041s] Installing tester script to /home/polaris0x45/ros2_ws/install/follower/lib/follower
+[2.042s] writing list of installed files to '/home/polaris0x45/ros2_ws/build/follower/install.log'
+[2.127s] Invoked command in '/home/polaris0x45/ros2_ws/src/follower' returned '0': PYTHONPATH=/home/polaris0x45/ros2_ws/build/follower/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/polaris0x45/ros2_ws/install/follower/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/follower build --build-base /home/polaris0x45/ros2_ws/build/follower/build install --record /home/polaris0x45/ros2_ws/build/follower/install.log --install-scripts $base/lib/follower --single-version-externally-managed install_data

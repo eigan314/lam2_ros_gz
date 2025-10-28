@@ -1,0 +1,62 @@
+[0.000000] (-) TimerEvent: {}
+[0.001803] (-) JobUnselected: {'identifier': 'mobile_base'}
+[0.002340] (-) JobUnselected: {'identifier': 'mobile_manipulator'}
+[0.002497] (-) JobUnselected: {'identifier': 'robotic_arm'}
+[0.002630] (follower) JobQueued: {'identifier': 'follower', 'dependencies': OrderedDict()}
+[0.002757] (follower) JobStarted: {'identifier': 'follower'}
+[0.098746] (-) TimerEvent: {}
+[0.199417] (-) TimerEvent: {}
+[0.300044] (-) TimerEvent: {}
+[0.400709] (-) TimerEvent: {}
+[0.501397] (-) TimerEvent: {}
+[0.602195] (-) TimerEvent: {}
+[0.702859] (-) TimerEvent: {}
+[0.803525] (-) TimerEvent: {}
+[0.904119] (-) TimerEvent: {}
+[1.004818] (-) TimerEvent: {}
+[1.105456] (-) TimerEvent: {}
+[1.206055] (-) TimerEvent: {}
+[1.306611] (-) TimerEvent: {}
+[1.407220] (-) TimerEvent: {}
+[1.507839] (-) TimerEvent: {}
+[1.608517] (-) TimerEvent: {}
+[1.699384] (follower) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'develop', '--editable', '--build-directory', '/home/polaris0x45/ros2_ws/build/follower/build', '--no-deps', 'symlink_data', '--force'], 'cwd': '/home/polaris0x45/ros2_ws/build/follower', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'polaris0x45', 'SHLVL': '3', 'LD_LIBRARY_PATH': '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/home/polaris0x45', 'OLDPWD': '/home/polaris0x45/ros2_ws', 'GAZEBO_MASTER_URI': 'http://127.0.0.1:11346', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'WSL_DISTRO_NAME': 'Ubuntu-22.04', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/polaris0x45/ros2_ws/install', 'ROS_DISTRO': 'humble', 'LOGNAME': 'polaris0x45', 'NAME': 'Delta', 'WSL_INTEROP': '/run/WSL/89278_interop', 'PULSE_SERVER': 'unix:/mnt/wslg/PulseServer', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm-256color', 'GAZEBO_MODEL_PATH': '/home/polaris0x45/ros2_ws/src/follower/models:/home/polaris0x45/ros2_ws/src/follower/models:/home/polaris0x45/ros2_ws/src/follower/models:/home/polaris0x45/ros2_ws/src/follower/models::/home/polaris0x45/ros2_ws/src/follower/models:/home/polaris0x45/ros2_ws/src/follower/models:/home/polaris0x45/ros2_ws/src/follower/models', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.9/bin:/mnt/c/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.9/libnvvp:/mnt/c/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.9/bin:/mnt/c/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.9/libnvvp:/mnt/c/Program Files/Microsoft MPI/Bin/:/mnt/c/Program Files/Common Files/Oracle/Java/javapath:/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath:/mnt/c/Python310/Scripts/:/mnt/c/Python310/:/mnt/c/Program Files (x86)/Common Files/Intel/Shared Libraries/redist/intel64/compiler:/mnt/c/windows/system32:/mnt/c/windows:/mnt/c/windows/System32/Wbem:/mnt/c/windows/System32/WindowsPowerShell/v1.0/:/mnt/c/windows/System32/OpenSSH/:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA NvDLISR:/mnt/c/Program Files/MATLAB/R2023a/bin:/mnt/c/Program Files/MATLAB/R2022b/bin:/mnt/c/ProgramData/chocolatey/bin:/mnt/c/tools/Manim/Scripts:/mnt/c/Program Files/dotnet/:/mnt/c/Program Files/MATLAB/R2023b/runtime/win64:/mnt/c/Program Files/MATLAB/R2023b/bin:/mnt/d/MATLAB/R2023a/bin:/mnt/c/Program Files/Java/jdk-11/bin:/mnt/c/Program Files/PuTTY/:/mnt/c/Program Files (x86)/Windows Kits/8.1/Windows Performance Toolkit/:/mnt/c/Program Files/Microsoft SQL Server/150/Tools/Binn/:/mnt/c/Program Files/MSC.Software/Adams Student Edition/2024_1/bin:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files/Git LFS:/mnt/d/cursor/resources/app/bin:/mnt/c/Program Files/Docker/Docker/resources/bin:/mnt/c/Program Files/NVIDIA Corporation/Nsight Compute 2025.2.0/:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR:/mnt/c/Program Files/CMake/bin:/mnt/c/Users/DHRUV/.cargo/bin:/mnt/c/Users/DHRUV/miniconda3:/mnt/d/cursor/resources/app/bin:/mnt/c/Users/DHRUV/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/DHRUV/AppData/Local/Microsoft/WinGet/Links:/mnt/c/Users/DHRUV/.cursor/extensions/ms-python.debugpy-2025.14.1-win32-x64/bundled/scripts/noConfigScripts:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/1000/', 'DISPLAY': ':0', 'LANG': 'C.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'AMENT_PREFIX_PATH': '/home/polaris0x45/ros2_ws/install/mobile_manipulator:/home/polaris0x45/ros2_ws/install/robotic_arm:/home/polaris0x45/ros2_ws/install/mobile_base:/home/polaris0x45/ros2_ws/install/robotic_arms_control:/home/polaris0x45/ros2_ws/install/franka_description:/home/polaris0x45/ros2_ws/install/simple_arm:/home/polaris0x45/ros2_ws/install/mobile_arm:/home/polaris0x45/ros2_ws/install/follower:/opt/ros/humble', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'PWD': '/home/polaris0x45/ros2_ws/build/follower', 'XDG_DATA_DIRS': '/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/polaris0x45/ros2_ws/build/follower/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/polaris0x45/ros2_ws/install/follower/lib/python3.10/site-packages:/home/polaris0x45/ros2_ws/build/robotic_arms_control:/home/polaris0x45/ros2_ws/install/robotic_arms_control/lib/python3.10/site-packages:/home/polaris0x45/ros2_ws/build/follower:/home/polaris0x45/ros2_ws/install/follower/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1', 'WSL2_GUI_APPS_ENABLED': '1', 'HOSTTYPE': 'x86_64', 'CMAKE_PREFIX_PATH': '/home/polaris0x45/ros2_ws/install/mobile_manipulator:/home/polaris0x45/ros2_ws/install/robotic_arm:/home/polaris0x45/ros2_ws/install/mobile_base:/home/polaris0x45/ros2_ws/install/franka_description:/home/polaris0x45/ros2_ws/install/simple_arm:/home/polaris0x45/ros2_ws/install/mobile_arm', 'WSLENV': ''}, 'shell': False}
+[1.708677] (-) TimerEvent: {}
+[1.809300] (-) TimerEvent: {}
+[1.910009] (-) TimerEvent: {}
+[2.010796] (-) TimerEvent: {}
+[2.111535] (-) TimerEvent: {}
+[2.212156] (-) TimerEvent: {}
+[2.312793] (-) TimerEvent: {}
+[2.362938] (follower) StderrLine: {'line': b"/usr/lib/python3/dist-packages/setuptools/dist.py:723: UserWarning: Usage of dash-separated 'script-dir' will not be supported in future versions. Please use the underscore name 'script_dir' instead\n"}
+[2.363372] (follower) StderrLine: {'line': b'  warnings.warn(\n'}
+[2.412988] (-) TimerEvent: {}
+[2.436128] (follower) StdoutLine: {'line': b'running develop\n'}
+[2.513251] (-) TimerEvent: {}
+[2.614001] (-) TimerEvent: {}
+[2.714584] (-) TimerEvent: {}
+[2.769238] (follower) StdoutLine: {'line': b'running egg_info\n'}
+[2.769751] (follower) StdoutLine: {'line': b'writing follower.egg-info/PKG-INFO\n'}
+[2.770280] (follower) StdoutLine: {'line': b'writing dependency_links to follower.egg-info/dependency_links.txt\n'}
+[2.770667] (follower) StdoutLine: {'line': b'writing entry points to follower.egg-info/entry_points.txt\n'}
+[2.770959] (follower) StdoutLine: {'line': b'writing requirements to follower.egg-info/requires.txt\n'}
+[2.771203] (follower) StdoutLine: {'line': b'writing top-level names to follower.egg-info/top_level.txt\n'}
+[2.783037] (follower) StdoutLine: {'line': b"reading manifest file 'follower.egg-info/SOURCES.txt'\n"}
+[2.786072] (follower) StdoutLine: {'line': b"writing manifest file 'follower.egg-info/SOURCES.txt'\n"}
+[2.789589] (follower) StdoutLine: {'line': b'running build_ext\n'}
+[2.790249] (follower) StdoutLine: {'line': b'Creating /home/polaris0x45/ros2_ws/install/follower/lib/python3.10/site-packages/follower.egg-link (link to .)\n'}
+[2.792008] (follower) StdoutLine: {'line': b'Installing follower_node script to /home/polaris0x45/ros2_ws/install/follower/lib/follower\n'}
+[2.792353] (follower) StdoutLine: {'line': b'Installing tester script to /home/polaris0x45/ros2_ws/install/follower/lib/follower\n'}
+[2.792809] (follower) StdoutLine: {'line': b'\n'}
+[2.793101] (follower) StdoutLine: {'line': b'Installed /home/polaris0x45/ros2_ws/build/follower\n'}
+[2.793573] (follower) StdoutLine: {'line': b'running symlink_data\n'}
+[2.793701] (follower) StdoutLine: {'line': b'symbolically linking /home/polaris0x45/ros2_ws/build/follower/resource/follower -> /home/polaris0x45/ros2_ws/install/follower/share/ament_index/resource_index/packages\n'}
+[2.793808] (follower) StdoutLine: {'line': b'symbolically linking /home/polaris0x45/ros2_ws/build/follower/package.xml -> /home/polaris0x45/ros2_ws/install/follower/share/follower\n'}
+[2.794300] (follower) StdoutLine: {'line': b'symbolically linking /home/polaris0x45/ros2_ws/build/follower/launch/bringup.launch.py -> /home/polaris0x45/ros2_ws/install/follower/share/follower\n'}
+[2.795890] (follower) StdoutLine: {'line': b'symbolically linking /home/polaris0x45/ros2_ws/build/follower/launch/new_track.launch.py -> /home/polaris0x45/ros2_ws/install/follower/share/follower\n'}
+[2.797292] (follower) StdoutLine: {'line': b'symbolically linking /home/polaris0x45/ros2_ws/build/follower/launch/simple_panda_follower.launch.py -> /home/polaris0x45/ros2_ws/install/follower/share/follower\n'}
+[2.798328] (follower) StderrLine: {'line': b"error: [Errno 2] No such file or directory: '/home/polaris0x45/ros2_ws/install/follower/share/follower/both_bringup.launch.py'\n"}
+[2.814828] (-) TimerEvent: {}
+[2.895364] (follower) CommandEnded: {'returncode': 1}
+[2.896022] (follower) JobEnded: {'identifier': 'follower', 'rc': 1}
+[2.906735] (-) EventReactorShutdown: {}

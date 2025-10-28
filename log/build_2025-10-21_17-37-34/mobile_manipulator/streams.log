@@ -1,0 +1,113 @@
+[0.309s] Invoking command in '/home/polaris0x45/ros2_ws/build/mobile_manipulator': CMAKE_PREFIX_PATH=/home/polaris0x45/ros2_ws/install/robotic_arm:/home/polaris0x45/ros2_ws/install/mobile_base:/home/polaris0x45/ros2_ws/install/mobile_manipulator:/home/polaris0x45/ros2_ws/install/franka_description:/home/polaris0x45/ros2_ws/install/simple_arm:/home/polaris0x45/ros2_ws/install/mobile_arm:/home/polaris0x45/ros2_ws/install/robotic_arms_control:/home/polaris0x45/ros2_ws/install/follower:/opt/ros/humble /usr/bin/cmake /home/polaris0x45/ros2_ws/src/mobile_manipulator/mobile_manipulator -DCMAKE_INSTALL_PREFIX=/home/polaris0x45/ros2_ws/install/mobile_manipulator
+[0.335s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.620s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.635s] -- Found rclcpp: 16.0.15 (/opt/ros/humble/share/rclcpp/cmake)
+[1.066s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[1.072s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.084s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[1.106s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.134s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.204s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[1.207s] -- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[18.942s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[19.053s] -- Found geometry_msgs: 4.9.0 (/opt/ros/humble/share/geometry_msgs/cmake)
+[19.080s] -- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)
+[19.116s] -- Found trajectory_msgs: 4.9.0 (/opt/ros/humble/share/trajectory_msgs/cmake)
+[19.152s] -- Found control_msgs: 4.8.0 (/opt/ros/humble/share/control_msgs/cmake)
+[19.267s] -- Found nav_msgs: 4.9.0 (/opt/ros/humble/share/nav_msgs/cmake)
+[19.302s] -- Found tf2: 0.25.16 (/opt/ros/humble/share/tf2/cmake)
+[19.307s] -- Found tf2_ros: 0.25.16 (/opt/ros/humble/share/tf2_ros/cmake)
+[19.427s] -- Found robot_state_publisher: 3.0.3 (/opt/ros/humble/share/robot_state_publisher/cmake)
+[19.436s] -- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+[19.439s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[23.453s] -- Found gazebo_ros: 3.9.0 (/opt/ros/humble/share/gazebo_ros/cmake)
+[23.524s] -- Found DART: /usr/include (Required is at least version "6.6") found components: dart 
+[23.584s] -- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found version "3.12.4") 
+[23.587s] -- Looking for ignition-math6 -- found version 6.15.1
+[23.597s] -- Searching for dependencies of ignition-math6
+[23.600s] -- Looking for OGRE...
+[23.614s] -- Found Ogre Ghadamon (1.9.0)
+[23.615s] -- Found OGRE: optimized;/usr/lib/x86_64-linux-gnu/libOgreMain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreMain.so
+[23.636s] -- Looking for OGRE_Paging...
+[23.637s] -- Found OGRE_Paging: optimized;/usr/lib/x86_64-linux-gnu/libOgrePaging.so;debug;/usr/lib/x86_64-linux-gnu/libOgrePaging.so
+[23.637s] -- Looking for OGRE_Terrain...
+[23.637s] -- Found OGRE_Terrain: optimized;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so
+[23.638s] -- Looking for OGRE_Property...
+[23.638s] -- Found OGRE_Property: optimized;/usr/lib/x86_64-linux-gnu/libOgreProperty.so;debug;/usr/lib/x86_64-linux-gnu/libOgreProperty.so
+[23.638s] -- Looking for OGRE_RTShaderSystem...
+[23.639s] -- Found OGRE_RTShaderSystem: optimized;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so;debug;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so
+[23.639s] -- Looking for OGRE_Volume...
+[23.640s] -- Found OGRE_Volume: optimized;/usr/lib/x86_64-linux-gnu/libOgreVolume.so;debug;/usr/lib/x86_64-linux-gnu/libOgreVolume.so
+[23.640s] -- Looking for OGRE_Overlay...
+[23.640s] -- Found OGRE_Overlay: optimized;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so;debug;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so
+[95.111s] -- Looking for ignition-math6 -- found version 6.15.1
+[95.112s] -- Looking for ignition-transport8 -- found version 8.2.1
+[95.113s] -- Searching for dependencies of ignition-transport8
+[99.302s] -- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found suitable version "3.12.4", minimum required is "3") 
+[103.589s] -- Config-file not installed for ZeroMQ -- checking for pkg-config
+[103.602s] -- Checking for module 'libzmq >= 4'
+[103.648s] --   Found libzmq , version 4.3.4
+[103.786s] -- Checking for module 'uuid'
+[103.828s] --   Found uuid, version 2.37.2
+[103.941s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[103.942s] -- Searching for dependencies of ignition-msgs5
+[108.259s] -- Looking for ignition-math6 -- found version 6.15.1
+[108.278s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[108.279s] -- Looking for ignition-common3 -- found version 3.14.0
+[108.280s] -- Searching for dependencies of ignition-common3
+[108.280s] -- Looking for dlfcn.h - found
+[108.281s] -- Looking for libdl - found
+[108.606s] -- Searching for <ignition-common3> component [graphics]
+[108.607s] -- Looking for ignition-common3-graphics -- found version 3.14.0
+[108.608s] -- Searching for dependencies of ignition-common3-graphics
+[108.609s] -- Looking for ignition-math6 -- found version 6.15.1
+[108.612s] -- Looking for ignition-fuel_tools4 -- found version 4.4.0
+[108.614s] -- Searching for dependencies of ignition-fuel_tools4
+[113.549s] -- Checking for module 'jsoncpp'
+[113.593s] --   Found jsoncpp, version 1.9.5
+[113.717s] -- Checking for module 'libzip'
+[113.759s] --   Found libzip, version 1.7.3
+[113.866s] -- Looking for ignition-common3 -- found version 3.14.0
+[113.866s] -- Looking for ignition-math6 -- found version 6.15.1
+[113.867s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[113.872s] -- Gazebo version: 11.10
+[113.874s] -- Found gazebo_ros2_control: 0.4.10 (/opt/ros/humble/share/gazebo_ros2_control/cmake)
+[113.993s] -- Found mobile_base: 1.0.0 (/home/polaris0x45/ros2_ws/install/mobile_base/share/mobile_base/cmake)
+[113.993s] -- Found robotic_arm: 1.0.0 (/home/polaris0x45/ros2_ws/install/robotic_arm/share/robotic_arm/cmake)
+[113.995s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[114.173s] -- Added test 'copyright' to check source files copyright and LICENSE
+[114.180s] -- Added test 'flake8' to check Python code syntax and style conventions
+[114.181s] -- Added test 'lint_cmake' to check CMake code style
+[114.181s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[114.185s] -- Added test 'xmllint' to check XML markup files
+[114.188s] -- Configuring done
+[114.210s] -- Generating done
+[114.221s] -- Build files have been written to: /home/polaris0x45/ros2_ws/build/mobile_manipulator
+[114.263s] Invoked command in '/home/polaris0x45/ros2_ws/build/mobile_manipulator' returned '0': CMAKE_PREFIX_PATH=/home/polaris0x45/ros2_ws/install/robotic_arm:/home/polaris0x45/ros2_ws/install/mobile_base:/home/polaris0x45/ros2_ws/install/mobile_manipulator:/home/polaris0x45/ros2_ws/install/franka_description:/home/polaris0x45/ros2_ws/install/simple_arm:/home/polaris0x45/ros2_ws/install/mobile_arm:/home/polaris0x45/ros2_ws/install/robotic_arms_control:/home/polaris0x45/ros2_ws/install/follower:/opt/ros/humble /usr/bin/cmake /home/polaris0x45/ros2_ws/src/mobile_manipulator/mobile_manipulator -DCMAKE_INSTALL_PREFIX=/home/polaris0x45/ros2_ws/install/mobile_manipulator
+[114.269s] Invoking command in '/home/polaris0x45/ros2_ws/build/mobile_manipulator': CMAKE_PREFIX_PATH=/home/polaris0x45/ros2_ws/install/robotic_arm:/home/polaris0x45/ros2_ws/install/mobile_base:/home/polaris0x45/ros2_ws/install/mobile_manipulator:/home/polaris0x45/ros2_ws/install/franka_description:/home/polaris0x45/ros2_ws/install/simple_arm:/home/polaris0x45/ros2_ws/install/mobile_arm:/home/polaris0x45/ros2_ws/install/robotic_arms_control:/home/polaris0x45/ros2_ws/install/follower:/opt/ros/humble /usr/bin/cmake --build /home/polaris0x45/ros2_ws/build/mobile_manipulator -- -j16 -l16
+[114.389s] Invoked command in '/home/polaris0x45/ros2_ws/build/mobile_manipulator' returned '0': CMAKE_PREFIX_PATH=/home/polaris0x45/ros2_ws/install/robotic_arm:/home/polaris0x45/ros2_ws/install/mobile_base:/home/polaris0x45/ros2_ws/install/mobile_manipulator:/home/polaris0x45/ros2_ws/install/franka_description:/home/polaris0x45/ros2_ws/install/simple_arm:/home/polaris0x45/ros2_ws/install/mobile_arm:/home/polaris0x45/ros2_ws/install/robotic_arms_control:/home/polaris0x45/ros2_ws/install/follower:/opt/ros/humble /usr/bin/cmake --build /home/polaris0x45/ros2_ws/build/mobile_manipulator -- -j16 -l16
+[114.393s] Invoking command in '/home/polaris0x45/ros2_ws/build/mobile_manipulator': CMAKE_PREFIX_PATH=/home/polaris0x45/ros2_ws/install/robotic_arm:/home/polaris0x45/ros2_ws/install/mobile_base:/home/polaris0x45/ros2_ws/install/mobile_manipulator:/home/polaris0x45/ros2_ws/install/franka_description:/home/polaris0x45/ros2_ws/install/simple_arm:/home/polaris0x45/ros2_ws/install/mobile_arm:/home/polaris0x45/ros2_ws/install/robotic_arms_control:/home/polaris0x45/ros2_ws/install/follower:/opt/ros/humble /usr/bin/cmake --install /home/polaris0x45/ros2_ws/build/mobile_manipulator
+[114.412s] -- Install configuration: ""
+[114.413s] -- Execute custom install script
+[114.414s] -- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/mobile_manipulator/share/mobile_manipulator//launch/basic_system.launch.py
+[114.414s] -- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/mobile_manipulator/share/mobile_manipulator//launch/integrated_system.launch.py
+[114.414s] -- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/mobile_manipulator/share/mobile_manipulator//launch/simple_basic_system.launch.py
+[114.415s] -- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/mobile_manipulator/share/mobile_manipulator//worlds/empty_world.world
+[114.416s] -- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/mobile_manipulator/share/mobile_manipulator//models/mobile_manipulator/model.config
+[114.416s] -- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/mobile_manipulator/share/mobile_manipulator//models/mobile_manipulator/model.sdf
+[114.417s] -- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/mobile_manipulator/share/ament_index/resource_index/package_run_dependencies/mobile_manipulator
+[114.417s] -- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/mobile_manipulator/share/ament_index/resource_index/parent_prefix_path/mobile_manipulator
+[114.418s] -- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/mobile_manipulator/share/mobile_manipulator/environment/ament_prefix_path.sh
+[114.418s] -- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/mobile_manipulator/share/mobile_manipulator/environment/ament_prefix_path.dsv
+[114.418s] -- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/mobile_manipulator/share/mobile_manipulator/environment/path.sh
+[114.418s] -- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/mobile_manipulator/share/mobile_manipulator/environment/path.dsv
+[114.419s] -- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/mobile_manipulator/share/mobile_manipulator/local_setup.bash
+[114.419s] -- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/mobile_manipulator/share/mobile_manipulator/local_setup.sh
+[114.419s] -- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/mobile_manipulator/share/mobile_manipulator/local_setup.zsh
+[114.420s] -- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/mobile_manipulator/share/mobile_manipulator/local_setup.dsv
+[114.420s] -- Symlinking: /home/polaris0x45/ros2_ws/install/mobile_manipulator/share/mobile_manipulator/package.dsv
+[114.445s] -- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/mobile_manipulator/share/ament_index/resource_index/packages/mobile_manipulator
+[114.445s] -- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/mobile_manipulator/share/mobile_manipulator/cmake/mobile_manipulatorConfig.cmake
+[114.445s] -- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/mobile_manipulator/share/mobile_manipulator/cmake/mobile_manipulatorConfig-version.cmake
+[114.445s] -- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/mobile_manipulator/share/mobile_manipulator/package.xml
+[114.453s] Invoked command in '/home/polaris0x45/ros2_ws/build/mobile_manipulator' returned '0': CMAKE_PREFIX_PATH=/home/polaris0x45/ros2_ws/install/robotic_arm:/home/polaris0x45/ros2_ws/install/mobile_base:/home/polaris0x45/ros2_ws/install/mobile_manipulator:/home/polaris0x45/ros2_ws/install/franka_description:/home/polaris0x45/ros2_ws/install/simple_arm:/home/polaris0x45/ros2_ws/install/mobile_arm:/home/polaris0x45/ros2_ws/install/robotic_arms_control:/home/polaris0x45/ros2_ws/install/follower:/opt/ros/humble /usr/bin/cmake --install /home/polaris0x45/ros2_ws/build/mobile_manipulator

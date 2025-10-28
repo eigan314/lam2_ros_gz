@@ -1,0 +1,21 @@
+-- Install configuration: ""
+-- Execute custom install script
+-- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/mobile_manipulator/share/mobile_manipulator//launch/basic_system.launch.py
+-- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/mobile_manipulator/share/mobile_manipulator//launch/integrated_system.launch.py
+-- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/mobile_manipulator/share/mobile_manipulator//launch/simple_basic_system.launch.py
+-- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/mobile_manipulator/share/mobile_manipulator//worlds/empty_world.world
+-- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/mobile_manipulator/share/ament_index/resource_index/package_run_dependencies/mobile_manipulator
+-- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/mobile_manipulator/share/ament_index/resource_index/parent_prefix_path/mobile_manipulator
+-- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/mobile_manipulator/share/mobile_manipulator/environment/ament_prefix_path.sh
+-- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/mobile_manipulator/share/mobile_manipulator/environment/ament_prefix_path.dsv
+-- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/mobile_manipulator/share/mobile_manipulator/environment/path.sh
+-- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/mobile_manipulator/share/mobile_manipulator/environment/path.dsv
+-- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/mobile_manipulator/share/mobile_manipulator/local_setup.bash
+-- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/mobile_manipulator/share/mobile_manipulator/local_setup.sh
+-- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/mobile_manipulator/share/mobile_manipulator/local_setup.zsh
+-- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/mobile_manipulator/share/mobile_manipulator/local_setup.dsv
+-- Symlinking: /home/polaris0x45/ros2_ws/install/mobile_manipulator/share/mobile_manipulator/package.dsv
+-- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/mobile_manipulator/share/ament_index/resource_index/packages/mobile_manipulator
+-- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/mobile_manipulator/share/mobile_manipulator/cmake/mobile_manipulatorConfig.cmake
+-- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/mobile_manipulator/share/mobile_manipulator/cmake/mobile_manipulatorConfig-version.cmake
+-- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/mobile_manipulator/share/mobile_manipulator/package.xml

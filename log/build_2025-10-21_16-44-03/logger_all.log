@@ -1,0 +1,313 @@
+[0.457s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--packages-select', 'mobile_base', 'robotic_arm', 'mobile_manipulator']
+[0.457s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=16, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=['mobile_base', 'robotic_arm', 'mobile_manipulator'], packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x780998e14a60>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x780998f55e10>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x780998f55e10>>)
+[0.776s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.776s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.776s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.776s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.776s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.776s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.777s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/polaris0x45/ros2_ws'
+[0.777s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.777s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.777s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.777s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.777s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.777s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.777s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.777s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.778s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.804s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.804s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.804s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.804s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.804s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.804s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.805s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.805s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.805s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.805s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.805s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.805s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.806s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.806s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.806s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.806s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.806s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.806s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.806s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.806s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.806s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.806s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.806s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.807s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.807s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.807s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.807s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.807s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.807s] Level 1:colcon.colcon_core.package_identification:_identify(src/follower) by extensions ['ignore', 'ignore_ament_install']
+[0.807s] Level 1:colcon.colcon_core.package_identification:_identify(src/follower) by extension 'ignore'
+[0.807s] Level 1:colcon.colcon_core.package_identification:_identify(src/follower) by extension 'ignore_ament_install'
+[0.807s] Level 1:colcon.colcon_core.package_identification:_identify(src/follower) by extensions ['colcon_pkg']
+[0.807s] Level 1:colcon.colcon_core.package_identification:_identify(src/follower) by extension 'colcon_pkg'
+[0.807s] Level 1:colcon.colcon_core.package_identification:_identify(src/follower) by extensions ['colcon_meta']
+[0.807s] Level 1:colcon.colcon_core.package_identification:_identify(src/follower) by extension 'colcon_meta'
+[0.808s] Level 1:colcon.colcon_core.package_identification:_identify(src/follower) by extensions ['ros']
+[0.808s] Level 1:colcon.colcon_core.package_identification:_identify(src/follower) by extension 'ros'
+[0.812s] DEBUG:colcon.colcon_core.package_identification:Package 'src/follower' with type 'ros.ament_python' and name 'follower'
+[0.812s] Level 1:colcon.colcon_core.package_identification:_identify(src/mobile_manipulator) by extensions ['ignore', 'ignore_ament_install']
+[0.813s] Level 1:colcon.colcon_core.package_identification:_identify(src/mobile_manipulator) by extension 'ignore'
+[0.813s] Level 1:colcon.colcon_core.package_identification:_identify(src/mobile_manipulator) by extension 'ignore_ament_install'
+[0.813s] Level 1:colcon.colcon_core.package_identification:_identify(src/mobile_manipulator) by extensions ['colcon_pkg']
+[0.813s] Level 1:colcon.colcon_core.package_identification:_identify(src/mobile_manipulator) by extension 'colcon_pkg'
+[0.813s] Level 1:colcon.colcon_core.package_identification:_identify(src/mobile_manipulator) by extensions ['colcon_meta']
+[0.813s] Level 1:colcon.colcon_core.package_identification:_identify(src/mobile_manipulator) by extension 'colcon_meta'
+[0.813s] Level 1:colcon.colcon_core.package_identification:_identify(src/mobile_manipulator) by extensions ['ros']
+[0.813s] Level 1:colcon.colcon_core.package_identification:_identify(src/mobile_manipulator) by extension 'ros'
+[0.814s] Level 1:colcon.colcon_core.package_identification:_identify(src/mobile_manipulator) by extensions ['cmake', 'python']
+[0.814s] Level 1:colcon.colcon_core.package_identification:_identify(src/mobile_manipulator) by extension 'cmake'
+[0.814s] Level 1:colcon.colcon_core.package_identification:_identify(src/mobile_manipulator) by extension 'python'
+[0.814s] Level 1:colcon.colcon_core.package_identification:_identify(src/mobile_manipulator) by extensions ['python_setup_py']
+[0.814s] Level 1:colcon.colcon_core.package_identification:_identify(src/mobile_manipulator) by extension 'python_setup_py'
+[0.814s] Level 1:colcon.colcon_core.package_identification:_identify(src/mobile_manipulator/docs) by extensions ['ignore', 'ignore_ament_install']
+[0.814s] Level 1:colcon.colcon_core.package_identification:_identify(src/mobile_manipulator/docs) by extension 'ignore'
+[0.814s] Level 1:colcon.colcon_core.package_identification:_identify(src/mobile_manipulator/docs) by extension 'ignore_ament_install'
+[0.814s] Level 1:colcon.colcon_core.package_identification:_identify(src/mobile_manipulator/docs) by extensions ['colcon_pkg']
+[0.814s] Level 1:colcon.colcon_core.package_identification:_identify(src/mobile_manipulator/docs) by extension 'colcon_pkg'
+[0.815s] Level 1:colcon.colcon_core.package_identification:_identify(src/mobile_manipulator/docs) by extensions ['colcon_meta']
+[0.815s] Level 1:colcon.colcon_core.package_identification:_identify(src/mobile_manipulator/docs) by extension 'colcon_meta'
+[0.815s] Level 1:colcon.colcon_core.package_identification:_identify(src/mobile_manipulator/docs) by extensions ['ros']
+[0.815s] Level 1:colcon.colcon_core.package_identification:_identify(src/mobile_manipulator/docs) by extension 'ros'
+[0.815s] Level 1:colcon.colcon_core.package_identification:_identify(src/mobile_manipulator/docs) by extensions ['cmake', 'python']
+[0.815s] Level 1:colcon.colcon_core.package_identification:_identify(src/mobile_manipulator/docs) by extension 'cmake'
+[0.815s] Level 1:colcon.colcon_core.package_identification:_identify(src/mobile_manipulator/docs) by extension 'python'
+[0.815s] Level 1:colcon.colcon_core.package_identification:_identify(src/mobile_manipulator/docs) by extensions ['python_setup_py']
+[0.815s] Level 1:colcon.colcon_core.package_identification:_identify(src/mobile_manipulator/docs) by extension 'python_setup_py'
+[0.815s] Level 1:colcon.colcon_core.package_identification:_identify(src/mobile_manipulator/mobile_base) by extensions ['ignore', 'ignore_ament_install']
+[0.815s] Level 1:colcon.colcon_core.package_identification:_identify(src/mobile_manipulator/mobile_base) by extension 'ignore'
+[0.816s] Level 1:colcon.colcon_core.package_identification:_identify(src/mobile_manipulator/mobile_base) by extension 'ignore_ament_install'
+[0.816s] Level 1:colcon.colcon_core.package_identification:_identify(src/mobile_manipulator/mobile_base) by extensions ['colcon_pkg']
+[0.816s] Level 1:colcon.colcon_core.package_identification:_identify(src/mobile_manipulator/mobile_base) by extension 'colcon_pkg'
+[0.816s] Level 1:colcon.colcon_core.package_identification:_identify(src/mobile_manipulator/mobile_base) by extensions ['colcon_meta']
+[0.816s] Level 1:colcon.colcon_core.package_identification:_identify(src/mobile_manipulator/mobile_base) by extension 'colcon_meta'
+[0.816s] Level 1:colcon.colcon_core.package_identification:_identify(src/mobile_manipulator/mobile_base) by extensions ['ros']
+[0.816s] Level 1:colcon.colcon_core.package_identification:_identify(src/mobile_manipulator/mobile_base) by extension 'ros'
+[0.819s] DEBUG:colcon.colcon_core.package_identification:Package 'src/mobile_manipulator/mobile_base' with type 'ros.ament_cmake' and name 'mobile_base'
+[0.819s] Level 1:colcon.colcon_core.package_identification:_identify(src/mobile_manipulator/mobile_manipulator) by extensions ['ignore', 'ignore_ament_install']
+[0.819s] Level 1:colcon.colcon_core.package_identification:_identify(src/mobile_manipulator/mobile_manipulator) by extension 'ignore'
+[0.819s] Level 1:colcon.colcon_core.package_identification:_identify(src/mobile_manipulator/mobile_manipulator) by extension 'ignore_ament_install'
+[0.819s] Level 1:colcon.colcon_core.package_identification:_identify(src/mobile_manipulator/mobile_manipulator) by extensions ['colcon_pkg']
+[0.819s] Level 1:colcon.colcon_core.package_identification:_identify(src/mobile_manipulator/mobile_manipulator) by extension 'colcon_pkg'
+[0.819s] Level 1:colcon.colcon_core.package_identification:_identify(src/mobile_manipulator/mobile_manipulator) by extensions ['colcon_meta']
+[0.819s] Level 1:colcon.colcon_core.package_identification:_identify(src/mobile_manipulator/mobile_manipulator) by extension 'colcon_meta'
+[0.820s] Level 1:colcon.colcon_core.package_identification:_identify(src/mobile_manipulator/mobile_manipulator) by extensions ['ros']
+[0.820s] Level 1:colcon.colcon_core.package_identification:_identify(src/mobile_manipulator/mobile_manipulator) by extension 'ros'
+[0.823s] DEBUG:colcon.colcon_core.package_identification:Package 'src/mobile_manipulator/mobile_manipulator' with type 'ros.ament_cmake' and name 'mobile_manipulator'
+[0.823s] Level 1:colcon.colcon_core.package_identification:_identify(src/mobile_manipulator/robotic_arm) by extensions ['ignore', 'ignore_ament_install']
+[0.823s] Level 1:colcon.colcon_core.package_identification:_identify(src/mobile_manipulator/robotic_arm) by extension 'ignore'
+[0.824s] Level 1:colcon.colcon_core.package_identification:_identify(src/mobile_manipulator/robotic_arm) by extension 'ignore_ament_install'
+[0.824s] Level 1:colcon.colcon_core.package_identification:_identify(src/mobile_manipulator/robotic_arm) by extensions ['colcon_pkg']
+[0.824s] Level 1:colcon.colcon_core.package_identification:_identify(src/mobile_manipulator/robotic_arm) by extension 'colcon_pkg'
+[0.824s] Level 1:colcon.colcon_core.package_identification:_identify(src/mobile_manipulator/robotic_arm) by extensions ['colcon_meta']
+[0.824s] Level 1:colcon.colcon_core.package_identification:_identify(src/mobile_manipulator/robotic_arm) by extension 'colcon_meta'
+[0.824s] Level 1:colcon.colcon_core.package_identification:_identify(src/mobile_manipulator/robotic_arm) by extensions ['ros']
+[0.824s] Level 1:colcon.colcon_core.package_identification:_identify(src/mobile_manipulator/robotic_arm) by extension 'ros'
+[0.827s] DEBUG:colcon.colcon_core.package_identification:Package 'src/mobile_manipulator/robotic_arm' with type 'ros.ament_cmake' and name 'robotic_arm'
+[0.827s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.827s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.827s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.827s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.827s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.871s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'follower' in 'src/follower'
+[0.872s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.872s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.874s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/polaris0x45/ros2_ws/install/robotic_arms_control' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[0.874s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/polaris0x45/ros2_ws/install/franka_description' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[0.874s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/polaris0x45/ros2_ws/install/simple_arm' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[0.875s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/polaris0x45/ros2_ws/install/mobile_arm' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[0.875s] WARNING:colcon.colcon_ros.prefix_path.catkin:The path '/home/polaris0x45/ros2_ws/install/franka_description' in the environment variable CMAKE_PREFIX_PATH doesn't exist
+[0.875s] WARNING:colcon.colcon_ros.prefix_path.catkin:The path '/home/polaris0x45/ros2_ws/install/simple_arm' in the environment variable CMAKE_PREFIX_PATH doesn't exist
+[0.875s] WARNING:colcon.colcon_ros.prefix_path.catkin:The path '/home/polaris0x45/ros2_ws/install/mobile_arm' in the environment variable CMAKE_PREFIX_PATH doesn't exist
+[0.877s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 4 installed packages in /home/polaris0x45/ros2_ws/install
+[0.881s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 365 installed packages in /opt/ros/humble
+[0.914s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.998s] Level 5:colcon.colcon_core.verb:set package 'mobile_base' build argument 'cmake_args' from command line to 'None'
+[0.999s] Level 5:colcon.colcon_core.verb:set package 'mobile_base' build argument 'cmake_target' from command line to 'None'
+[0.999s] Level 5:colcon.colcon_core.verb:set package 'mobile_base' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.999s] Level 5:colcon.colcon_core.verb:set package 'mobile_base' build argument 'cmake_clean_cache' from command line to 'False'
+[0.999s] Level 5:colcon.colcon_core.verb:set package 'mobile_base' build argument 'cmake_clean_first' from command line to 'False'
+[0.999s] Level 5:colcon.colcon_core.verb:set package 'mobile_base' build argument 'cmake_force_configure' from command line to 'False'
+[0.999s] Level 5:colcon.colcon_core.verb:set package 'mobile_base' build argument 'ament_cmake_args' from command line to 'None'
+[0.999s] Level 5:colcon.colcon_core.verb:set package 'mobile_base' build argument 'catkin_cmake_args' from command line to 'None'
+[0.999s] Level 5:colcon.colcon_core.verb:set package 'mobile_base' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.999s] DEBUG:colcon.colcon_core.verb:Building package 'mobile_base' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/polaris0x45/ros2_ws/build/mobile_base', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/polaris0x45/ros2_ws/install/mobile_base', 'merge_install': False, 'path': '/home/polaris0x45/ros2_ws/src/mobile_manipulator/mobile_base', 'symlink_install': False, 'test_result_base': None}
+[1.000s] Level 5:colcon.colcon_core.verb:set package 'robotic_arm' build argument 'cmake_args' from command line to 'None'
+[1.000s] Level 5:colcon.colcon_core.verb:set package 'robotic_arm' build argument 'cmake_target' from command line to 'None'
+[1.000s] Level 5:colcon.colcon_core.verb:set package 'robotic_arm' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.000s] Level 5:colcon.colcon_core.verb:set package 'robotic_arm' build argument 'cmake_clean_cache' from command line to 'False'
+[1.000s] Level 5:colcon.colcon_core.verb:set package 'robotic_arm' build argument 'cmake_clean_first' from command line to 'False'
+[1.000s] Level 5:colcon.colcon_core.verb:set package 'robotic_arm' build argument 'cmake_force_configure' from command line to 'False'
+[1.000s] Level 5:colcon.colcon_core.verb:set package 'robotic_arm' build argument 'ament_cmake_args' from command line to 'None'
+[1.000s] Level 5:colcon.colcon_core.verb:set package 'robotic_arm' build argument 'catkin_cmake_args' from command line to 'None'
+[1.000s] Level 5:colcon.colcon_core.verb:set package 'robotic_arm' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.000s] DEBUG:colcon.colcon_core.verb:Building package 'robotic_arm' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/polaris0x45/ros2_ws/build/robotic_arm', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/polaris0x45/ros2_ws/install/robotic_arm', 'merge_install': False, 'path': '/home/polaris0x45/ros2_ws/src/mobile_manipulator/robotic_arm', 'symlink_install': False, 'test_result_base': None}
+[1.001s] Level 5:colcon.colcon_core.verb:set package 'mobile_manipulator' build argument 'cmake_args' from command line to 'None'
+[1.001s] Level 5:colcon.colcon_core.verb:set package 'mobile_manipulator' build argument 'cmake_target' from command line to 'None'
+[1.001s] Level 5:colcon.colcon_core.verb:set package 'mobile_manipulator' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.001s] Level 5:colcon.colcon_core.verb:set package 'mobile_manipulator' build argument 'cmake_clean_cache' from command line to 'False'
+[1.001s] Level 5:colcon.colcon_core.verb:set package 'mobile_manipulator' build argument 'cmake_clean_first' from command line to 'False'
+[1.002s] Level 5:colcon.colcon_core.verb:set package 'mobile_manipulator' build argument 'cmake_force_configure' from command line to 'False'
+[1.002s] Level 5:colcon.colcon_core.verb:set package 'mobile_manipulator' build argument 'ament_cmake_args' from command line to 'None'
+[1.002s] Level 5:colcon.colcon_core.verb:set package 'mobile_manipulator' build argument 'catkin_cmake_args' from command line to 'None'
+[1.002s] Level 5:colcon.colcon_core.verb:set package 'mobile_manipulator' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.002s] DEBUG:colcon.colcon_core.verb:Building package 'mobile_manipulator' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/polaris0x45/ros2_ws/build/mobile_manipulator', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/polaris0x45/ros2_ws/install/mobile_manipulator', 'merge_install': False, 'path': '/home/polaris0x45/ros2_ws/src/mobile_manipulator/mobile_manipulator', 'symlink_install': False, 'test_result_base': None}
+[1.002s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[1.004s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[1.005s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/polaris0x45/ros2_ws/src/mobile_manipulator/mobile_base' with build type 'ament_cmake'
+[1.005s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/polaris0x45/ros2_ws/src/mobile_manipulator/mobile_base'
+[1.010s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[1.011s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.011s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.019s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/polaris0x45/ros2_ws/src/mobile_manipulator/robotic_arm' with build type 'ament_cmake'
+[1.020s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/polaris0x45/ros2_ws/src/mobile_manipulator/robotic_arm'
+[1.021s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.021s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.044s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/polaris0x45/ros2_ws/build/mobile_base': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/polaris0x45/ros2_ws/install/robotic_arms_control:/home/polaris0x45/ros2_ws/install/follower:/opt/ros/humble /usr/bin/cmake --build /home/polaris0x45/ros2_ws/build/mobile_base -- -j16 -l16
+[1.053s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/polaris0x45/ros2_ws/build/robotic_arm': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/polaris0x45/ros2_ws/install/robotic_arms_control:/home/polaris0x45/ros2_ws/install/follower:/opt/ros/humble /usr/bin/cmake --build /home/polaris0x45/ros2_ws/build/robotic_arm -- -j16 -l16
+[50.159s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/polaris0x45/ros2_ws/build/robotic_arm' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/polaris0x45/ros2_ws/install/robotic_arms_control:/home/polaris0x45/ros2_ws/install/follower:/opt/ros/humble /usr/bin/cmake --build /home/polaris0x45/ros2_ws/build/robotic_arm -- -j16 -l16
+[50.185s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/polaris0x45/ros2_ws/build/robotic_arm': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/polaris0x45/ros2_ws/install/robotic_arms_control:/home/polaris0x45/ros2_ws/install/follower:/opt/ros/humble /usr/bin/cmake --install /home/polaris0x45/ros2_ws/build/robotic_arm
+[50.209s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robotic_arm)
+[50.211s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/polaris0x45/ros2_ws/build/robotic_arm' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/polaris0x45/ros2_ws/install/robotic_arms_control:/home/polaris0x45/ros2_ws/install/follower:/opt/ros/humble /usr/bin/cmake --install /home/polaris0x45/ros2_ws/build/robotic_arm
+[50.215s] Level 1:colcon.colcon_core.environment:checking '/home/polaris0x45/ros2_ws/install/robotic_arm' for CMake module files
+[50.216s] Level 1:colcon.colcon_core.environment:checking '/home/polaris0x45/ros2_ws/install/robotic_arm' for CMake config files
+[50.217s] Level 1:colcon.colcon_core.shell:create_environment_hook('robotic_arm', 'cmake_prefix_path')
+[50.217s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/polaris0x45/ros2_ws/install/robotic_arm/share/robotic_arm/hook/cmake_prefix_path.ps1'
+[50.218s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/polaris0x45/ros2_ws/install/robotic_arm/share/robotic_arm/hook/cmake_prefix_path.dsv'
+[50.219s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/polaris0x45/ros2_ws/install/robotic_arm/share/robotic_arm/hook/cmake_prefix_path.sh'
+[50.221s] Level 1:colcon.colcon_core.environment:checking '/home/polaris0x45/ros2_ws/install/robotic_arm/bin'
+[50.222s] Level 1:colcon.colcon_core.environment:checking '/home/polaris0x45/ros2_ws/install/robotic_arm/lib/pkgconfig/robotic_arm.pc'
+[50.222s] Level 1:colcon.colcon_core.environment:checking '/home/polaris0x45/ros2_ws/install/robotic_arm/lib/python3.10/site-packages'
+[50.223s] Level 1:colcon.colcon_core.environment:checking '/home/polaris0x45/ros2_ws/install/robotic_arm/bin'
+[50.223s] INFO:colcon.colcon_core.shell:Creating package script '/home/polaris0x45/ros2_ws/install/robotic_arm/share/robotic_arm/package.ps1'
+[50.225s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/polaris0x45/ros2_ws/install/robotic_arm/share/robotic_arm/package.dsv'
+[50.227s] INFO:colcon.colcon_core.shell:Creating package script '/home/polaris0x45/ros2_ws/install/robotic_arm/share/robotic_arm/package.sh'
+[50.229s] INFO:colcon.colcon_core.shell:Creating package script '/home/polaris0x45/ros2_ws/install/robotic_arm/share/robotic_arm/package.bash'
+[50.231s] INFO:colcon.colcon_core.shell:Creating package script '/home/polaris0x45/ros2_ws/install/robotic_arm/share/robotic_arm/package.zsh'
+[50.233s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/polaris0x45/ros2_ws/install/robotic_arm/share/colcon-core/packages/robotic_arm)
+[50.234s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robotic_arm)
+[50.235s] Level 1:colcon.colcon_core.environment:checking '/home/polaris0x45/ros2_ws/install/robotic_arm' for CMake module files
+[50.236s] Level 1:colcon.colcon_core.environment:checking '/home/polaris0x45/ros2_ws/install/robotic_arm' for CMake config files
+[50.237s] Level 1:colcon.colcon_core.shell:create_environment_hook('robotic_arm', 'cmake_prefix_path')
+[50.237s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/polaris0x45/ros2_ws/install/robotic_arm/share/robotic_arm/hook/cmake_prefix_path.ps1'
+[50.238s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/polaris0x45/ros2_ws/install/robotic_arm/share/robotic_arm/hook/cmake_prefix_path.dsv'
+[50.239s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/polaris0x45/ros2_ws/install/robotic_arm/share/robotic_arm/hook/cmake_prefix_path.sh'
+[50.241s] Level 1:colcon.colcon_core.environment:checking '/home/polaris0x45/ros2_ws/install/robotic_arm/bin'
+[50.241s] Level 1:colcon.colcon_core.environment:checking '/home/polaris0x45/ros2_ws/install/robotic_arm/lib/pkgconfig/robotic_arm.pc'
+[50.241s] Level 1:colcon.colcon_core.environment:checking '/home/polaris0x45/ros2_ws/install/robotic_arm/lib/python3.10/site-packages'
+[50.242s] Level 1:colcon.colcon_core.environment:checking '/home/polaris0x45/ros2_ws/install/robotic_arm/bin'
+[50.242s] INFO:colcon.colcon_core.shell:Creating package script '/home/polaris0x45/ros2_ws/install/robotic_arm/share/robotic_arm/package.ps1'
+[50.244s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/polaris0x45/ros2_ws/install/robotic_arm/share/robotic_arm/package.dsv'
+[50.245s] INFO:colcon.colcon_core.shell:Creating package script '/home/polaris0x45/ros2_ws/install/robotic_arm/share/robotic_arm/package.sh'
+[50.246s] INFO:colcon.colcon_core.shell:Creating package script '/home/polaris0x45/ros2_ws/install/robotic_arm/share/robotic_arm/package.bash'
+[50.246s] INFO:colcon.colcon_core.shell:Creating package script '/home/polaris0x45/ros2_ws/install/robotic_arm/share/robotic_arm/package.zsh'
+[50.248s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/polaris0x45/ros2_ws/install/robotic_arm/share/colcon-core/packages/robotic_arm)
+[50.252s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/polaris0x45/ros2_ws/build/mobile_base' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/polaris0x45/ros2_ws/install/robotic_arms_control:/home/polaris0x45/ros2_ws/install/follower:/opt/ros/humble /usr/bin/cmake --build /home/polaris0x45/ros2_ws/build/mobile_base -- -j16 -l16
+[50.256s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/polaris0x45/ros2_ws/build/mobile_base': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/polaris0x45/ros2_ws/install/robotic_arms_control:/home/polaris0x45/ros2_ws/install/follower:/opt/ros/humble /usr/bin/cmake --install /home/polaris0x45/ros2_ws/build/mobile_base
+[50.286s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(mobile_base)
+[50.287s] Level 1:colcon.colcon_core.environment:checking '/home/polaris0x45/ros2_ws/install/mobile_base' for CMake module files
+[50.288s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/polaris0x45/ros2_ws/build/mobile_base' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/polaris0x45/ros2_ws/install/robotic_arms_control:/home/polaris0x45/ros2_ws/install/follower:/opt/ros/humble /usr/bin/cmake --install /home/polaris0x45/ros2_ws/build/mobile_base
+[50.289s] Level 1:colcon.colcon_core.environment:checking '/home/polaris0x45/ros2_ws/install/mobile_base' for CMake config files
+[50.290s] Level 1:colcon.colcon_core.shell:create_environment_hook('mobile_base', 'cmake_prefix_path')
+[50.290s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/polaris0x45/ros2_ws/install/mobile_base/share/mobile_base/hook/cmake_prefix_path.ps1'
+[50.292s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/polaris0x45/ros2_ws/install/mobile_base/share/mobile_base/hook/cmake_prefix_path.dsv'
+[50.294s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/polaris0x45/ros2_ws/install/mobile_base/share/mobile_base/hook/cmake_prefix_path.sh'
+[50.295s] Level 1:colcon.colcon_core.environment:checking '/home/polaris0x45/ros2_ws/install/mobile_base/bin'
+[50.295s] Level 1:colcon.colcon_core.environment:checking '/home/polaris0x45/ros2_ws/install/mobile_base/lib/pkgconfig/mobile_base.pc'
+[50.296s] Level 1:colcon.colcon_core.environment:checking '/home/polaris0x45/ros2_ws/install/mobile_base/lib/python3.10/site-packages'
+[50.296s] Level 1:colcon.colcon_core.environment:checking '/home/polaris0x45/ros2_ws/install/mobile_base/bin'
+[50.297s] INFO:colcon.colcon_core.shell:Creating package script '/home/polaris0x45/ros2_ws/install/mobile_base/share/mobile_base/package.ps1'
+[50.298s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/polaris0x45/ros2_ws/install/mobile_base/share/mobile_base/package.dsv'
+[50.299s] INFO:colcon.colcon_core.shell:Creating package script '/home/polaris0x45/ros2_ws/install/mobile_base/share/mobile_base/package.sh'
+[50.300s] INFO:colcon.colcon_core.shell:Creating package script '/home/polaris0x45/ros2_ws/install/mobile_base/share/mobile_base/package.bash'
+[50.301s] INFO:colcon.colcon_core.shell:Creating package script '/home/polaris0x45/ros2_ws/install/mobile_base/share/mobile_base/package.zsh'
+[50.301s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/polaris0x45/ros2_ws/install/mobile_base/share/colcon-core/packages/mobile_base)
+[50.303s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(mobile_base)
+[50.303s] Level 1:colcon.colcon_core.environment:checking '/home/polaris0x45/ros2_ws/install/mobile_base' for CMake module files
+[50.304s] Level 1:colcon.colcon_core.environment:checking '/home/polaris0x45/ros2_ws/install/mobile_base' for CMake config files
+[50.305s] Level 1:colcon.colcon_core.shell:create_environment_hook('mobile_base', 'cmake_prefix_path')
+[50.305s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/polaris0x45/ros2_ws/install/mobile_base/share/mobile_base/hook/cmake_prefix_path.ps1'
+[50.306s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/polaris0x45/ros2_ws/install/mobile_base/share/mobile_base/hook/cmake_prefix_path.dsv'
+[50.307s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/polaris0x45/ros2_ws/install/mobile_base/share/mobile_base/hook/cmake_prefix_path.sh'
+[50.308s] Level 1:colcon.colcon_core.environment:checking '/home/polaris0x45/ros2_ws/install/mobile_base/bin'
+[50.309s] Level 1:colcon.colcon_core.environment:checking '/home/polaris0x45/ros2_ws/install/mobile_base/lib/pkgconfig/mobile_base.pc'
+[50.309s] Level 1:colcon.colcon_core.environment:checking '/home/polaris0x45/ros2_ws/install/mobile_base/lib/python3.10/site-packages'
+[50.310s] Level 1:colcon.colcon_core.environment:checking '/home/polaris0x45/ros2_ws/install/mobile_base/bin'
+[50.311s] INFO:colcon.colcon_core.shell:Creating package script '/home/polaris0x45/ros2_ws/install/mobile_base/share/mobile_base/package.ps1'
+[50.312s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/polaris0x45/ros2_ws/install/mobile_base/share/mobile_base/package.dsv'
+[50.313s] INFO:colcon.colcon_core.shell:Creating package script '/home/polaris0x45/ros2_ws/install/mobile_base/share/mobile_base/package.sh'
+[50.315s] INFO:colcon.colcon_core.shell:Creating package script '/home/polaris0x45/ros2_ws/install/mobile_base/share/mobile_base/package.bash'
+[50.316s] INFO:colcon.colcon_core.shell:Creating package script '/home/polaris0x45/ros2_ws/install/mobile_base/share/mobile_base/package.zsh'
+[50.317s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/polaris0x45/ros2_ws/install/mobile_base/share/colcon-core/packages/mobile_base)
+[50.318s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/polaris0x45/ros2_ws/src/mobile_manipulator/mobile_manipulator' with build type 'ament_cmake'
+[50.318s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/polaris0x45/ros2_ws/src/mobile_manipulator/mobile_manipulator'
+[50.319s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[50.319s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[50.616s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/polaris0x45/ros2_ws/build/mobile_manipulator': CMAKE_PREFIX_PATH=/home/polaris0x45/ros2_ws/install/robotic_arm:/home/polaris0x45/ros2_ws/install/mobile_base:/home/polaris0x45/ros2_ws/install/mobile_manipulator:/home/polaris0x45/ros2_ws/install/franka_description:/home/polaris0x45/ros2_ws/install/simple_arm:/home/polaris0x45/ros2_ws/install/mobile_arm:/home/polaris0x45/ros2_ws/install/robotic_arms_control:/home/polaris0x45/ros2_ws/install/follower:/opt/ros/humble /usr/bin/cmake /home/polaris0x45/ros2_ws/src/mobile_manipulator/mobile_manipulator -DCMAKE_INSTALL_PREFIX=/home/polaris0x45/ros2_ws/install/mobile_manipulator
+[163.510s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/polaris0x45/ros2_ws/build/mobile_manipulator' returned '0': CMAKE_PREFIX_PATH=/home/polaris0x45/ros2_ws/install/robotic_arm:/home/polaris0x45/ros2_ws/install/mobile_base:/home/polaris0x45/ros2_ws/install/mobile_manipulator:/home/polaris0x45/ros2_ws/install/franka_description:/home/polaris0x45/ros2_ws/install/simple_arm:/home/polaris0x45/ros2_ws/install/mobile_arm:/home/polaris0x45/ros2_ws/install/robotic_arms_control:/home/polaris0x45/ros2_ws/install/follower:/opt/ros/humble /usr/bin/cmake /home/polaris0x45/ros2_ws/src/mobile_manipulator/mobile_manipulator -DCMAKE_INSTALL_PREFIX=/home/polaris0x45/ros2_ws/install/mobile_manipulator
+[163.513s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/polaris0x45/ros2_ws/build/mobile_manipulator': CMAKE_PREFIX_PATH=/home/polaris0x45/ros2_ws/install/robotic_arm:/home/polaris0x45/ros2_ws/install/mobile_base:/home/polaris0x45/ros2_ws/install/mobile_manipulator:/home/polaris0x45/ros2_ws/install/franka_description:/home/polaris0x45/ros2_ws/install/simple_arm:/home/polaris0x45/ros2_ws/install/mobile_arm:/home/polaris0x45/ros2_ws/install/robotic_arms_control:/home/polaris0x45/ros2_ws/install/follower:/opt/ros/humble /usr/bin/cmake --build /home/polaris0x45/ros2_ws/build/mobile_manipulator -- -j16 -l16
+[163.583s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/polaris0x45/ros2_ws/build/mobile_manipulator' returned '0': CMAKE_PREFIX_PATH=/home/polaris0x45/ros2_ws/install/robotic_arm:/home/polaris0x45/ros2_ws/install/mobile_base:/home/polaris0x45/ros2_ws/install/mobile_manipulator:/home/polaris0x45/ros2_ws/install/franka_description:/home/polaris0x45/ros2_ws/install/simple_arm:/home/polaris0x45/ros2_ws/install/mobile_arm:/home/polaris0x45/ros2_ws/install/robotic_arms_control:/home/polaris0x45/ros2_ws/install/follower:/opt/ros/humble /usr/bin/cmake --build /home/polaris0x45/ros2_ws/build/mobile_manipulator -- -j16 -l16
+[163.585s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/polaris0x45/ros2_ws/build/mobile_manipulator': CMAKE_PREFIX_PATH=/home/polaris0x45/ros2_ws/install/robotic_arm:/home/polaris0x45/ros2_ws/install/mobile_base:/home/polaris0x45/ros2_ws/install/mobile_manipulator:/home/polaris0x45/ros2_ws/install/franka_description:/home/polaris0x45/ros2_ws/install/simple_arm:/home/polaris0x45/ros2_ws/install/mobile_arm:/home/polaris0x45/ros2_ws/install/robotic_arms_control:/home/polaris0x45/ros2_ws/install/follower:/opt/ros/humble /usr/bin/cmake --install /home/polaris0x45/ros2_ws/build/mobile_manipulator
+[163.649s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(mobile_manipulator)
+[163.650s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/polaris0x45/ros2_ws/build/mobile_manipulator' returned '0': CMAKE_PREFIX_PATH=/home/polaris0x45/ros2_ws/install/robotic_arm:/home/polaris0x45/ros2_ws/install/mobile_base:/home/polaris0x45/ros2_ws/install/mobile_manipulator:/home/polaris0x45/ros2_ws/install/franka_description:/home/polaris0x45/ros2_ws/install/simple_arm:/home/polaris0x45/ros2_ws/install/mobile_arm:/home/polaris0x45/ros2_ws/install/robotic_arms_control:/home/polaris0x45/ros2_ws/install/follower:/opt/ros/humble /usr/bin/cmake --install /home/polaris0x45/ros2_ws/build/mobile_manipulator
+[163.650s] Level 1:colcon.colcon_core.environment:checking '/home/polaris0x45/ros2_ws/install/mobile_manipulator' for CMake module files
+[163.651s] Level 1:colcon.colcon_core.environment:checking '/home/polaris0x45/ros2_ws/install/mobile_manipulator' for CMake config files
+[163.652s] Level 1:colcon.colcon_core.shell:create_environment_hook('mobile_manipulator', 'cmake_prefix_path')
+[163.652s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/polaris0x45/ros2_ws/install/mobile_manipulator/share/mobile_manipulator/hook/cmake_prefix_path.ps1'
+[163.653s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/polaris0x45/ros2_ws/install/mobile_manipulator/share/mobile_manipulator/hook/cmake_prefix_path.dsv'
+[163.653s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/polaris0x45/ros2_ws/install/mobile_manipulator/share/mobile_manipulator/hook/cmake_prefix_path.sh'
+[163.654s] Level 1:colcon.colcon_core.environment:checking '/home/polaris0x45/ros2_ws/install/mobile_manipulator/bin'
+[163.654s] Level 1:colcon.colcon_core.environment:checking '/home/polaris0x45/ros2_ws/install/mobile_manipulator/lib/pkgconfig/mobile_manipulator.pc'
+[163.654s] Level 1:colcon.colcon_core.environment:checking '/home/polaris0x45/ros2_ws/install/mobile_manipulator/lib/python3.10/site-packages'
+[163.655s] Level 1:colcon.colcon_core.environment:checking '/home/polaris0x45/ros2_ws/install/mobile_manipulator/bin'
+[163.655s] INFO:colcon.colcon_core.shell:Creating package script '/home/polaris0x45/ros2_ws/install/mobile_manipulator/share/mobile_manipulator/package.ps1'
+[163.656s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/polaris0x45/ros2_ws/install/mobile_manipulator/share/mobile_manipulator/package.dsv'
+[163.656s] INFO:colcon.colcon_core.shell:Creating package script '/home/polaris0x45/ros2_ws/install/mobile_manipulator/share/mobile_manipulator/package.sh'
+[163.657s] INFO:colcon.colcon_core.shell:Creating package script '/home/polaris0x45/ros2_ws/install/mobile_manipulator/share/mobile_manipulator/package.bash'
+[163.657s] INFO:colcon.colcon_core.shell:Creating package script '/home/polaris0x45/ros2_ws/install/mobile_manipulator/share/mobile_manipulator/package.zsh'
+[163.658s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/polaris0x45/ros2_ws/install/mobile_manipulator/share/colcon-core/packages/mobile_manipulator)
+[163.658s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(mobile_manipulator)
+[163.659s] Level 1:colcon.colcon_core.environment:checking '/home/polaris0x45/ros2_ws/install/mobile_manipulator' for CMake module files
+[163.659s] Level 1:colcon.colcon_core.environment:checking '/home/polaris0x45/ros2_ws/install/mobile_manipulator' for CMake config files
+[163.660s] Level 1:colcon.colcon_core.shell:create_environment_hook('mobile_manipulator', 'cmake_prefix_path')
+[163.660s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/polaris0x45/ros2_ws/install/mobile_manipulator/share/mobile_manipulator/hook/cmake_prefix_path.ps1'
+[163.661s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/polaris0x45/ros2_ws/install/mobile_manipulator/share/mobile_manipulator/hook/cmake_prefix_path.dsv'
+[163.661s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/polaris0x45/ros2_ws/install/mobile_manipulator/share/mobile_manipulator/hook/cmake_prefix_path.sh'
+[163.662s] Level 1:colcon.colcon_core.environment:checking '/home/polaris0x45/ros2_ws/install/mobile_manipulator/bin'
+[163.662s] Level 1:colcon.colcon_core.environment:checking '/home/polaris0x45/ros2_ws/install/mobile_manipulator/lib/pkgconfig/mobile_manipulator.pc'
+[163.662s] Level 1:colcon.colcon_core.environment:checking '/home/polaris0x45/ros2_ws/install/mobile_manipulator/lib/python3.10/site-packages'
+[163.662s] Level 1:colcon.colcon_core.environment:checking '/home/polaris0x45/ros2_ws/install/mobile_manipulator/bin'
+[163.663s] INFO:colcon.colcon_core.shell:Creating package script '/home/polaris0x45/ros2_ws/install/mobile_manipulator/share/mobile_manipulator/package.ps1'
+[163.663s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/polaris0x45/ros2_ws/install/mobile_manipulator/share/mobile_manipulator/package.dsv'
+[163.664s] INFO:colcon.colcon_core.shell:Creating package script '/home/polaris0x45/ros2_ws/install/mobile_manipulator/share/mobile_manipulator/package.sh'
+[163.664s] INFO:colcon.colcon_core.shell:Creating package script '/home/polaris0x45/ros2_ws/install/mobile_manipulator/share/mobile_manipulator/package.bash'
+[163.665s] INFO:colcon.colcon_core.shell:Creating package script '/home/polaris0x45/ros2_ws/install/mobile_manipulator/share/mobile_manipulator/package.zsh'
+[163.665s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/polaris0x45/ros2_ws/install/mobile_manipulator/share/colcon-core/packages/mobile_manipulator)
+[163.666s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[163.666s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[163.667s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[163.667s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[163.764s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.notify_send': Could not find 'notify-send'
+[163.765s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[163.765s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[163.765s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[163.765s] DEBUG:colcon.colcon_notification.desktop_notification.notify2:Failed to initialize notify2: org.freedesktop.DBus.Error.FileNotFound: Failed to connect to socket /run/user/1000/bus: No such file or directory
+[163.765s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[163.765s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/polaris0x45/ros2_ws/install/local_setup.ps1'
+[163.767s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/polaris0x45/ros2_ws/install/_local_setup_util_ps1.py'
+[163.768s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/polaris0x45/ros2_ws/install/setup.ps1'
+[163.769s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/polaris0x45/ros2_ws/install/local_setup.sh'
+[163.770s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/polaris0x45/ros2_ws/install/_local_setup_util_sh.py'
+[163.770s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/polaris0x45/ros2_ws/install/setup.sh'
+[163.772s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/polaris0x45/ros2_ws/install/local_setup.bash'
+[163.772s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/polaris0x45/ros2_ws/install/setup.bash'
+[163.774s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/polaris0x45/ros2_ws/install/local_setup.zsh'
+[163.774s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/polaris0x45/ros2_ws/install/setup.zsh'

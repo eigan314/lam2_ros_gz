@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<sdf version="1.7">
+  <model name="mobile_manipulator">
+    <pose>0 0 0 0 0 0</pose>
+
+    <!-- UR5 Robotic Arm -->
+    <include>
+      <uri>model://ur5_arm</uri>
+      <name>ur5_arm</name>
+      <pose>0 0 0 0 0 0</pose>
+    </include>
+
+  </model>
+</sdf>

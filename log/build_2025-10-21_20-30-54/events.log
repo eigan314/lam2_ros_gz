@@ -1,0 +1,2669 @@
+[0.000000] (-) TimerEvent: {}
+[0.001070] (-) JobUnselected: {'identifier': 'follower'}
+[0.001284] (mobile_base) JobQueued: {'identifier': 'mobile_base', 'dependencies': OrderedDict()}
+[0.001429] (robotic_arm) JobQueued: {'identifier': 'robotic_arm', 'dependencies': OrderedDict()}
+[0.001488] (mobile_manipulator) JobQueued: {'identifier': 'mobile_manipulator', 'dependencies': OrderedDict([('mobile_base', '/home/polaris0x45/ros2_ws/install/mobile_base'), ('robotic_arm', '/home/polaris0x45/ros2_ws/install/robotic_arm')])}
+[0.001548] (mobile_base) JobStarted: {'identifier': 'mobile_base'}
+[0.078273] (robotic_arm) JobStarted: {'identifier': 'robotic_arm'}
+[0.095993] (mobile_base) JobProgress: {'identifier': 'mobile_base', 'progress': 'cmake'}
+[0.096192] (-) TimerEvent: {}
+[0.101716] (mobile_base) JobProgress: {'identifier': 'mobile_base', 'progress': 'build'}
+[0.105517] (mobile_base) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/polaris0x45/ros2_ws/build/mobile_base', '--', '-j16', '-l16'], 'cwd': '/home/polaris0x45/ros2_ws/build/mobile_base', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'polaris0x45'), ('SHLVL', '3'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/polaris0x45'), ('OLDPWD', '/home/polaris0x45/ros2_ws'), ('GAZEBO_MASTER_URI', 'http://127.0.0.1:11346'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/polaris0x45/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'polaris0x45'), ('NAME', 'Delta'), ('WSL_INTEROP', '/run/WSL/89278_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', '/home/polaris0x45/ros2_ws/src/follower/models:/home/polaris0x45/ros2_ws/src/follower/models::/home/polaris0x45/ros2_ws/src/follower/models:/home/polaris0x45/ros2_ws/src/follower/models:/home/polaris0x45/ros2_ws/src/follower/models'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.9/bin:/mnt/c/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.9/libnvvp:/mnt/c/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.9/bin:/mnt/c/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.9/libnvvp:/mnt/c/Program Files/Microsoft MPI/Bin/:/mnt/c/Program Files/Common Files/Oracle/Java/javapath:/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath:/mnt/c/Python310/Scripts/:/mnt/c/Python310/:/mnt/c/Program Files (x86)/Common Files/Intel/Shared Libraries/redist/intel64/compiler:/mnt/c/windows/system32:/mnt/c/windows:/mnt/c/windows/System32/Wbem:/mnt/c/windows/System32/WindowsPowerShell/v1.0/:/mnt/c/windows/System32/OpenSSH/:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA NvDLISR:/mnt/c/Program Files/MATLAB/R2023a/bin:/mnt/c/Program Files/MATLAB/R2022b/bin:/mnt/c/ProgramData/chocolatey/bin:/mnt/c/tools/Manim/Scripts:/mnt/c/Program Files/dotnet/:/mnt/c/Program Files/MATLAB/R2023b/runtime/win64:/mnt/c/Program Files/MATLAB/R2023b/bin:/mnt/d/MATLAB/R2023a/bin:/mnt/c/Program Files/Java/jdk-11/bin:/mnt/c/Program Files/PuTTY/:/mnt/c/Program Files (x86)/Windows Kits/8.1/Windows Performance Toolkit/:/mnt/c/Program Files/Microsoft SQL Server/150/Tools/Binn/:/mnt/c/Program Files/MSC.Software/Adams Student Edition/2024_1/bin:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files/Git LFS:/mnt/d/cursor/resources/app/bin:/mnt/c/Program Files/Docker/Docker/resources/bin:/mnt/c/Program Files/NVIDIA Corporation/Nsight Compute 2025.2.0/:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR:/mnt/c/Program Files/CMake/bin:/mnt/c/Users/DHRUV/.cargo/bin:/mnt/c/Users/DHRUV/miniconda3:/mnt/d/cursor/resources/app/bin:/mnt/c/Users/DHRUV/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/DHRUV/AppData/Local/Microsoft/WinGet/Links:/mnt/c/Users/DHRUV/.cursor/extensions/ms-python.debugpy-2025.14.1-win32-x64/bundled/scripts/noConfigScripts:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000/'), ('DISPLAY', ':0'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/polaris0x45/ros2_ws/install/mobile_manipulator:/home/polaris0x45/ros2_ws/install/robotic_arm:/home/polaris0x45/ros2_ws/install/mobile_base:/home/polaris0x45/ros2_ws/install/robotic_arms_control:/home/polaris0x45/ros2_ws/install/franka_description:/home/polaris0x45/ros2_ws/install/simple_arm:/home/polaris0x45/ros2_ws/install/mobile_arm:/home/polaris0x45/ros2_ws/install/follower:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/polaris0x45/ros2_ws/build/mobile_base'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/polaris0x45/ros2_ws/build/robotic_arms_control:/home/polaris0x45/ros2_ws/install/robotic_arms_control/lib/python3.10/site-packages:/home/polaris0x45/ros2_ws/build/follower:/home/polaris0x45/ros2_ws/install/follower/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('CMAKE_PREFIX_PATH', '/home/polaris0x45/ros2_ws/install/mobile_manipulator:/home/polaris0x45/ros2_ws/install/robotic_arm:/home/polaris0x45/ros2_ws/install/mobile_base:/home/polaris0x45/ros2_ws/install/franka_description:/home/polaris0x45/ros2_ws/install/simple_arm:/home/polaris0x45/ros2_ws/install/mobile_arm:/home/polaris0x45/ros2_ws/install/robotic_arms_control:/home/polaris0x45/ros2_ws/install/follower:/opt/ros/humble'), ('WSLENV', '')]), 'shell': False}
+[0.124515] (robotic_arm) JobProgress: {'identifier': 'robotic_arm', 'progress': 'cmake'}
+[0.132016] (robotic_arm) Command: {'cmd': ['/usr/bin/cmake', '/home/polaris0x45/ros2_ws/src/mobile_manipulator/robotic_arm', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/home/polaris0x45/ros2_ws/install/robotic_arm'], 'cwd': '/home/polaris0x45/ros2_ws/build/robotic_arm', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'polaris0x45'), ('SHLVL', '3'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/polaris0x45'), ('OLDPWD', '/home/polaris0x45/ros2_ws'), ('GAZEBO_MASTER_URI', 'http://127.0.0.1:11346'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/polaris0x45/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'polaris0x45'), ('NAME', 'Delta'), ('WSL_INTEROP', '/run/WSL/89278_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', '/home/polaris0x45/ros2_ws/src/follower/models:/home/polaris0x45/ros2_ws/src/follower/models::/home/polaris0x45/ros2_ws/src/follower/models:/home/polaris0x45/ros2_ws/src/follower/models:/home/polaris0x45/ros2_ws/src/follower/models'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.9/bin:/mnt/c/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.9/libnvvp:/mnt/c/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.9/bin:/mnt/c/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.9/libnvvp:/mnt/c/Program Files/Microsoft MPI/Bin/:/mnt/c/Program Files/Common Files/Oracle/Java/javapath:/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath:/mnt/c/Python310/Scripts/:/mnt/c/Python310/:/mnt/c/Program Files (x86)/Common Files/Intel/Shared Libraries/redist/intel64/compiler:/mnt/c/windows/system32:/mnt/c/windows:/mnt/c/windows/System32/Wbem:/mnt/c/windows/System32/WindowsPowerShell/v1.0/:/mnt/c/windows/System32/OpenSSH/:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA NvDLISR:/mnt/c/Program Files/MATLAB/R2023a/bin:/mnt/c/Program Files/MATLAB/R2022b/bin:/mnt/c/ProgramData/chocolatey/bin:/mnt/c/tools/Manim/Scripts:/mnt/c/Program Files/dotnet/:/mnt/c/Program Files/MATLAB/R2023b/runtime/win64:/mnt/c/Program Files/MATLAB/R2023b/bin:/mnt/d/MATLAB/R2023a/bin:/mnt/c/Program Files/Java/jdk-11/bin:/mnt/c/Program Files/PuTTY/:/mnt/c/Program Files (x86)/Windows Kits/8.1/Windows Performance Toolkit/:/mnt/c/Program Files/Microsoft SQL Server/150/Tools/Binn/:/mnt/c/Program Files/MSC.Software/Adams Student Edition/2024_1/bin:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files/Git LFS:/mnt/d/cursor/resources/app/bin:/mnt/c/Program Files/Docker/Docker/resources/bin:/mnt/c/Program Files/NVIDIA Corporation/Nsight Compute 2025.2.0/:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR:/mnt/c/Program Files/CMake/bin:/mnt/c/Users/DHRUV/.cargo/bin:/mnt/c/Users/DHRUV/miniconda3:/mnt/d/cursor/resources/app/bin:/mnt/c/Users/DHRUV/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/DHRUV/AppData/Local/Microsoft/WinGet/Links:/mnt/c/Users/DHRUV/.cursor/extensions/ms-python.debugpy-2025.14.1-win32-x64/bundled/scripts/noConfigScripts:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000/'), ('DISPLAY', ':0'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/polaris0x45/ros2_ws/install/mobile_manipulator:/home/polaris0x45/ros2_ws/install/robotic_arm:/home/polaris0x45/ros2_ws/install/mobile_base:/home/polaris0x45/ros2_ws/install/robotic_arms_control:/home/polaris0x45/ros2_ws/install/franka_description:/home/polaris0x45/ros2_ws/install/simple_arm:/home/polaris0x45/ros2_ws/install/mobile_arm:/home/polaris0x45/ros2_ws/install/follower:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/polaris0x45/ros2_ws/build/robotic_arm'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/polaris0x45/ros2_ws/build/robotic_arms_control:/home/polaris0x45/ros2_ws/install/robotic_arms_control/lib/python3.10/site-packages:/home/polaris0x45/ros2_ws/build/follower:/home/polaris0x45/ros2_ws/install/follower/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('CMAKE_PREFIX_PATH', '/home/polaris0x45/ros2_ws/install/mobile_manipulator:/home/polaris0x45/ros2_ws/install/robotic_arm:/home/polaris0x45/ros2_ws/install/mobile_base:/home/polaris0x45/ros2_ws/install/franka_description:/home/polaris0x45/ros2_ws/install/simple_arm:/home/polaris0x45/ros2_ws/install/mobile_arm:/home/polaris0x45/ros2_ws/install/robotic_arms_control:/home/polaris0x45/ros2_ws/install/follower:/opt/ros/humble'), ('WSLENV', '')]), 'shell': False}
+[0.196474] (-) TimerEvent: {}
+[0.293400] (robotic_arm) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.296712] (-) TimerEvent: {}
+[0.328427] (mobile_base) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.396989] (-) TimerEvent: {}
+[0.497756] (-) TimerEvent: {}
+[0.598444] (-) TimerEvent: {}
+[0.699168] (-) TimerEvent: {}
+[0.761612] (mobile_base) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[0.762249] (robotic_arm) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[0.799405] (-) TimerEvent: {}
+[0.828313] (mobile_base) StdoutLine: {'line': b'-- Found rclcpp: 16.0.15 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[0.828960] (robotic_arm) StdoutLine: {'line': b'-- Found rclcpp: 16.0.15 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[0.899657] (-) TimerEvent: {}
+[1.000355] (-) TimerEvent: {}
+[1.101104] (-) TimerEvent: {}
+[1.202083] (-) TimerEvent: {}
+[1.302906] (-) TimerEvent: {}
+[1.403664] (-) TimerEvent: {}
+[1.408040] (robotic_arm) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[1.408507] (mobile_base) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[1.422661] (robotic_arm) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[1.423083] (mobile_base) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[1.454429] (mobile_base) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[1.455046] (robotic_arm) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[1.503921] (-) TimerEvent: {}
+[1.507537] (robotic_arm) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.507915] (mobile_base) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.567595] (mobile_base) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.568270] (robotic_arm) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.604152] (-) TimerEvent: {}
+[1.704883] (-) TimerEvent: {}
+[1.730111] (mobile_base) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[1.730527] (robotic_arm) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[1.739129] (mobile_base) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[1.739536] (robotic_arm) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[1.805109] (-) TimerEvent: {}
+[1.905871] (-) TimerEvent: {}
+[2.006714] (-) TimerEvent: {}
+[2.107442] (-) TimerEvent: {}
+[2.208220] (-) TimerEvent: {}
+[2.309070] (-) TimerEvent: {}
+[2.409952] (-) TimerEvent: {}
+[2.510728] (-) TimerEvent: {}
+[2.611484] (-) TimerEvent: {}
+[2.712301] (-) TimerEvent: {}
+[2.813116] (-) TimerEvent: {}
+[2.913998] (-) TimerEvent: {}
+[3.014719] (-) TimerEvent: {}
+[3.115563] (-) TimerEvent: {}
+[3.216387] (-) TimerEvent: {}
+[3.317172] (-) TimerEvent: {}
+[3.417994] (-) TimerEvent: {}
+[3.518817] (-) TimerEvent: {}
+[3.619580] (-) TimerEvent: {}
+[3.720433] (-) TimerEvent: {}
+[3.821107] (-) TimerEvent: {}
+[3.921936] (-) TimerEvent: {}
+[4.022638] (-) TimerEvent: {}
+[4.123350] (-) TimerEvent: {}
+[4.224154] (-) TimerEvent: {}
+[4.324916] (-) TimerEvent: {}
+[4.425910] (-) TimerEvent: {}
+[4.526692] (-) TimerEvent: {}
+[4.627384] (-) TimerEvent: {}
+[4.728160] (-) TimerEvent: {}
+[4.828884] (-) TimerEvent: {}
+[4.929758] (-) TimerEvent: {}
+[5.030501] (-) TimerEvent: {}
+[5.131271] (-) TimerEvent: {}
+[5.232037] (-) TimerEvent: {}
+[5.332821] (-) TimerEvent: {}
+[5.433757] (-) TimerEvent: {}
+[5.534832] (-) TimerEvent: {}
+[5.635670] (-) TimerEvent: {}
+[5.736428] (-) TimerEvent: {}
+[5.837147] (-) TimerEvent: {}
+[5.937994] (-) TimerEvent: {}
+[6.038739] (-) TimerEvent: {}
+[6.139559] (-) TimerEvent: {}
+[6.240331] (-) TimerEvent: {}
+[6.340982] (-) TimerEvent: {}
+[6.441839] (-) TimerEvent: {}
+[6.542696] (-) TimerEvent: {}
+[6.643488] (-) TimerEvent: {}
+[6.744213] (-) TimerEvent: {}
+[6.845059] (-) TimerEvent: {}
+[6.945973] (-) TimerEvent: {}
+[7.046717] (-) TimerEvent: {}
+[7.147541] (-) TimerEvent: {}
+[7.248418] (-) TimerEvent: {}
+[7.349376] (-) TimerEvent: {}
+[7.450161] (-) TimerEvent: {}
+[7.550887] (-) TimerEvent: {}
+[7.651693] (-) TimerEvent: {}
+[7.752359] (-) TimerEvent: {}
+[7.853074] (-) TimerEvent: {}
+[7.953951] (-) TimerEvent: {}
+[8.054707] (-) TimerEvent: {}
+[8.155501] (-) TimerEvent: {}
+[8.256315] (-) TimerEvent: {}
+[8.356975] (-) TimerEvent: {}
+[8.457770] (-) TimerEvent: {}
+[8.558481] (-) TimerEvent: {}
+[8.659282] (-) TimerEvent: {}
+[8.760060] (-) TimerEvent: {}
+[8.860845] (-) TimerEvent: {}
+[8.961745] (-) TimerEvent: {}
+[9.062499] (-) TimerEvent: {}
+[9.163228] (-) TimerEvent: {}
+[9.264054] (-) TimerEvent: {}
+[9.364796] (-) TimerEvent: {}
+[9.465648] (-) TimerEvent: {}
+[9.566351] (-) TimerEvent: {}
+[9.667131] (-) TimerEvent: {}
+[9.767912] (-) TimerEvent: {}
+[9.868813] (-) TimerEvent: {}
+[9.969583] (-) TimerEvent: {}
+[10.070290] (-) TimerEvent: {}
+[10.171021] (-) TimerEvent: {}
+[10.271699] (-) TimerEvent: {}
+[10.372479] (-) TimerEvent: {}
+[10.463296] (robotic_arm) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[10.464742] (mobile_base) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[10.472792] (-) TimerEvent: {}
+[10.573593] (-) TimerEvent: {}
+[10.674282] (-) TimerEvent: {}
+[10.713206] (robotic_arm) StdoutLine: {'line': b'-- Found geometry_msgs: 4.9.0 (/opt/ros/humble/share/geometry_msgs/cmake)\n'}
+[10.713773] (mobile_base) StdoutLine: {'line': b'-- Found geometry_msgs: 4.9.0 (/opt/ros/humble/share/geometry_msgs/cmake)\n'}
+[10.761662] (mobile_base) StdoutLine: {'line': b'-- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)\n'}
+[10.762094] (robotic_arm) StdoutLine: {'line': b'-- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)\n'}
+[10.774554] (-) TimerEvent: {}
+[10.830519] (robotic_arm) StdoutLine: {'line': b'-- Found trajectory_msgs: 4.9.0 (/opt/ros/humble/share/trajectory_msgs/cmake)\n'}
+[10.830966] (mobile_base) StdoutLine: {'line': b'-- Found nav_msgs: 4.9.0 (/opt/ros/humble/share/nav_msgs/cmake)\n'}
+[10.874807] (-) TimerEvent: {}
+[10.888839] (robotic_arm) StdoutLine: {'line': b'-- Found control_msgs: 4.8.0 (/opt/ros/humble/share/control_msgs/cmake)\n'}
+[10.893068] (mobile_base) StdoutLine: {'line': b'-- Found tf2: 0.25.16 (/opt/ros/humble/share/tf2/cmake)\n'}
+[10.913548] (mobile_base) StdoutLine: {'line': b'-- Found tf2_ros: 0.25.16 (/opt/ros/humble/share/tf2_ros/cmake)\n'}
+[10.975051] (-) TimerEvent: {}
+[11.075732] (-) TimerEvent: {}
+[11.097588] (robotic_arm) StdoutLine: {'line': b'-- Found tf2: 0.25.16 (/opt/ros/humble/share/tf2/cmake)\n'}
+[11.110213] (robotic_arm) StdoutLine: {'line': b'-- Found tf2_ros: 0.25.16 (/opt/ros/humble/share/tf2_ros/cmake)\n'}
+[11.175975] (-) TimerEvent: {}
+[11.225547] (mobile_base) StdoutLine: {'line': b'-- Found robot_state_publisher: 3.0.3 (/opt/ros/humble/share/robot_state_publisher/cmake)\n'}
+[11.249362] (mobile_base) StdoutLine: {'line': b'-- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)\n'}
+[11.254569] (mobile_base) StdoutLine: {'line': b'-- Ensuring Eigen3 include directory is part of orocos-kdl CMake target\n'}
+[11.276434] (-) TimerEvent: {}
+[11.279156] (robotic_arm) StdoutLine: {'line': b'-- Found robot_state_publisher: 3.0.3 (/opt/ros/humble/share/robot_state_publisher/cmake)\n'}
+[11.291154] (robotic_arm) StdoutLine: {'line': b'-- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)\n'}
+[11.295773] (robotic_arm) StdoutLine: {'line': b'-- Ensuring Eigen3 include directory is part of orocos-kdl CMake target\n'}
+[11.376678] (-) TimerEvent: {}
+[11.477431] (-) TimerEvent: {}
+[11.578191] (-) TimerEvent: {}
+[11.679003] (-) TimerEvent: {}
+[11.779759] (-) TimerEvent: {}
+[11.880841] (-) TimerEvent: {}
+[11.981997] (-) TimerEvent: {}
+[12.082713] (-) TimerEvent: {}
+[12.183522] (-) TimerEvent: {}
+[12.284344] (-) TimerEvent: {}
+[12.385049] (-) TimerEvent: {}
+[12.485822] (-) TimerEvent: {}
+[12.586568] (-) TimerEvent: {}
+[12.687277] (-) TimerEvent: {}
+[12.788026] (-) TimerEvent: {}
+[12.888840] (-) TimerEvent: {}
+[12.989769] (-) TimerEvent: {}
+[13.090546] (-) TimerEvent: {}
+[13.191338] (-) TimerEvent: {}
+[13.292173] (-) TimerEvent: {}
+[13.342069] (mobile_base) StdoutLine: {'line': b'-- Found gazebo_ros: 3.9.0 (/opt/ros/humble/share/gazebo_ros/cmake)\n'}
+[13.342508] (robotic_arm) StdoutLine: {'line': b'-- Found gazebo_ros: 3.9.0 (/opt/ros/humble/share/gazebo_ros/cmake)\n'}
+[13.392443] (-) TimerEvent: {}
+[13.480077] (robotic_arm) StdoutLine: {'line': b'-- Found DART: /usr/include (Required is at least version "6.6") found components: dart \n'}
+[13.480731] (mobile_base) StdoutLine: {'line': b'-- Found DART: /usr/include (Required is at least version "6.6") found components: dart \n'}
+[13.492708] (-) TimerEvent: {}
+[13.593473] (-) TimerEvent: {}
+[13.617745] (mobile_base) StdoutLine: {'line': b'-- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found version "3.12.4") \n'}
+[13.619213] (robotic_arm) StdoutLine: {'line': b'-- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found version "3.12.4") \n'}
+[13.626230] (robotic_arm) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[13.626645] (mobile_base) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[13.652262] (mobile_base) StdoutLine: {'line': b'-- Searching for dependencies of ignition-math6\n'}
+[13.652685] (robotic_arm) StdoutLine: {'line': b'-- Searching for dependencies of ignition-math6\n'}
+[13.660001] (mobile_base) StdoutLine: {'line': b'-- Looking for OGRE...\n'}
+[13.660947] (robotic_arm) StdoutLine: {'line': b'-- Looking for OGRE...\n'}
+[13.678845] (robotic_arm) StdoutLine: {'line': b'-- Found Ogre Ghadamon (1.9.0)\n'}
+[13.679273] (mobile_base) StdoutLine: {'line': b'-- Found Ogre Ghadamon (1.9.0)\n'}
+[13.680184] (robotic_arm) StdoutLine: {'line': b'-- Found OGRE: optimized;/usr/lib/x86_64-linux-gnu/libOgreMain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreMain.so\n'}
+[13.680456] (mobile_base) StdoutLine: {'line': b'-- Found OGRE: optimized;/usr/lib/x86_64-linux-gnu/libOgreMain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreMain.so\n'}
+[13.693687] (-) TimerEvent: {}
+[13.711274] (robotic_arm) StdoutLine: {'line': b'-- Looking for OGRE_Paging...\n'}
+[13.712109] (robotic_arm) StdoutLine: {'line': b'-- Found OGRE_Paging: optimized;/usr/lib/x86_64-linux-gnu/libOgrePaging.so;debug;/usr/lib/x86_64-linux-gnu/libOgrePaging.so\n'}
+[13.713399] (robotic_arm) StdoutLine: {'line': b'-- Looking for OGRE_Terrain...\n'}
+[13.714122] (robotic_arm) StdoutLine: {'line': b'-- Found OGRE_Terrain: optimized;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so\n'}
+[13.714357] (robotic_arm) StdoutLine: {'line': b'-- Looking for OGRE_Property...\n'}
+[13.714544] (robotic_arm) StdoutLine: {'line': b'-- Found OGRE_Property: optimized;/usr/lib/x86_64-linux-gnu/libOgreProperty.so;debug;/usr/lib/x86_64-linux-gnu/libOgreProperty.so\n'}
+[13.714729] (robotic_arm) StdoutLine: {'line': b'-- Looking for OGRE_RTShaderSystem...\n'}
+[13.715200] (robotic_arm) StdoutLine: {'line': b'-- Found OGRE_RTShaderSystem: optimized;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so;debug;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so\n'}
+[13.715601] (robotic_arm) StdoutLine: {'line': b'-- Looking for OGRE_Volume...\n'}
+[13.715786] (robotic_arm) StdoutLine: {'line': b'-- Found OGRE_Volume: optimized;/usr/lib/x86_64-linux-gnu/libOgreVolume.so;debug;/usr/lib/x86_64-linux-gnu/libOgreVolume.so\n'}
+[13.715951] (robotic_arm) StdoutLine: {'line': b'-- Looking for OGRE_Overlay...\n'}
+[13.716110] (robotic_arm) StdoutLine: {'line': b'-- Found OGRE_Overlay: optimized;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so;debug;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so\n'}
+[13.716729] (mobile_base) StdoutLine: {'line': b'-- Looking for OGRE_Paging...\n'}
+[13.718142] (mobile_base) StdoutLine: {'line': b'-- Found OGRE_Paging: optimized;/usr/lib/x86_64-linux-gnu/libOgrePaging.so;debug;/usr/lib/x86_64-linux-gnu/libOgrePaging.so\n'}
+[13.718765] (mobile_base) StdoutLine: {'line': b'-- Looking for OGRE_Terrain...\n'}
+[13.719297] (mobile_base) StdoutLine: {'line': b'-- Found OGRE_Terrain: optimized;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so\n'}
+[13.719777] (mobile_base) StdoutLine: {'line': b'-- Looking for OGRE_Property...\n'}
+[13.720643] (mobile_base) StdoutLine: {'line': b'-- Found OGRE_Property: optimized;/usr/lib/x86_64-linux-gnu/libOgreProperty.so;debug;/usr/lib/x86_64-linux-gnu/libOgreProperty.so\n'}
+[13.720919] (mobile_base) StdoutLine: {'line': b'-- Looking for OGRE_RTShaderSystem...\n'}
+[13.721326] (mobile_base) StdoutLine: {'line': b'-- Found OGRE_RTShaderSystem: optimized;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so;debug;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so\n'}
+[13.721576] (mobile_base) StdoutLine: {'line': b'-- Looking for OGRE_Volume...\n'}
+[13.721757] (mobile_base) StdoutLine: {'line': b'-- Found OGRE_Volume: optimized;/usr/lib/x86_64-linux-gnu/libOgreVolume.so;debug;/usr/lib/x86_64-linux-gnu/libOgreVolume.so\n'}
+[13.721931] (mobile_base) StdoutLine: {'line': b'-- Looking for OGRE_Overlay...\n'}
+[13.722087] (mobile_base) StdoutLine: {'line': b'-- Found OGRE_Overlay: optimized;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so;debug;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so\n'}
+[13.793955] (-) TimerEvent: {}
+[13.894712] (-) TimerEvent: {}
+[13.995440] (-) TimerEvent: {}
+[14.096321] (-) TimerEvent: {}
+[14.197106] (-) TimerEvent: {}
+[14.297939] (-) TimerEvent: {}
+[14.398746] (-) TimerEvent: {}
+[14.499453] (-) TimerEvent: {}
+[14.600201] (-) TimerEvent: {}
+[14.701007] (-) TimerEvent: {}
+[14.801940] (-) TimerEvent: {}
+[14.902710] (-) TimerEvent: {}
+[15.003465] (-) TimerEvent: {}
+[15.104340] (-) TimerEvent: {}
+[15.205042] (-) TimerEvent: {}
+[15.305913] (-) TimerEvent: {}
+[15.406609] (-) TimerEvent: {}
+[15.507325] (-) TimerEvent: {}
+[15.608148] (-) TimerEvent: {}
+[15.708886] (-) TimerEvent: {}
+[15.809736] (-) TimerEvent: {}
+[15.910446] (-) TimerEvent: {}
+[16.011272] (-) TimerEvent: {}
+[16.112110] (-) TimerEvent: {}
+[16.212865] (-) TimerEvent: {}
+[16.313807] (-) TimerEvent: {}
+[16.414719] (-) TimerEvent: {}
+[16.515530] (-) TimerEvent: {}
+[16.616268] (-) TimerEvent: {}
+[16.717048] (-) TimerEvent: {}
+[16.817904] (-) TimerEvent: {}
+[16.918661] (-) TimerEvent: {}
+[17.019519] (-) TimerEvent: {}
+[17.120371] (-) TimerEvent: {}
+[17.221156] (-) TimerEvent: {}
+[17.322012] (-) TimerEvent: {}
+[17.422861] (-) TimerEvent: {}
+[17.523607] (-) TimerEvent: {}
+[17.624426] (-) TimerEvent: {}
+[17.725162] (-) TimerEvent: {}
+[17.826053] (-) TimerEvent: {}
+[17.926753] (-) TimerEvent: {}
+[18.027482] (-) TimerEvent: {}
+[18.128196] (-) TimerEvent: {}
+[18.228960] (-) TimerEvent: {}
+[18.329927] (-) TimerEvent: {}
+[18.430714] (-) TimerEvent: {}
+[18.531480] (-) TimerEvent: {}
+[18.632249] (-) TimerEvent: {}
+[18.733079] (-) TimerEvent: {}
+[18.833964] (-) TimerEvent: {}
+[18.934779] (-) TimerEvent: {}
+[19.035574] (-) TimerEvent: {}
+[19.136407] (-) TimerEvent: {}
+[19.237147] (-) TimerEvent: {}
+[19.338018] (-) TimerEvent: {}
+[19.438807] (-) TimerEvent: {}
+[19.539534] (-) TimerEvent: {}
+[19.640317] (-) TimerEvent: {}
+[19.741121] (-) TimerEvent: {}
+[19.842038] (-) TimerEvent: {}
+[19.942757] (-) TimerEvent: {}
+[20.043495] (-) TimerEvent: {}
+[20.144260] (-) TimerEvent: {}
+[20.244990] (-) TimerEvent: {}
+[20.345830] (-) TimerEvent: {}
+[20.446542] (-) TimerEvent: {}
+[20.547275] (-) TimerEvent: {}
+[20.648030] (-) TimerEvent: {}
+[20.748773] (-) TimerEvent: {}
+[20.849586] (-) TimerEvent: {}
+[20.950316] (-) TimerEvent: {}
+[21.051047] (-) TimerEvent: {}
+[21.151784] (-) TimerEvent: {}
+[21.252464] (-) TimerEvent: {}
+[21.353195] (-) TimerEvent: {}
+[21.454113] (-) TimerEvent: {}
+[21.554900] (-) TimerEvent: {}
+[21.655780] (-) TimerEvent: {}
+[21.756525] (-) TimerEvent: {}
+[21.857379] (-) TimerEvent: {}
+[21.958205] (-) TimerEvent: {}
+[22.058926] (-) TimerEvent: {}
+[22.159877] (-) TimerEvent: {}
+[22.260720] (-) TimerEvent: {}
+[22.361475] (-) TimerEvent: {}
+[22.462232] (-) TimerEvent: {}
+[22.563014] (-) TimerEvent: {}
+[22.663779] (-) TimerEvent: {}
+[22.764499] (-) TimerEvent: {}
+[22.865208] (-) TimerEvent: {}
+[22.965962] (-) TimerEvent: {}
+[23.066665] (-) TimerEvent: {}
+[23.167343] (-) TimerEvent: {}
+[23.268075] (-) TimerEvent: {}
+[23.368814] (-) TimerEvent: {}
+[23.469616] (-) TimerEvent: {}
+[23.570345] (-) TimerEvent: {}
+[23.671050] (-) TimerEvent: {}
+[23.771791] (-) TimerEvent: {}
+[23.872581] (-) TimerEvent: {}
+[23.973849] (-) TimerEvent: {}
+[24.074613] (-) TimerEvent: {}
+[24.175451] (-) TimerEvent: {}
+[24.276352] (-) TimerEvent: {}
+[24.377062] (-) TimerEvent: {}
+[24.477932] (-) TimerEvent: {}
+[24.578713] (-) TimerEvent: {}
+[24.679482] (-) TimerEvent: {}
+[24.780256] (-) TimerEvent: {}
+[24.881083] (-) TimerEvent: {}
+[24.981924] (-) TimerEvent: {}
+[25.082651] (-) TimerEvent: {}
+[25.183421] (-) TimerEvent: {}
+[25.284204] (-) TimerEvent: {}
+[25.384898] (-) TimerEvent: {}
+[25.485702] (-) TimerEvent: {}
+[25.586432] (-) TimerEvent: {}
+[25.687126] (-) TimerEvent: {}
+[25.787845] (-) TimerEvent: {}
+[25.888562] (-) TimerEvent: {}
+[25.989396] (-) TimerEvent: {}
+[26.090122] (-) TimerEvent: {}
+[26.190904] (-) TimerEvent: {}
+[26.291637] (-) TimerEvent: {}
+[26.392367] (-) TimerEvent: {}
+[26.493169] (-) TimerEvent: {}
+[26.594046] (-) TimerEvent: {}
+[26.694813] (-) TimerEvent: {}
+[26.795513] (-) TimerEvent: {}
+[26.896338] (-) TimerEvent: {}
+[26.997166] (-) TimerEvent: {}
+[27.098008] (-) TimerEvent: {}
+[27.198736] (-) TimerEvent: {}
+[27.299425] (-) TimerEvent: {}
+[27.400145] (-) TimerEvent: {}
+[27.501005] (-) TimerEvent: {}
+[27.601838] (-) TimerEvent: {}
+[27.702610] (-) TimerEvent: {}
+[27.803330] (-) TimerEvent: {}
+[27.904160] (-) TimerEvent: {}
+[28.004904] (-) TimerEvent: {}
+[28.105640] (-) TimerEvent: {}
+[28.206393] (-) TimerEvent: {}
+[28.307235] (-) TimerEvent: {}
+[28.407970] (-) TimerEvent: {}
+[28.508781] (-) TimerEvent: {}
+[28.609607] (-) TimerEvent: {}
+[28.710316] (-) TimerEvent: {}
+[28.811073] (-) TimerEvent: {}
+[28.911969] (-) TimerEvent: {}
+[29.012738] (-) TimerEvent: {}
+[29.113665] (-) TimerEvent: {}
+[29.214441] (-) TimerEvent: {}
+[29.315293] (-) TimerEvent: {}
+[29.416109] (-) TimerEvent: {}
+[29.516816] (-) TimerEvent: {}
+[29.617682] (-) TimerEvent: {}
+[29.718380] (-) TimerEvent: {}
+[29.819094] (-) TimerEvent: {}
+[29.919856] (-) TimerEvent: {}
+[30.020653] (-) TimerEvent: {}
+[30.121418] (-) TimerEvent: {}
+[30.222095] (-) TimerEvent: {}
+[30.322866] (-) TimerEvent: {}
+[30.423621] (-) TimerEvent: {}
+[30.524354] (-) TimerEvent: {}
+[30.625089] (-) TimerEvent: {}
+[30.725951] (-) TimerEvent: {}
+[30.826685] (-) TimerEvent: {}
+[30.927425] (-) TimerEvent: {}
+[31.028193] (-) TimerEvent: {}
+[31.128892] (-) TimerEvent: {}
+[31.229720] (-) TimerEvent: {}
+[31.331042] (-) TimerEvent: {}
+[31.431856] (-) TimerEvent: {}
+[31.532648] (-) TimerEvent: {}
+[31.633453] (-) TimerEvent: {}
+[31.734154] (-) TimerEvent: {}
+[31.834898] (-) TimerEvent: {}
+[31.935586] (-) TimerEvent: {}
+[32.036320] (-) TimerEvent: {}
+[32.137036] (-) TimerEvent: {}
+[32.237744] (-) TimerEvent: {}
+[32.338478] (-) TimerEvent: {}
+[32.439390] (-) TimerEvent: {}
+[32.540178] (-) TimerEvent: {}
+[32.640898] (-) TimerEvent: {}
+[32.741639] (-) TimerEvent: {}
+[32.842350] (-) TimerEvent: {}
+[32.943097] (-) TimerEvent: {}
+[33.043847] (-) TimerEvent: {}
+[33.144666] (-) TimerEvent: {}
+[33.245457] (-) TimerEvent: {}
+[33.346252] (-) TimerEvent: {}
+[33.446978] (-) TimerEvent: {}
+[33.547767] (-) TimerEvent: {}
+[33.648500] (-) TimerEvent: {}
+[33.749394] (-) TimerEvent: {}
+[33.850146] (-) TimerEvent: {}
+[33.950910] (-) TimerEvent: {}
+[34.051655] (-) TimerEvent: {}
+[34.152412] (-) TimerEvent: {}
+[34.253356] (-) TimerEvent: {}
+[34.354086] (-) TimerEvent: {}
+[34.454779] (-) TimerEvent: {}
+[34.555640] (-) TimerEvent: {}
+[34.656392] (-) TimerEvent: {}
+[34.757299] (-) TimerEvent: {}
+[34.858007] (-) TimerEvent: {}
+[34.958748] (-) TimerEvent: {}
+[35.059493] (-) TimerEvent: {}
+[35.160251] (-) TimerEvent: {}
+[35.261008] (-) TimerEvent: {}
+[35.361878] (-) TimerEvent: {}
+[35.462593] (-) TimerEvent: {}
+[35.563330] (-) TimerEvent: {}
+[35.664028] (-) TimerEvent: {}
+[35.764831] (-) TimerEvent: {}
+[35.865708] (-) TimerEvent: {}
+[35.966498] (-) TimerEvent: {}
+[36.067261] (-) TimerEvent: {}
+[36.168054] (-) TimerEvent: {}
+[36.268825] (-) TimerEvent: {}
+[36.369646] (-) TimerEvent: {}
+[36.470538] (-) TimerEvent: {}
+[36.571356] (-) TimerEvent: {}
+[36.672161] (-) TimerEvent: {}
+[36.772947] (-) TimerEvent: {}
+[36.873790] (-) TimerEvent: {}
+[36.974468] (-) TimerEvent: {}
+[37.075225] (-) TimerEvent: {}
+[37.176000] (-) TimerEvent: {}
+[37.276825] (-) TimerEvent: {}
+[37.377667] (-) TimerEvent: {}
+[37.478396] (-) TimerEvent: {}
+[37.579140] (-) TimerEvent: {}
+[37.679864] (-) TimerEvent: {}
+[37.780756] (-) TimerEvent: {}
+[37.881685] (-) TimerEvent: {}
+[37.982465] (-) TimerEvent: {}
+[38.083284] (-) TimerEvent: {}
+[38.184036] (-) TimerEvent: {}
+[38.284794] (-) TimerEvent: {}
+[38.385655] (-) TimerEvent: {}
+[38.486362] (-) TimerEvent: {}
+[38.587189] (-) TimerEvent: {}
+[38.688038] (-) TimerEvent: {}
+[38.788793] (-) TimerEvent: {}
+[38.889689] (-) TimerEvent: {}
+[38.990443] (-) TimerEvent: {}
+[39.091185] (-) TimerEvent: {}
+[39.191936] (-) TimerEvent: {}
+[39.292699] (-) TimerEvent: {}
+[39.393559] (-) TimerEvent: {}
+[39.494273] (-) TimerEvent: {}
+[39.595010] (-) TimerEvent: {}
+[39.695922] (-) TimerEvent: {}
+[39.796695] (-) TimerEvent: {}
+[39.897481] (-) TimerEvent: {}
+[39.998380] (-) TimerEvent: {}
+[40.099182] (-) TimerEvent: {}
+[40.199960] (-) TimerEvent: {}
+[40.300675] (-) TimerEvent: {}
+[40.401396] (-) TimerEvent: {}
+[40.502229] (-) TimerEvent: {}
+[40.603102] (-) TimerEvent: {}
+[40.703945] (-) TimerEvent: {}
+[40.804694] (-) TimerEvent: {}
+[40.905437] (-) TimerEvent: {}
+[41.006221] (-) TimerEvent: {}
+[41.107019] (-) TimerEvent: {}
+[41.207825] (-) TimerEvent: {}
+[41.308575] (-) TimerEvent: {}
+[41.409391] (-) TimerEvent: {}
+[41.510085] (-) TimerEvent: {}
+[41.610777] (-) TimerEvent: {}
+[41.711641] (-) TimerEvent: {}
+[41.812323] (-) TimerEvent: {}
+[41.913039] (-) TimerEvent: {}
+[42.013786] (-) TimerEvent: {}
+[42.114524] (-) TimerEvent: {}
+[42.215335] (-) TimerEvent: {}
+[42.316092] (-) TimerEvent: {}
+[42.416827] (-) TimerEvent: {}
+[42.517771] (-) TimerEvent: {}
+[42.618530] (-) TimerEvent: {}
+[42.719305] (-) TimerEvent: {}
+[42.820066] (-) TimerEvent: {}
+[42.920797] (-) TimerEvent: {}
+[43.021689] (-) TimerEvent: {}
+[43.122503] (-) TimerEvent: {}
+[43.223266] (-) TimerEvent: {}
+[43.323978] (-) TimerEvent: {}
+[43.424770] (-) TimerEvent: {}
+[43.525846] (-) TimerEvent: {}
+[43.626741] (-) TimerEvent: {}
+[43.727515] (-) TimerEvent: {}
+[43.828195] (-) TimerEvent: {}
+[43.928881] (-) TimerEvent: {}
+[44.029649] (-) TimerEvent: {}
+[44.130467] (-) TimerEvent: {}
+[44.231240] (-) TimerEvent: {}
+[44.331946] (-) TimerEvent: {}
+[44.432669] (-) TimerEvent: {}
+[44.533572] (-) TimerEvent: {}
+[44.634352] (-) TimerEvent: {}
+[44.735127] (-) TimerEvent: {}
+[44.835892] (-) TimerEvent: {}
+[44.936678] (-) TimerEvent: {}
+[45.037423] (-) TimerEvent: {}
+[45.138155] (-) TimerEvent: {}
+[45.238891] (-) TimerEvent: {}
+[45.339657] (-) TimerEvent: {}
+[45.440372] (-) TimerEvent: {}
+[45.541164] (-) TimerEvent: {}
+[45.642051] (-) TimerEvent: {}
+[45.742849] (-) TimerEvent: {}
+[45.843625] (-) TimerEvent: {}
+[45.944409] (-) TimerEvent: {}
+[46.045170] (-) TimerEvent: {}
+[46.146016] (-) TimerEvent: {}
+[46.246774] (-) TimerEvent: {}
+[46.347504] (-) TimerEvent: {}
+[46.448248] (-) TimerEvent: {}
+[46.548998] (-) TimerEvent: {}
+[46.649794] (-) TimerEvent: {}
+[46.750507] (-) TimerEvent: {}
+[46.851277] (-) TimerEvent: {}
+[46.951995] (-) TimerEvent: {}
+[47.052752] (-) TimerEvent: {}
+[47.153625] (-) TimerEvent: {}
+[47.254389] (-) TimerEvent: {}
+[47.355129] (-) TimerEvent: {}
+[47.455833] (-) TimerEvent: {}
+[47.556619] (-) TimerEvent: {}
+[47.657430] (-) TimerEvent: {}
+[47.758130] (-) TimerEvent: {}
+[47.858893] (-) TimerEvent: {}
+[47.959595] (-) TimerEvent: {}
+[48.060343] (-) TimerEvent: {}
+[48.161141] (-) TimerEvent: {}
+[48.261987] (-) TimerEvent: {}
+[48.362709] (-) TimerEvent: {}
+[48.463460] (-) TimerEvent: {}
+[48.564199] (-) TimerEvent: {}
+[48.664932] (-) TimerEvent: {}
+[48.765866] (-) TimerEvent: {}
+[48.866581] (-) TimerEvent: {}
+[48.967300] (-) TimerEvent: {}
+[49.068090] (-) TimerEvent: {}
+[49.168785] (-) TimerEvent: {}
+[49.269683] (-) TimerEvent: {}
+[49.370481] (-) TimerEvent: {}
+[49.471231] (-) TimerEvent: {}
+[49.571945] (-) TimerEvent: {}
+[49.672715] (-) TimerEvent: {}
+[49.773436] (-) TimerEvent: {}
+[49.874152] (-) TimerEvent: {}
+[49.974925] (-) TimerEvent: {}
+[50.075659] (-) TimerEvent: {}
+[50.176390] (-) TimerEvent: {}
+[50.277089] (-) TimerEvent: {}
+[50.377816] (-) TimerEvent: {}
+[50.478595] (-) TimerEvent: {}
+[50.579316] (-) TimerEvent: {}
+[50.680014] (-) TimerEvent: {}
+[50.780755] (-) TimerEvent: {}
+[50.881578] (-) TimerEvent: {}
+[50.982314] (-) TimerEvent: {}
+[51.083073] (-) TimerEvent: {}
+[51.183779] (-) TimerEvent: {}
+[51.284677] (-) TimerEvent: {}
+[51.385441] (-) TimerEvent: {}
+[51.486241] (-) TimerEvent: {}
+[51.586948] (-) TimerEvent: {}
+[51.687680] (-) TimerEvent: {}
+[51.788384] (-) TimerEvent: {}
+[51.889101] (-) TimerEvent: {}
+[51.990134] (-) TimerEvent: {}
+[52.090924] (-) TimerEvent: {}
+[52.191670] (-) TimerEvent: {}
+[52.292468] (-) TimerEvent: {}
+[52.393266] (-) TimerEvent: {}
+[52.494013] (-) TimerEvent: {}
+[52.594752] (-) TimerEvent: {}
+[52.695507] (-) TimerEvent: {}
+[52.796218] (-) TimerEvent: {}
+[52.897028] (-) TimerEvent: {}
+[52.997963] (-) TimerEvent: {}
+[53.098697] (-) TimerEvent: {}
+[53.199397] (-) TimerEvent: {}
+[53.300096] (-) TimerEvent: {}
+[53.401041] (-) TimerEvent: {}
+[53.501862] (-) TimerEvent: {}
+[53.602660] (-) TimerEvent: {}
+[53.703407] (-) TimerEvent: {}
+[53.804138] (-) TimerEvent: {}
+[53.904933] (-) TimerEvent: {}
+[54.005775] (-) TimerEvent: {}
+[54.106675] (-) TimerEvent: {}
+[54.207427] (-) TimerEvent: {}
+[54.308129] (-) TimerEvent: {}
+[54.408822] (-) TimerEvent: {}
+[54.509680] (-) TimerEvent: {}
+[54.610512] (-) TimerEvent: {}
+[54.711284] (-) TimerEvent: {}
+[54.812085] (-) TimerEvent: {}
+[54.912780] (-) TimerEvent: {}
+[55.013550] (-) TimerEvent: {}
+[55.114263] (-) TimerEvent: {}
+[55.215042] (-) TimerEvent: {}
+[55.315853] (-) TimerEvent: {}
+[55.416580] (-) TimerEvent: {}
+[55.517408] (-) TimerEvent: {}
+[55.618155] (-) TimerEvent: {}
+[55.718921] (-) TimerEvent: {}
+[55.819694] (-) TimerEvent: {}
+[55.920445] (-) TimerEvent: {}
+[56.021327] (-) TimerEvent: {}
+[56.122074] (-) TimerEvent: {}
+[56.222824] (-) TimerEvent: {}
+[56.323501] (-) TimerEvent: {}
+[56.424233] (-) TimerEvent: {}
+[56.524998] (-) TimerEvent: {}
+[56.625837] (-) TimerEvent: {}
+[56.726673] (-) TimerEvent: {}
+[56.827429] (-) TimerEvent: {}
+[56.928183] (-) TimerEvent: {}
+[56.938730] (robotic_arm) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[56.958348] (mobile_base) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[56.977434] (robotic_arm) StdoutLine: {'line': b'-- Looking for ignition-transport8 -- found version 8.2.1\n'}
+[56.977924] (mobile_base) StdoutLine: {'line': b'-- Looking for ignition-transport8 -- found version 8.2.1\n'}
+[56.978734] (robotic_arm) StdoutLine: {'line': b'-- Searching for dependencies of ignition-transport8\n'}
+[56.979457] (mobile_base) StdoutLine: {'line': b'-- Searching for dependencies of ignition-transport8\n'}
+[57.028472] (-) TimerEvent: {}
+[57.129362] (-) TimerEvent: {}
+[57.230108] (-) TimerEvent: {}
+[57.330859] (-) TimerEvent: {}
+[57.431662] (-) TimerEvent: {}
+[57.532423] (-) TimerEvent: {}
+[57.633341] (-) TimerEvent: {}
+[57.734070] (-) TimerEvent: {}
+[57.834881] (-) TimerEvent: {}
+[57.935782] (-) TimerEvent: {}
+[58.036599] (-) TimerEvent: {}
+[58.137363] (-) TimerEvent: {}
+[58.238064] (-) TimerEvent: {}
+[58.338766] (-) TimerEvent: {}
+[58.439626] (-) TimerEvent: {}
+[58.540504] (-) TimerEvent: {}
+[58.641328] (-) TimerEvent: {}
+[58.742019] (-) TimerEvent: {}
+[58.842732] (-) TimerEvent: {}
+[58.931962] (mobile_base) StdoutLine: {'line': b'-- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found suitable version "3.12.4", minimum required is "3") \n'}
+[58.932840] (robotic_arm) StdoutLine: {'line': b'-- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found suitable version "3.12.4", minimum required is "3") \n'}
+[58.942957] (-) TimerEvent: {}
+[59.043693] (-) TimerEvent: {}
+[59.144411] (-) TimerEvent: {}
+[59.245151] (-) TimerEvent: {}
+[59.346003] (-) TimerEvent: {}
+[59.446759] (-) TimerEvent: {}
+[59.547572] (-) TimerEvent: {}
+[59.648360] (-) TimerEvent: {}
+[59.749092] (-) TimerEvent: {}
+[59.849885] (-) TimerEvent: {}
+[59.950739] (-) TimerEvent: {}
+[60.051461] (-) TimerEvent: {}
+[60.152191] (-) TimerEvent: {}
+[60.252905] (-) TimerEvent: {}
+[60.353749] (-) TimerEvent: {}
+[60.454472] (-) TimerEvent: {}
+[60.555328] (-) TimerEvent: {}
+[60.656169] (-) TimerEvent: {}
+[60.757210] (-) TimerEvent: {}
+[60.858060] (-) TimerEvent: {}
+[60.898259] (mobile_base) StdoutLine: {'line': b'-- Config-file not installed for ZeroMQ -- checking for pkg-config\n'}
+[60.900007] (robotic_arm) StdoutLine: {'line': b'-- Config-file not installed for ZeroMQ -- checking for pkg-config\n'}
+[60.914927] (mobile_base) StdoutLine: {'line': b"-- Checking for module 'libzmq >= 4'\n"}
+[60.916286] (robotic_arm) StdoutLine: {'line': b"-- Checking for module 'libzmq >= 4'\n"}
+[60.958284] (-) TimerEvent: {}
+[61.005519] (robotic_arm) StdoutLine: {'line': b'--   Found libzmq , version 4.3.4\n'}
+[61.006124] (mobile_base) StdoutLine: {'line': b'--   Found libzmq , version 4.3.4\n'}
+[61.058528] (-) TimerEvent: {}
+[61.159274] (-) TimerEvent: {}
+[61.210237] (robotic_arm) StdoutLine: {'line': b"-- Checking for module 'uuid'\n"}
+[61.211109] (mobile_base) StdoutLine: {'line': b"-- Checking for module 'uuid'\n"}
+[61.259522] (-) TimerEvent: {}
+[61.262840] (mobile_base) StdoutLine: {'line': b'--   Found uuid, version 2.37.2\n'}
+[61.263286] (robotic_arm) StdoutLine: {'line': b'--   Found uuid, version 2.37.2\n'}
+[61.359747] (-) TimerEvent: {}
+[61.460582] (-) TimerEvent: {}
+[61.483976] (robotic_arm) StdoutLine: {'line': b'-- Looking for ignition-msgs5 -- found version 5.8.1\n'}
+[61.484395] (mobile_base) StdoutLine: {'line': b'-- Looking for ignition-msgs5 -- found version 5.8.1\n'}
+[61.485437] (mobile_base) StdoutLine: {'line': b'-- Searching for dependencies of ignition-msgs5\n'}
+[61.485721] (robotic_arm) StdoutLine: {'line': b'-- Searching for dependencies of ignition-msgs5\n'}
+[61.560833] (-) TimerEvent: {}
+[61.661843] (-) TimerEvent: {}
+[61.762607] (-) TimerEvent: {}
+[61.863317] (-) TimerEvent: {}
+[61.964098] (-) TimerEvent: {}
+[62.064885] (-) TimerEvent: {}
+[62.200188] (-) TimerEvent: {}
+[62.300901] (-) TimerEvent: {}
+[62.401837] (-) TimerEvent: {}
+[62.502664] (-) TimerEvent: {}
+[62.603452] (-) TimerEvent: {}
+[62.704269] (-) TimerEvent: {}
+[62.805027] (-) TimerEvent: {}
+[62.905974] (-) TimerEvent: {}
+[63.006800] (-) TimerEvent: {}
+[63.107553] (-) TimerEvent: {}
+[63.208370] (-) TimerEvent: {}
+[63.309183] (-) TimerEvent: {}
+[63.410075] (-) TimerEvent: {}
+[63.485473] (mobile_base) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[63.486575] (robotic_arm) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[63.510334] (-) TimerEvent: {}
+[63.552239] (mobile_base) StdoutLine: {'line': b'-- Looking for ignition-msgs5 -- found version 5.8.1\n'}
+[63.552877] (robotic_arm) StdoutLine: {'line': b'-- Looking for ignition-msgs5 -- found version 5.8.1\n'}
+[63.555325] (robotic_arm) StdoutLine: {'line': b'-- Looking for ignition-common3 -- found version 3.14.0\n'}
+[63.555726] (mobile_base) StdoutLine: {'line': b'-- Looking for ignition-common3 -- found version 3.14.0\n'}
+[63.556756] (mobile_base) StdoutLine: {'line': b'-- Searching for dependencies of ignition-common3\n'}
+[63.557006] (robotic_arm) StdoutLine: {'line': b'-- Searching for dependencies of ignition-common3\n'}
+[63.558078] (mobile_base) StdoutLine: {'line': b'-- Looking for dlfcn.h - found\n'}
+[63.558352] (mobile_base) StdoutLine: {'line': b'-- Looking for libdl - found\n'}
+[63.558560] (robotic_arm) StdoutLine: {'line': b'-- Looking for dlfcn.h - found\n'}
+[63.558776] (robotic_arm) StdoutLine: {'line': b'-- Looking for libdl - found\n'}
+[63.610517] (-) TimerEvent: {}
+[63.711254] (-) TimerEvent: {}
+[63.812150] (-) TimerEvent: {}
+[63.828994] (mobile_base) StdoutLine: {'line': b'-- Searching for <ignition-common3> component [graphics]\n'}
+[63.829658] (robotic_arm) StdoutLine: {'line': b'-- Searching for <ignition-common3> component [graphics]\n'}
+[63.831906] (mobile_base) StdoutLine: {'line': b'-- Looking for ignition-common3-graphics -- found version 3.14.0\n'}
+[63.832507] (robotic_arm) StdoutLine: {'line': b'-- Looking for ignition-common3-graphics -- found version 3.14.0\n'}
+[63.833620] (robotic_arm) StdoutLine: {'line': b'-- Searching for dependencies of ignition-common3-graphics\n'}
+[63.833971] (mobile_base) StdoutLine: {'line': b'-- Searching for dependencies of ignition-common3-graphics\n'}
+[63.834789] (robotic_arm) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[63.835080] (mobile_base) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[63.841428] (robotic_arm) StdoutLine: {'line': b'-- Looking for ignition-fuel_tools4 -- found version 4.4.0\n'}
+[63.841898] (mobile_base) StdoutLine: {'line': b'-- Looking for ignition-fuel_tools4 -- found version 4.4.0\n'}
+[63.842940] (mobile_base) StdoutLine: {'line': b'-- Searching for dependencies of ignition-fuel_tools4\n'}
+[63.843399] (robotic_arm) StdoutLine: {'line': b'-- Searching for dependencies of ignition-fuel_tools4\n'}
+[63.912391] (-) TimerEvent: {}
+[64.013150] (-) TimerEvent: {}
+[64.114101] (-) TimerEvent: {}
+[64.214896] (-) TimerEvent: {}
+[64.315683] (-) TimerEvent: {}
+[64.416429] (-) TimerEvent: {}
+[64.517350] (-) TimerEvent: {}
+[64.618045] (-) TimerEvent: {}
+[64.718831] (-) TimerEvent: {}
+[64.819658] (-) TimerEvent: {}
+[64.920400] (-) TimerEvent: {}
+[65.021155] (-) TimerEvent: {}
+[65.122238] (-) TimerEvent: {}
+[65.223006] (-) TimerEvent: {}
+[65.323783] (-) TimerEvent: {}
+[65.424603] (-) TimerEvent: {}
+[65.525402] (-) TimerEvent: {}
+[65.626217] (-) TimerEvent: {}
+[65.727043] (-) TimerEvent: {}
+[65.827781] (-) TimerEvent: {}
+[65.928518] (-) TimerEvent: {}
+[66.029316] (-) TimerEvent: {}
+[66.130128] (-) TimerEvent: {}
+[66.230837] (-) TimerEvent: {}
+[66.331923] (-) TimerEvent: {}
+[66.347591] (mobile_base) StdoutLine: {'line': b"-- Checking for module 'jsoncpp'\n"}
+[66.348176] (robotic_arm) StdoutLine: {'line': b"-- Checking for module 'jsoncpp'\n"}
+[66.399867] (robotic_arm) StdoutLine: {'line': b'--   Found jsoncpp, version 1.9.5\n'}
+[66.400307] (mobile_base) StdoutLine: {'line': b'--   Found jsoncpp, version 1.9.5\n'}
+[66.432164] (-) TimerEvent: {}
+[66.532998] (-) TimerEvent: {}
+[66.559394] (robotic_arm) StdoutLine: {'line': b"-- Checking for module 'libzip'\n"}
+[66.569456] (mobile_base) StdoutLine: {'line': b"-- Checking for module 'libzip'\n"}
+[66.626357] (robotic_arm) StdoutLine: {'line': b'--   Found libzip, version 1.7.3\n'}
+[66.633352] (-) TimerEvent: {}
+[66.645979] (mobile_base) StdoutLine: {'line': b'--   Found libzip, version 1.7.3\n'}
+[66.733604] (-) TimerEvent: {}
+[66.765283] (robotic_arm) StdoutLine: {'line': b'-- Looking for ignition-common3 -- found version 3.14.0\n'}
+[66.766293] (robotic_arm) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[66.767545] (robotic_arm) StdoutLine: {'line': b'-- Looking for ignition-msgs5 -- found version 5.8.1\n'}
+[66.780796] (mobile_base) StdoutLine: {'line': b'-- Looking for ignition-common3 -- found version 3.14.0\n'}
+[66.782149] (mobile_base) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[66.783448] (mobile_base) StdoutLine: {'line': b'-- Looking for ignition-msgs5 -- found version 5.8.1\n'}
+[66.831635] (robotic_arm) StdoutLine: {'line': b'-- Gazebo version: 11.10\n'}
+[66.832124] (mobile_base) StdoutLine: {'line': b'-- Gazebo version: 11.10\n'}
+[66.833764] (-) TimerEvent: {}
+[66.836553] (mobile_base) StdoutLine: {'line': b'-- Found gazebo_ros2_control: 0.4.10 (/opt/ros/humble/share/gazebo_ros2_control/cmake)\n'}
+[66.836947] (robotic_arm) StdoutLine: {'line': b'-- Found gazebo_ros2_control: 0.4.10 (/opt/ros/humble/share/gazebo_ros2_control/cmake)\n'}
+[66.934017] (-) TimerEvent: {}
+[67.034779] (-) TimerEvent: {}
+[67.079794] (robotic_arm) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[67.135032] (-) TimerEvent: {}
+[67.148488] (mobile_base) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[67.235272] (-) TimerEvent: {}
+[67.335977] (-) TimerEvent: {}
+[67.381674] (robotic_arm) StdoutLine: {'line': b"-- Added test 'copyright' to check source files copyright and LICENSE\n"}
+[67.394991] (robotic_arm) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[67.401668] (robotic_arm) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[67.408316] (robotic_arm) StdoutLine: {'line': b'-- Configuring done\n'}
+[67.415881] (mobile_base) StdoutLine: {'line': b"-- Added test 'copyright' to check source files copyright and LICENSE\n"}
+[67.425975] (mobile_base) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[67.430168] (mobile_base) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[67.436185] (mobile_base) StdoutLine: {'line': b'-- Configuring done\n'}
+[67.436577] (-) TimerEvent: {}
+[67.454222] (robotic_arm) StdoutLine: {'line': b'-- Generating done\n'}
+[67.471352] (robotic_arm) StdoutLine: {'line': b'-- Build files have been written to: /home/polaris0x45/ros2_ws/build/robotic_arm\n'}
+[67.472133] (mobile_base) StdoutLine: {'line': b'-- Generating done\n'}
+[67.488925] (mobile_base) StdoutLine: {'line': b'-- Build files have been written to: /home/polaris0x45/ros2_ws/build/mobile_base\n'}
+[67.529104] (robotic_arm) CommandEnded: {'returncode': 0}
+[67.531192] (robotic_arm) JobProgress: {'identifier': 'robotic_arm', 'progress': 'build'}
+[67.534314] (robotic_arm) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/polaris0x45/ros2_ws/build/robotic_arm', '--', '-j16', '-l16'], 'cwd': '/home/polaris0x45/ros2_ws/build/robotic_arm', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'polaris0x45'), ('SHLVL', '3'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/polaris0x45'), ('OLDPWD', '/home/polaris0x45/ros2_ws'), ('GAZEBO_MASTER_URI', 'http://127.0.0.1:11346'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/polaris0x45/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'polaris0x45'), ('NAME', 'Delta'), ('WSL_INTEROP', '/run/WSL/89278_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', '/home/polaris0x45/ros2_ws/src/follower/models:/home/polaris0x45/ros2_ws/src/follower/models::/home/polaris0x45/ros2_ws/src/follower/models:/home/polaris0x45/ros2_ws/src/follower/models:/home/polaris0x45/ros2_ws/src/follower/models'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.9/bin:/mnt/c/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.9/libnvvp:/mnt/c/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.9/bin:/mnt/c/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.9/libnvvp:/mnt/c/Program Files/Microsoft MPI/Bin/:/mnt/c/Program Files/Common Files/Oracle/Java/javapath:/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath:/mnt/c/Python310/Scripts/:/mnt/c/Python310/:/mnt/c/Program Files (x86)/Common Files/Intel/Shared Libraries/redist/intel64/compiler:/mnt/c/windows/system32:/mnt/c/windows:/mnt/c/windows/System32/Wbem:/mnt/c/windows/System32/WindowsPowerShell/v1.0/:/mnt/c/windows/System32/OpenSSH/:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA NvDLISR:/mnt/c/Program Files/MATLAB/R2023a/bin:/mnt/c/Program Files/MATLAB/R2022b/bin:/mnt/c/ProgramData/chocolatey/bin:/mnt/c/tools/Manim/Scripts:/mnt/c/Program Files/dotnet/:/mnt/c/Program Files/MATLAB/R2023b/runtime/win64:/mnt/c/Program Files/MATLAB/R2023b/bin:/mnt/d/MATLAB/R2023a/bin:/mnt/c/Program Files/Java/jdk-11/bin:/mnt/c/Program Files/PuTTY/:/mnt/c/Program Files (x86)/Windows Kits/8.1/Windows Performance Toolkit/:/mnt/c/Program Files/Microsoft SQL Server/150/Tools/Binn/:/mnt/c/Program Files/MSC.Software/Adams Student Edition/2024_1/bin:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files/Git LFS:/mnt/d/cursor/resources/app/bin:/mnt/c/Program Files/Docker/Docker/resources/bin:/mnt/c/Program Files/NVIDIA Corporation/Nsight Compute 2025.2.0/:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR:/mnt/c/Program Files/CMake/bin:/mnt/c/Users/DHRUV/.cargo/bin:/mnt/c/Users/DHRUV/miniconda3:/mnt/d/cursor/resources/app/bin:/mnt/c/Users/DHRUV/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/DHRUV/AppData/Local/Microsoft/WinGet/Links:/mnt/c/Users/DHRUV/.cursor/extensions/ms-python.debugpy-2025.14.1-win32-x64/bundled/scripts/noConfigScripts:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000/'), ('DISPLAY', ':0'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/polaris0x45/ros2_ws/install/mobile_manipulator:/home/polaris0x45/ros2_ws/install/robotic_arm:/home/polaris0x45/ros2_ws/install/mobile_base:/home/polaris0x45/ros2_ws/install/robotic_arms_control:/home/polaris0x45/ros2_ws/install/franka_description:/home/polaris0x45/ros2_ws/install/simple_arm:/home/polaris0x45/ros2_ws/install/mobile_arm:/home/polaris0x45/ros2_ws/install/follower:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/polaris0x45/ros2_ws/build/robotic_arm'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/polaris0x45/ros2_ws/build/robotic_arms_control:/home/polaris0x45/ros2_ws/install/robotic_arms_control/lib/python3.10/site-packages:/home/polaris0x45/ros2_ws/build/follower:/home/polaris0x45/ros2_ws/install/follower/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('CMAKE_PREFIX_PATH', '/home/polaris0x45/ros2_ws/install/mobile_manipulator:/home/polaris0x45/ros2_ws/install/robotic_arm:/home/polaris0x45/ros2_ws/install/mobile_base:/home/polaris0x45/ros2_ws/install/franka_description:/home/polaris0x45/ros2_ws/install/simple_arm:/home/polaris0x45/ros2_ws/install/mobile_arm:/home/polaris0x45/ros2_ws/install/robotic_arms_control:/home/polaris0x45/ros2_ws/install/follower:/opt/ros/humble'), ('WSLENV', '')]), 'shell': False}
+[67.537035] (-) TimerEvent: {}
+[67.604651] (mobile_base) CommandEnded: {'returncode': 0}
+[67.607628] (mobile_base) JobProgress: {'identifier': 'mobile_base', 'progress': 'install'}
+[67.637468] (-) TimerEvent: {}
+[67.641083] (mobile_base) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/polaris0x45/ros2_ws/build/mobile_base'], 'cwd': '/home/polaris0x45/ros2_ws/build/mobile_base', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'polaris0x45'), ('SHLVL', '3'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/polaris0x45'), ('OLDPWD', '/home/polaris0x45/ros2_ws'), ('GAZEBO_MASTER_URI', 'http://127.0.0.1:11346'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/polaris0x45/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'polaris0x45'), ('NAME', 'Delta'), ('WSL_INTEROP', '/run/WSL/89278_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', '/home/polaris0x45/ros2_ws/src/follower/models:/home/polaris0x45/ros2_ws/src/follower/models::/home/polaris0x45/ros2_ws/src/follower/models:/home/polaris0x45/ros2_ws/src/follower/models:/home/polaris0x45/ros2_ws/src/follower/models'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.9/bin:/mnt/c/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.9/libnvvp:/mnt/c/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.9/bin:/mnt/c/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.9/libnvvp:/mnt/c/Program Files/Microsoft MPI/Bin/:/mnt/c/Program Files/Common Files/Oracle/Java/javapath:/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath:/mnt/c/Python310/Scripts/:/mnt/c/Python310/:/mnt/c/Program Files (x86)/Common Files/Intel/Shared Libraries/redist/intel64/compiler:/mnt/c/windows/system32:/mnt/c/windows:/mnt/c/windows/System32/Wbem:/mnt/c/windows/System32/WindowsPowerShell/v1.0/:/mnt/c/windows/System32/OpenSSH/:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA NvDLISR:/mnt/c/Program Files/MATLAB/R2023a/bin:/mnt/c/Program Files/MATLAB/R2022b/bin:/mnt/c/ProgramData/chocolatey/bin:/mnt/c/tools/Manim/Scripts:/mnt/c/Program Files/dotnet/:/mnt/c/Program Files/MATLAB/R2023b/runtime/win64:/mnt/c/Program Files/MATLAB/R2023b/bin:/mnt/d/MATLAB/R2023a/bin:/mnt/c/Program Files/Java/jdk-11/bin:/mnt/c/Program Files/PuTTY/:/mnt/c/Program Files (x86)/Windows Kits/8.1/Windows Performance Toolkit/:/mnt/c/Program Files/Microsoft SQL Server/150/Tools/Binn/:/mnt/c/Program Files/MSC.Software/Adams Student Edition/2024_1/bin:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files/Git LFS:/mnt/d/cursor/resources/app/bin:/mnt/c/Program Files/Docker/Docker/resources/bin:/mnt/c/Program Files/NVIDIA Corporation/Nsight Compute 2025.2.0/:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR:/mnt/c/Program Files/CMake/bin:/mnt/c/Users/DHRUV/.cargo/bin:/mnt/c/Users/DHRUV/miniconda3:/mnt/d/cursor/resources/app/bin:/mnt/c/Users/DHRUV/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/DHRUV/AppData/Local/Microsoft/WinGet/Links:/mnt/c/Users/DHRUV/.cursor/extensions/ms-python.debugpy-2025.14.1-win32-x64/bundled/scripts/noConfigScripts:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000/'), ('DISPLAY', ':0'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/polaris0x45/ros2_ws/install/mobile_manipulator:/home/polaris0x45/ros2_ws/install/robotic_arm:/home/polaris0x45/ros2_ws/install/mobile_base:/home/polaris0x45/ros2_ws/install/robotic_arms_control:/home/polaris0x45/ros2_ws/install/franka_description:/home/polaris0x45/ros2_ws/install/simple_arm:/home/polaris0x45/ros2_ws/install/mobile_arm:/home/polaris0x45/ros2_ws/install/follower:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/polaris0x45/ros2_ws/build/mobile_base'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/polaris0x45/ros2_ws/build/robotic_arms_control:/home/polaris0x45/ros2_ws/install/robotic_arms_control/lib/python3.10/site-packages:/home/polaris0x45/ros2_ws/build/follower:/home/polaris0x45/ros2_ws/install/follower/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('CMAKE_PREFIX_PATH', '/home/polaris0x45/ros2_ws/install/mobile_manipulator:/home/polaris0x45/ros2_ws/install/robotic_arm:/home/polaris0x45/ros2_ws/install/mobile_base:/home/polaris0x45/ros2_ws/install/franka_description:/home/polaris0x45/ros2_ws/install/simple_arm:/home/polaris0x45/ros2_ws/install/mobile_arm:/home/polaris0x45/ros2_ws/install/robotic_arms_control:/home/polaris0x45/ros2_ws/install/follower:/opt/ros/humble'), ('WSLENV', '')]), 'shell': False}
+[67.665344] (mobile_base) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[67.666301] (mobile_base) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[67.668563] (mobile_base) StdoutLine: {'line': b'-- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/mobile_base/share/mobile_base//models/mobile_base/model.config\n'}
+[67.669681] (mobile_base) StdoutLine: {'line': b'-- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/mobile_base/share/mobile_base//models/mobile_base/model.sdf\n'}
+[67.670861] (mobile_base) StdoutLine: {'line': b'-- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/mobile_base/share/ament_index/resource_index/package_run_dependencies/mobile_base\n'}
+[67.672068] (mobile_base) StdoutLine: {'line': b'-- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/mobile_base/share/ament_index/resource_index/parent_prefix_path/mobile_base\n'}
+[67.673401] (mobile_base) StdoutLine: {'line': b'-- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/mobile_base/share/mobile_base/environment/ament_prefix_path.sh\n'}
+[67.674534] (mobile_base) StdoutLine: {'line': b'-- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/mobile_base/share/mobile_base/environment/ament_prefix_path.dsv\n'}
+[67.675621] (mobile_base) StdoutLine: {'line': b'-- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/mobile_base/share/mobile_base/environment/path.sh\n'}
+[67.676552] (mobile_base) StdoutLine: {'line': b'-- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/mobile_base/share/mobile_base/environment/path.dsv\n'}
+[67.677788] (mobile_base) StdoutLine: {'line': b'-- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/mobile_base/share/mobile_base/local_setup.bash\n'}
+[67.678784] (mobile_base) StdoutLine: {'line': b'-- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/mobile_base/share/mobile_base/local_setup.sh\n'}
+[67.679788] (mobile_base) StdoutLine: {'line': b'-- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/mobile_base/share/mobile_base/local_setup.zsh\n'}
+[67.680816] (mobile_base) StdoutLine: {'line': b'-- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/mobile_base/share/mobile_base/local_setup.dsv\n'}
+[67.681486] (mobile_base) StdoutLine: {'line': b'-- Symlinking: /home/polaris0x45/ros2_ws/install/mobile_base/share/mobile_base/package.dsv\n'}
+[67.686288] (robotic_arm) CommandEnded: {'returncode': 0}
+[67.688966] (robotic_arm) JobProgress: {'identifier': 'robotic_arm', 'progress': 'install'}
+[67.690176] (robotic_arm) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/polaris0x45/ros2_ws/build/robotic_arm'], 'cwd': '/home/polaris0x45/ros2_ws/build/robotic_arm', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'polaris0x45'), ('SHLVL', '3'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/polaris0x45'), ('OLDPWD', '/home/polaris0x45/ros2_ws'), ('GAZEBO_MASTER_URI', 'http://127.0.0.1:11346'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/polaris0x45/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'polaris0x45'), ('NAME', 'Delta'), ('WSL_INTEROP', '/run/WSL/89278_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', '/home/polaris0x45/ros2_ws/src/follower/models:/home/polaris0x45/ros2_ws/src/follower/models::/home/polaris0x45/ros2_ws/src/follower/models:/home/polaris0x45/ros2_ws/src/follower/models:/home/polaris0x45/ros2_ws/src/follower/models'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.9/bin:/mnt/c/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.9/libnvvp:/mnt/c/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.9/bin:/mnt/c/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.9/libnvvp:/mnt/c/Program Files/Microsoft MPI/Bin/:/mnt/c/Program Files/Common Files/Oracle/Java/javapath:/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath:/mnt/c/Python310/Scripts/:/mnt/c/Python310/:/mnt/c/Program Files (x86)/Common Files/Intel/Shared Libraries/redist/intel64/compiler:/mnt/c/windows/system32:/mnt/c/windows:/mnt/c/windows/System32/Wbem:/mnt/c/windows/System32/WindowsPowerShell/v1.0/:/mnt/c/windows/System32/OpenSSH/:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA NvDLISR:/mnt/c/Program Files/MATLAB/R2023a/bin:/mnt/c/Program Files/MATLAB/R2022b/bin:/mnt/c/ProgramData/chocolatey/bin:/mnt/c/tools/Manim/Scripts:/mnt/c/Program Files/dotnet/:/mnt/c/Program Files/MATLAB/R2023b/runtime/win64:/mnt/c/Program Files/MATLAB/R2023b/bin:/mnt/d/MATLAB/R2023a/bin:/mnt/c/Program Files/Java/jdk-11/bin:/mnt/c/Program Files/PuTTY/:/mnt/c/Program Files (x86)/Windows Kits/8.1/Windows Performance Toolkit/:/mnt/c/Program Files/Microsoft SQL Server/150/Tools/Binn/:/mnt/c/Program Files/MSC.Software/Adams Student Edition/2024_1/bin:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files/Git LFS:/mnt/d/cursor/resources/app/bin:/mnt/c/Program Files/Docker/Docker/resources/bin:/mnt/c/Program Files/NVIDIA Corporation/Nsight Compute 2025.2.0/:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR:/mnt/c/Program Files/CMake/bin:/mnt/c/Users/DHRUV/.cargo/bin:/mnt/c/Users/DHRUV/miniconda3:/mnt/d/cursor/resources/app/bin:/mnt/c/Users/DHRUV/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/DHRUV/AppData/Local/Microsoft/WinGet/Links:/mnt/c/Users/DHRUV/.cursor/extensions/ms-python.debugpy-2025.14.1-win32-x64/bundled/scripts/noConfigScripts:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000/'), ('DISPLAY', ':0'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/polaris0x45/ros2_ws/install/mobile_manipulator:/home/polaris0x45/ros2_ws/install/robotic_arm:/home/polaris0x45/ros2_ws/install/mobile_base:/home/polaris0x45/ros2_ws/install/robotic_arms_control:/home/polaris0x45/ros2_ws/install/franka_description:/home/polaris0x45/ros2_ws/install/simple_arm:/home/polaris0x45/ros2_ws/install/mobile_arm:/home/polaris0x45/ros2_ws/install/follower:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/polaris0x45/ros2_ws/build/robotic_arm'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/polaris0x45/ros2_ws/build/robotic_arms_control:/home/polaris0x45/ros2_ws/install/robotic_arms_control/lib/python3.10/site-packages:/home/polaris0x45/ros2_ws/build/follower:/home/polaris0x45/ros2_ws/install/follower/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('CMAKE_PREFIX_PATH', '/home/polaris0x45/ros2_ws/install/mobile_manipulator:/home/polaris0x45/ros2_ws/install/robotic_arm:/home/polaris0x45/ros2_ws/install/mobile_base:/home/polaris0x45/ros2_ws/install/franka_description:/home/polaris0x45/ros2_ws/install/simple_arm:/home/polaris0x45/ros2_ws/install/mobile_arm:/home/polaris0x45/ros2_ws/install/robotic_arms_control:/home/polaris0x45/ros2_ws/install/follower:/opt/ros/humble'), ('WSLENV', '')]), 'shell': False}
+[67.715187] (mobile_base) StdoutLine: {'line': b'-- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/mobile_base/share/ament_index/resource_index/packages/mobile_base\n'}
+[67.716114] (robotic_arm) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[67.716902] (mobile_base) StdoutLine: {'line': b'-- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/mobile_base/share/mobile_base/cmake/mobile_baseConfig.cmake\n'}
+[67.717644] (robotic_arm) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[67.717901] (mobile_base) StdoutLine: {'line': b'-- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/mobile_base/share/mobile_base/cmake/mobile_baseConfig-version.cmake\n'}
+[67.722342] (mobile_base) StdoutLine: {'line': b'-- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/mobile_base/share/mobile_base/package.xml\n'}
+[67.722726] (robotic_arm) StdoutLine: {'line': b'-- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/robotic_arm/share/robotic_arm//models/simple_arm/model.config\n'}
+[67.724422] (robotic_arm) StdoutLine: {'line': b'-- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/robotic_arm/share/robotic_arm//models/simple_arm/model.sdf\n'}
+[67.727976] (robotic_arm) StdoutLine: {'line': b'-- Symlinking: /home/polaris0x45/ros2_ws/install/robotic_arm/share/robotic_arm//models/ur5_arm/model.config\n'}
+[67.729637] (mobile_base) CommandEnded: {'returncode': 0}
+[67.737793] (-) TimerEvent: {}
+[67.758165] (robotic_arm) StdoutLine: {'line': b'-- Symlinking: /home/polaris0x45/ros2_ws/install/robotic_arm/share/robotic_arm//models/ur5_arm/model.sdf\n'}
+[67.792464] (robotic_arm) StdoutLine: {'line': b'-- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/robotic_arm/share/ament_index/resource_index/package_run_dependencies/robotic_arm\n'}
+[67.796031] (robotic_arm) StdoutLine: {'line': b'-- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/robotic_arm/share/ament_index/resource_index/parent_prefix_path/robotic_arm\n'}
+[67.797818] (robotic_arm) StdoutLine: {'line': b'-- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/robotic_arm/share/robotic_arm/environment/ament_prefix_path.sh\n'}
+[67.798483] (robotic_arm) StdoutLine: {'line': b'-- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/robotic_arm/share/robotic_arm/environment/ament_prefix_path.dsv\n'}
+[67.800145] (robotic_arm) StdoutLine: {'line': b'-- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/robotic_arm/share/robotic_arm/environment/path.sh\n'}
+[67.801763] (robotic_arm) StdoutLine: {'line': b'-- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/robotic_arm/share/robotic_arm/environment/path.dsv\n'}
+[67.802321] (robotic_arm) StdoutLine: {'line': b'-- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/robotic_arm/share/robotic_arm/local_setup.bash\n'}
+[67.803361] (robotic_arm) StdoutLine: {'line': b'-- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/robotic_arm/share/robotic_arm/local_setup.sh\n'}
+[67.804013] (robotic_arm) StdoutLine: {'line': b'-- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/robotic_arm/share/robotic_arm/local_setup.zsh\n'}
+[67.804642] (robotic_arm) StdoutLine: {'line': b'-- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/robotic_arm/share/robotic_arm/local_setup.dsv\n'}
+[67.805328] (robotic_arm) StdoutLine: {'line': b'-- Symlinking: /home/polaris0x45/ros2_ws/install/robotic_arm/share/robotic_arm/package.dsv\n'}
+[67.818062] (mobile_base) JobEnded: {'identifier': 'mobile_base', 'rc': 0}
+[67.838028] (-) TimerEvent: {}
+[67.841516] (robotic_arm) StdoutLine: {'line': b'-- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/robotic_arm/share/ament_index/resource_index/packages/robotic_arm\n'}
+[67.842654] (robotic_arm) StdoutLine: {'line': b'-- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/robotic_arm/share/robotic_arm/cmake/robotic_armConfig.cmake\n'}
+[67.843534] (robotic_arm) StdoutLine: {'line': b'-- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/robotic_arm/share/robotic_arm/cmake/robotic_armConfig-version.cmake\n'}
+[67.844684] (robotic_arm) StdoutLine: {'line': b'-- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/robotic_arm/share/robotic_arm/package.xml\n'}
+[67.852446] (robotic_arm) CommandEnded: {'returncode': 0}
+[67.899242] (robotic_arm) JobEnded: {'identifier': 'robotic_arm', 'rc': 0}
+[67.902658] (mobile_manipulator) JobStarted: {'identifier': 'mobile_manipulator'}
+[67.938308] (-) TimerEvent: {}
+[68.038990] (-) TimerEvent: {}
+[68.139711] (-) TimerEvent: {}
+[68.240447] (-) TimerEvent: {}
+[68.341368] (-) TimerEvent: {}
+[68.367129] (mobile_manipulator) JobProgress: {'identifier': 'mobile_manipulator', 'progress': 'cmake'}
+[68.371815] (mobile_manipulator) JobProgress: {'identifier': 'mobile_manipulator', 'progress': 'build'}
+[68.373165] (mobile_manipulator) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/polaris0x45/ros2_ws/build/mobile_manipulator', '--', '-j16', '-l16'], 'cwd': '/home/polaris0x45/ros2_ws/build/mobile_manipulator', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'polaris0x45'), ('SHLVL', '3'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/polaris0x45'), ('OLDPWD', '/home/polaris0x45/ros2_ws'), ('GAZEBO_MASTER_URI', 'http://127.0.0.1:11346'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/polaris0x45/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'polaris0x45'), ('NAME', 'Delta'), ('WSL_INTEROP', '/run/WSL/89278_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', '/home/polaris0x45/ros2_ws/src/follower/models:/home/polaris0x45/ros2_ws/src/follower/models::/home/polaris0x45/ros2_ws/src/follower/models:/home/polaris0x45/ros2_ws/src/follower/models:/home/polaris0x45/ros2_ws/src/follower/models'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.9/bin:/mnt/c/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.9/libnvvp:/mnt/c/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.9/bin:/mnt/c/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.9/libnvvp:/mnt/c/Program Files/Microsoft MPI/Bin/:/mnt/c/Program Files/Common Files/Oracle/Java/javapath:/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath:/mnt/c/Python310/Scripts/:/mnt/c/Python310/:/mnt/c/Program Files (x86)/Common Files/Intel/Shared Libraries/redist/intel64/compiler:/mnt/c/windows/system32:/mnt/c/windows:/mnt/c/windows/System32/Wbem:/mnt/c/windows/System32/WindowsPowerShell/v1.0/:/mnt/c/windows/System32/OpenSSH/:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA NvDLISR:/mnt/c/Program Files/MATLAB/R2023a/bin:/mnt/c/Program Files/MATLAB/R2022b/bin:/mnt/c/ProgramData/chocolatey/bin:/mnt/c/tools/Manim/Scripts:/mnt/c/Program Files/dotnet/:/mnt/c/Program Files/MATLAB/R2023b/runtime/win64:/mnt/c/Program Files/MATLAB/R2023b/bin:/mnt/d/MATLAB/R2023a/bin:/mnt/c/Program Files/Java/jdk-11/bin:/mnt/c/Program Files/PuTTY/:/mnt/c/Program Files (x86)/Windows Kits/8.1/Windows Performance Toolkit/:/mnt/c/Program Files/Microsoft SQL Server/150/Tools/Binn/:/mnt/c/Program Files/MSC.Software/Adams Student Edition/2024_1/bin:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files/Git LFS:/mnt/d/cursor/resources/app/bin:/mnt/c/Program Files/Docker/Docker/resources/bin:/mnt/c/Program Files/NVIDIA Corporation/Nsight Compute 2025.2.0/:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR:/mnt/c/Program Files/CMake/bin:/mnt/c/Users/DHRUV/.cargo/bin:/mnt/c/Users/DHRUV/miniconda3:/mnt/d/cursor/resources/app/bin:/mnt/c/Users/DHRUV/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/DHRUV/AppData/Local/Microsoft/WinGet/Links:/mnt/c/Users/DHRUV/.cursor/extensions/ms-python.debugpy-2025.14.1-win32-x64/bundled/scripts/noConfigScripts:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000/'), ('DISPLAY', ':0'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/polaris0x45/ros2_ws/install/mobile_manipulator:/home/polaris0x45/ros2_ws/install/robotic_arm:/home/polaris0x45/ros2_ws/install/mobile_base:/home/polaris0x45/ros2_ws/install/robotic_arms_control:/home/polaris0x45/ros2_ws/install/franka_description:/home/polaris0x45/ros2_ws/install/simple_arm:/home/polaris0x45/ros2_ws/install/mobile_arm:/home/polaris0x45/ros2_ws/install/follower:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/polaris0x45/ros2_ws/build/mobile_manipulator'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/polaris0x45/ros2_ws/build/robotic_arms_control:/home/polaris0x45/ros2_ws/install/robotic_arms_control/lib/python3.10/site-packages:/home/polaris0x45/ros2_ws/build/follower:/home/polaris0x45/ros2_ws/install/follower/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('CMAKE_PREFIX_PATH', '/home/polaris0x45/ros2_ws/install/robotic_arm:/home/polaris0x45/ros2_ws/install/mobile_base:/home/polaris0x45/ros2_ws/install/mobile_manipulator:/home/polaris0x45/ros2_ws/install/franka_description:/home/polaris0x45/ros2_ws/install/simple_arm:/home/polaris0x45/ros2_ws/install/mobile_arm:/home/polaris0x45/ros2_ws/install/robotic_arms_control:/home/polaris0x45/ros2_ws/install/follower:/opt/ros/humble'), ('WSLENV', '')]), 'shell': False}
+[68.441491] (-) TimerEvent: {}
+[68.479232] (mobile_manipulator) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[68.541716] (-) TimerEvent: {}
+[68.642388] (-) TimerEvent: {}
+[68.743122] (-) TimerEvent: {}
+[68.843886] (-) TimerEvent: {}
+[68.911005] (mobile_manipulator) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[68.937088] (mobile_manipulator) StdoutLine: {'line': b'-- Found rclcpp: 16.0.15 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[68.944140] (-) TimerEvent: {}
+[69.044805] (-) TimerEvent: {}
+[69.145566] (-) TimerEvent: {}
+[69.246258] (-) TimerEvent: {}
+[69.347005] (-) TimerEvent: {}
+[69.447733] (-) TimerEvent: {}
+[69.548575] (-) TimerEvent: {}
+[69.549819] (mobile_manipulator) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[69.557962] (mobile_manipulator) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[69.576608] (mobile_manipulator) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[69.607363] (mobile_manipulator) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[69.645354] (mobile_manipulator) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[69.648801] (-) TimerEvent: {}
+[69.744099] (mobile_manipulator) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[69.748999] (mobile_manipulator) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[69.749614] (-) TimerEvent: {}
+[69.850179] (-) TimerEvent: {}
+[69.950940] (-) TimerEvent: {}
+[70.051681] (-) TimerEvent: {}
+[70.152422] (-) TimerEvent: {}
+[70.253313] (-) TimerEvent: {}
+[70.354050] (-) TimerEvent: {}
+[70.454772] (-) TimerEvent: {}
+[70.555432] (-) TimerEvent: {}
+[70.656174] (-) TimerEvent: {}
+[70.756872] (-) TimerEvent: {}
+[70.857688] (-) TimerEvent: {}
+[70.958458] (-) TimerEvent: {}
+[71.059161] (-) TimerEvent: {}
+[71.159936] (-) TimerEvent: {}
+[71.260693] (-) TimerEvent: {}
+[71.361426] (-) TimerEvent: {}
+[71.462260] (-) TimerEvent: {}
+[71.563055] (-) TimerEvent: {}
+[71.663855] (-) TimerEvent: {}
+[71.764622] (-) TimerEvent: {}
+[71.865429] (-) TimerEvent: {}
+[71.966246] (-) TimerEvent: {}
+[72.066996] (-) TimerEvent: {}
+[72.167714] (-) TimerEvent: {}
+[72.268468] (-) TimerEvent: {}
+[72.369174] (-) TimerEvent: {}
+[72.469991] (-) TimerEvent: {}
+[72.570766] (-) TimerEvent: {}
+[72.671642] (-) TimerEvent: {}
+[72.772436] (-) TimerEvent: {}
+[72.873134] (-) TimerEvent: {}
+[72.973978] (-) TimerEvent: {}
+[73.074684] (-) TimerEvent: {}
+[73.175439] (-) TimerEvent: {}
+[73.276203] (-) TimerEvent: {}
+[73.376958] (-) TimerEvent: {}
+[73.477897] (-) TimerEvent: {}
+[73.578595] (-) TimerEvent: {}
+[73.679376] (-) TimerEvent: {}
+[73.780092] (-) TimerEvent: {}
+[73.880927] (-) TimerEvent: {}
+[73.981821] (-) TimerEvent: {}
+[74.082666] (-) TimerEvent: {}
+[74.183727] (-) TimerEvent: {}
+[74.284506] (-) TimerEvent: {}
+[74.385413] (-) TimerEvent: {}
+[74.486146] (-) TimerEvent: {}
+[74.586821] (-) TimerEvent: {}
+[74.687613] (-) TimerEvent: {}
+[74.788372] (-) TimerEvent: {}
+[74.889106] (-) TimerEvent: {}
+[74.990007] (-) TimerEvent: {}
+[75.090884] (-) TimerEvent: {}
+[75.191639] (-) TimerEvent: {}
+[75.292378] (-) TimerEvent: {}
+[75.393178] (-) TimerEvent: {}
+[75.493988] (-) TimerEvent: {}
+[75.594753] (-) TimerEvent: {}
+[75.695484] (-) TimerEvent: {}
+[75.796196] (-) TimerEvent: {}
+[75.896867] (-) TimerEvent: {}
+[75.997680] (-) TimerEvent: {}
+[76.098422] (-) TimerEvent: {}
+[76.199270] (-) TimerEvent: {}
+[76.299978] (-) TimerEvent: {}
+[76.400672] (-) TimerEvent: {}
+[76.501521] (-) TimerEvent: {}
+[76.602226] (-) TimerEvent: {}
+[76.702955] (-) TimerEvent: {}
+[76.803662] (-) TimerEvent: {}
+[76.904421] (-) TimerEvent: {}
+[77.005129] (-) TimerEvent: {}
+[77.105921] (-) TimerEvent: {}
+[77.206634] (-) TimerEvent: {}
+[77.307360] (-) TimerEvent: {}
+[77.408155] (-) TimerEvent: {}
+[77.508882] (-) TimerEvent: {}
+[77.609745] (-) TimerEvent: {}
+[77.710522] (-) TimerEvent: {}
+[77.811286] (-) TimerEvent: {}
+[77.912000] (-) TimerEvent: {}
+[78.012723] (-) TimerEvent: {}
+[78.113465] (-) TimerEvent: {}
+[78.214204] (-) TimerEvent: {}
+[78.314962] (-) TimerEvent: {}
+[78.415702] (-) TimerEvent: {}
+[78.516420] (-) TimerEvent: {}
+[78.617156] (-) TimerEvent: {}
+[78.717987] (-) TimerEvent: {}
+[78.818737] (-) TimerEvent: {}
+[78.919582] (-) TimerEvent: {}
+[79.020317] (-) TimerEvent: {}
+[79.121104] (-) TimerEvent: {}
+[79.221986] (-) TimerEvent: {}
+[79.322706] (-) TimerEvent: {}
+[79.423473] (-) TimerEvent: {}
+[79.524211] (-) TimerEvent: {}
+[79.624989] (-) TimerEvent: {}
+[79.725756] (-) TimerEvent: {}
+[79.826460] (-) TimerEvent: {}
+[79.927133] (-) TimerEvent: {}
+[80.027835] (-) TimerEvent: {}
+[80.128516] (-) TimerEvent: {}
+[80.229297] (-) TimerEvent: {}
+[80.330009] (-) TimerEvent: {}
+[80.430726] (-) TimerEvent: {}
+[80.531527] (-) TimerEvent: {}
+[80.632215] (-) TimerEvent: {}
+[80.732911] (-) TimerEvent: {}
+[80.833675] (-) TimerEvent: {}
+[80.934369] (-) TimerEvent: {}
+[81.035059] (-) TimerEvent: {}
+[81.135811] (-) TimerEvent: {}
+[81.236579] (-) TimerEvent: {}
+[81.337383] (-) TimerEvent: {}
+[81.438136] (-) TimerEvent: {}
+[81.538807] (-) TimerEvent: {}
+[81.639478] (-) TimerEvent: {}
+[81.740157] (-) TimerEvent: {}
+[81.840844] (-) TimerEvent: {}
+[81.941585] (-) TimerEvent: {}
+[82.042355] (-) TimerEvent: {}
+[82.143028] (-) TimerEvent: {}
+[82.243726] (-) TimerEvent: {}
+[82.344407] (-) TimerEvent: {}
+[82.445126] (-) TimerEvent: {}
+[82.545948] (-) TimerEvent: {}
+[82.646632] (-) TimerEvent: {}
+[82.747311] (-) TimerEvent: {}
+[82.847995] (-) TimerEvent: {}
+[82.948740] (-) TimerEvent: {}
+[83.049448] (-) TimerEvent: {}
+[83.150146] (-) TimerEvent: {}
+[83.250844] (-) TimerEvent: {}
+[83.351698] (-) TimerEvent: {}
+[83.452447] (-) TimerEvent: {}
+[83.553365] (-) TimerEvent: {}
+[83.654109] (-) TimerEvent: {}
+[83.754815] (-) TimerEvent: {}
+[83.855598] (-) TimerEvent: {}
+[83.956303] (-) TimerEvent: {}
+[84.056967] (-) TimerEvent: {}
+[84.157745] (-) TimerEvent: {}
+[84.258439] (-) TimerEvent: {}
+[84.359111] (-) TimerEvent: {}
+[84.459814] (-) TimerEvent: {}
+[84.560559] (-) TimerEvent: {}
+[84.661418] (-) TimerEvent: {}
+[84.762154] (-) TimerEvent: {}
+[84.862963] (-) TimerEvent: {}
+[84.963842] (-) TimerEvent: {}
+[85.064590] (-) TimerEvent: {}
+[85.165438] (-) TimerEvent: {}
+[85.266187] (-) TimerEvent: {}
+[85.366881] (-) TimerEvent: {}
+[85.467660] (-) TimerEvent: {}
+[85.568350] (-) TimerEvent: {}
+[85.669184] (-) TimerEvent: {}
+[85.769999] (-) TimerEvent: {}
+[85.870748] (-) TimerEvent: {}
+[85.971458] (-) TimerEvent: {}
+[86.072216] (-) TimerEvent: {}
+[86.172959] (-) TimerEvent: {}
+[86.273795] (-) TimerEvent: {}
+[86.374573] (-) TimerEvent: {}
+[86.475273] (-) TimerEvent: {}
+[86.575992] (-) TimerEvent: {}
+[86.676707] (-) TimerEvent: {}
+[86.777476] (-) TimerEvent: {}
+[86.878266] (-) TimerEvent: {}
+[86.978985] (-) TimerEvent: {}
+[87.079735] (-) TimerEvent: {}
+[87.180460] (-) TimerEvent: {}
+[87.281161] (-) TimerEvent: {}
+[87.381977] (-) TimerEvent: {}
+[87.482684] (-) TimerEvent: {}
+[87.583420] (-) TimerEvent: {}
+[87.684232] (-) TimerEvent: {}
+[87.784995] (-) TimerEvent: {}
+[87.885799] (-) TimerEvent: {}
+[87.986618] (-) TimerEvent: {}
+[88.087382] (-) TimerEvent: {}
+[88.188087] (-) TimerEvent: {}
+[88.288888] (-) TimerEvent: {}
+[88.389763] (-) TimerEvent: {}
+[88.490501] (-) TimerEvent: {}
+[88.591236] (-) TimerEvent: {}
+[88.691897] (-) TimerEvent: {}
+[88.792657] (-) TimerEvent: {}
+[88.893415] (-) TimerEvent: {}
+[88.994109] (-) TimerEvent: {}
+[89.094775] (-) TimerEvent: {}
+[89.195449] (-) TimerEvent: {}
+[89.296192] (-) TimerEvent: {}
+[89.396909] (-) TimerEvent: {}
+[89.497720] (-) TimerEvent: {}
+[89.598499] (-) TimerEvent: {}
+[89.699199] (-) TimerEvent: {}
+[89.799875] (-) TimerEvent: {}
+[89.900648] (-) TimerEvent: {}
+[90.001371] (-) TimerEvent: {}
+[90.102113] (-) TimerEvent: {}
+[90.202783] (-) TimerEvent: {}
+[90.303542] (-) TimerEvent: {}
+[90.404310] (-) TimerEvent: {}
+[90.505009] (-) TimerEvent: {}
+[90.605834] (-) TimerEvent: {}
+[90.706543] (-) TimerEvent: {}
+[90.807360] (-) TimerEvent: {}
+[90.908096] (-) TimerEvent: {}
+[91.008860] (-) TimerEvent: {}
+[91.109745] (-) TimerEvent: {}
+[91.210406] (-) TimerEvent: {}
+[91.311133] (-) TimerEvent: {}
+[91.411845] (-) TimerEvent: {}
+[91.512566] (-) TimerEvent: {}
+[91.613336] (-) TimerEvent: {}
+[91.714053] (-) TimerEvent: {}
+[91.814763] (-) TimerEvent: {}
+[91.915483] (-) TimerEvent: {}
+[92.016172] (-) TimerEvent: {}
+[92.116860] (-) TimerEvent: {}
+[92.217706] (-) TimerEvent: {}
+[92.318410] (-) TimerEvent: {}
+[92.419184] (-) TimerEvent: {}
+[92.520063] (-) TimerEvent: {}
+[92.620729] (-) TimerEvent: {}
+[92.721418] (-) TimerEvent: {}
+[92.822120] (-) TimerEvent: {}
+[92.922831] (-) TimerEvent: {}
+[93.023582] (-) TimerEvent: {}
+[93.124250] (-) TimerEvent: {}
+[93.224932] (-) TimerEvent: {}
+[93.325762] (-) TimerEvent: {}
+[93.426477] (-) TimerEvent: {}
+[93.527159] (-) TimerEvent: {}
+[93.627890] (-) TimerEvent: {}
+[93.728633] (-) TimerEvent: {}
+[93.829453] (-) TimerEvent: {}
+[93.930297] (-) TimerEvent: {}
+[94.031024] (-) TimerEvent: {}
+[94.124004] (mobile_manipulator) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[94.131308] (-) TimerEvent: {}
+[94.232057] (-) TimerEvent: {}
+[94.275136] (mobile_manipulator) StdoutLine: {'line': b'-- Found geometry_msgs: 4.9.0 (/opt/ros/humble/share/geometry_msgs/cmake)\n'}
+[94.315186] (mobile_manipulator) StdoutLine: {'line': b'-- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)\n'}
+[94.332281] (-) TimerEvent: {}
+[94.370114] (mobile_manipulator) StdoutLine: {'line': b'-- Found trajectory_msgs: 4.9.0 (/opt/ros/humble/share/trajectory_msgs/cmake)\n'}
+[94.422170] (mobile_manipulator) StdoutLine: {'line': b'-- Found control_msgs: 4.8.0 (/opt/ros/humble/share/control_msgs/cmake)\n'}
+[94.432558] (-) TimerEvent: {}
+[94.533348] (-) TimerEvent: {}
+[94.586638] (mobile_manipulator) StdoutLine: {'line': b'-- Found nav_msgs: 4.9.0 (/opt/ros/humble/share/nav_msgs/cmake)\n'}
+[94.629690] (mobile_manipulator) StdoutLine: {'line': b'-- Found tf2: 0.25.16 (/opt/ros/humble/share/tf2/cmake)\n'}
+[94.633465] (-) TimerEvent: {}
+[94.642026] (mobile_manipulator) StdoutLine: {'line': b'-- Found tf2_ros: 0.25.16 (/opt/ros/humble/share/tf2_ros/cmake)\n'}
+[94.733717] (-) TimerEvent: {}
+[94.809462] (mobile_manipulator) StdoutLine: {'line': b'-- Found robot_state_publisher: 3.0.3 (/opt/ros/humble/share/robot_state_publisher/cmake)\n'}
+[94.821493] (mobile_manipulator) StdoutLine: {'line': b'-- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)\n'}
+[94.825548] (mobile_manipulator) StdoutLine: {'line': b'-- Ensuring Eigen3 include directory is part of orocos-kdl CMake target\n'}
+[94.833948] (-) TimerEvent: {}
+[94.934635] (-) TimerEvent: {}
+[95.035330] (-) TimerEvent: {}
+[95.136059] (-) TimerEvent: {}
+[95.236758] (-) TimerEvent: {}
+[95.337593] (-) TimerEvent: {}
+[95.438303] (-) TimerEvent: {}
+[95.539035] (-) TimerEvent: {}
+[95.639828] (-) TimerEvent: {}
+[95.740479] (-) TimerEvent: {}
+[95.841161] (-) TimerEvent: {}
+[95.942039] (-) TimerEvent: {}
+[96.042743] (-) TimerEvent: {}
+[96.143547] (-) TimerEvent: {}
+[96.244380] (-) TimerEvent: {}
+[96.345065] (-) TimerEvent: {}
+[96.445824] (-) TimerEvent: {}
+[96.546519] (-) TimerEvent: {}
+[96.647266] (-) TimerEvent: {}
+[96.748025] (-) TimerEvent: {}
+[96.848757] (-) TimerEvent: {}
+[96.949619] (-) TimerEvent: {}
+[97.050339] (-) TimerEvent: {}
+[97.151080] (-) TimerEvent: {}
+[97.251894] (-) TimerEvent: {}
+[97.352666] (-) TimerEvent: {}
+[97.453435] (-) TimerEvent: {}
+[97.554179] (-) TimerEvent: {}
+[97.654877] (-) TimerEvent: {}
+[97.755564] (-) TimerEvent: {}
+[97.856295] (-) TimerEvent: {}
+[97.957022] (-) TimerEvent: {}
+[98.057867] (-) TimerEvent: {}
+[98.158620] (-) TimerEvent: {}
+[98.259399] (-) TimerEvent: {}
+[98.360217] (-) TimerEvent: {}
+[98.460997] (-) TimerEvent: {}
+[98.561778] (-) TimerEvent: {}
+[98.662476] (-) TimerEvent: {}
+[98.763126] (-) TimerEvent: {}
+[98.863854] (-) TimerEvent: {}
+[98.964592] (-) TimerEvent: {}
+[99.065391] (-) TimerEvent: {}
+[99.166146] (-) TimerEvent: {}
+[99.266927] (-) TimerEvent: {}
+[99.367699] (-) TimerEvent: {}
+[99.468381] (-) TimerEvent: {}
+[99.569086] (-) TimerEvent: {}
+[99.669930] (-) TimerEvent: {}
+[99.770785] (-) TimerEvent: {}
+[99.871510] (-) TimerEvent: {}
+[99.972227] (-) TimerEvent: {}
+[100.072951] (-) TimerEvent: {}
+[100.173813] (-) TimerEvent: {}
+[100.274581] (-) TimerEvent: {}
+[100.375312] (-) TimerEvent: {}
+[100.476013] (-) TimerEvent: {}
+[100.576741] (-) TimerEvent: {}
+[100.677501] (-) TimerEvent: {}
+[100.686097] (mobile_manipulator) StdoutLine: {'line': b'-- Found gazebo_ros: 3.9.0 (/opt/ros/humble/share/gazebo_ros/cmake)\n'}
+[100.777751] (-) TimerEvent: {}
+[100.784791] (mobile_manipulator) StdoutLine: {'line': b'-- Found DART: /usr/include (Required is at least version "6.6") found components: dart \n'}
+[100.867386] (mobile_manipulator) StdoutLine: {'line': b'-- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found version "3.12.4") \n'}
+[100.871562] (mobile_manipulator) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[100.877968] (-) TimerEvent: {}
+[100.884584] (mobile_manipulator) StdoutLine: {'line': b'-- Searching for dependencies of ignition-math6\n'}
+[100.888965] (mobile_manipulator) StdoutLine: {'line': b'-- Looking for OGRE...\n'}
+[100.908072] (mobile_manipulator) StdoutLine: {'line': b'-- Found Ogre Ghadamon (1.9.0)\n'}
+[100.908610] (mobile_manipulator) StdoutLine: {'line': b'-- Found OGRE: optimized;/usr/lib/x86_64-linux-gnu/libOgreMain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreMain.so\n'}
+[100.936178] (mobile_manipulator) StdoutLine: {'line': b'-- Looking for OGRE_Paging...\n'}
+[100.936859] (mobile_manipulator) StdoutLine: {'line': b'-- Found OGRE_Paging: optimized;/usr/lib/x86_64-linux-gnu/libOgrePaging.so;debug;/usr/lib/x86_64-linux-gnu/libOgrePaging.so\n'}
+[100.937526] (mobile_manipulator) StdoutLine: {'line': b'-- Looking for OGRE_Terrain...\n'}
+[100.938420] (mobile_manipulator) StdoutLine: {'line': b'-- Found OGRE_Terrain: optimized;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so\n'}
+[100.938641] (mobile_manipulator) StdoutLine: {'line': b'-- Looking for OGRE_Property...\n'}
+[100.939046] (mobile_manipulator) StdoutLine: {'line': b'-- Found OGRE_Property: optimized;/usr/lib/x86_64-linux-gnu/libOgreProperty.so;debug;/usr/lib/x86_64-linux-gnu/libOgreProperty.so\n'}
+[100.939548] (mobile_manipulator) StdoutLine: {'line': b'-- Looking for OGRE_RTShaderSystem...\n'}
+[100.939996] (mobile_manipulator) StdoutLine: {'line': b'-- Found OGRE_RTShaderSystem: optimized;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so;debug;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so\n'}
+[100.940444] (mobile_manipulator) StdoutLine: {'line': b'-- Looking for OGRE_Volume...\n'}
+[100.940898] (mobile_manipulator) StdoutLine: {'line': b'-- Found OGRE_Volume: optimized;/usr/lib/x86_64-linux-gnu/libOgreVolume.so;debug;/usr/lib/x86_64-linux-gnu/libOgreVolume.so\n'}
+[100.941438] (mobile_manipulator) StdoutLine: {'line': b'-- Looking for OGRE_Overlay...\n'}
+[100.941618] (mobile_manipulator) StdoutLine: {'line': b'-- Found OGRE_Overlay: optimized;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so;debug;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so\n'}
+[100.978208] (-) TimerEvent: {}
+[101.078950] (-) TimerEvent: {}
+[101.179754] (-) TimerEvent: {}
+[101.280554] (-) TimerEvent: {}
+[101.381404] (-) TimerEvent: {}
+[101.482098] (-) TimerEvent: {}
+[101.582901] (-) TimerEvent: {}
+[101.683662] (-) TimerEvent: {}
+[101.784367] (-) TimerEvent: {}
+[101.885093] (-) TimerEvent: {}
+[101.985809] (-) TimerEvent: {}
+[102.086517] (-) TimerEvent: {}
+[102.187415] (-) TimerEvent: {}
+[102.288149] (-) TimerEvent: {}
+[102.388858] (-) TimerEvent: {}
+[102.489691] (-) TimerEvent: {}
+[102.590418] (-) TimerEvent: {}
+[102.691112] (-) TimerEvent: {}
+[102.791807] (-) TimerEvent: {}
+[102.892584] (-) TimerEvent: {}
+[102.993460] (-) TimerEvent: {}
+[103.094223] (-) TimerEvent: {}
+[103.195030] (-) TimerEvent: {}
+[103.295890] (-) TimerEvent: {}
+[103.396678] (-) TimerEvent: {}
+[103.497504] (-) TimerEvent: {}
+[103.598269] (-) TimerEvent: {}
+[103.698981] (-) TimerEvent: {}
+[103.799694] (-) TimerEvent: {}
+[103.900407] (-) TimerEvent: {}
+[104.001056] (-) TimerEvent: {}
+[104.101810] (-) TimerEvent: {}
+[104.202521] (-) TimerEvent: {}
+[104.303327] (-) TimerEvent: {}
+[104.404097] (-) TimerEvent: {}
+[104.504888] (-) TimerEvent: {}
+[104.605653] (-) TimerEvent: {}
+[104.706464] (-) TimerEvent: {}
+[104.807190] (-) TimerEvent: {}
+[104.907861] (-) TimerEvent: {}
+[105.008731] (-) TimerEvent: {}
+[105.109519] (-) TimerEvent: {}
+[105.210202] (-) TimerEvent: {}
+[105.310915] (-) TimerEvent: {}
+[105.411621] (-) TimerEvent: {}
+[105.512390] (-) TimerEvent: {}
+[105.613096] (-) TimerEvent: {}
+[105.713943] (-) TimerEvent: {}
+[105.814691] (-) TimerEvent: {}
+[105.915482] (-) TimerEvent: {}
+[106.016194] (-) TimerEvent: {}
+[106.117052] (-) TimerEvent: {}
+[106.217923] (-) TimerEvent: {}
+[106.318608] (-) TimerEvent: {}
+[106.419408] (-) TimerEvent: {}
+[106.520106] (-) TimerEvent: {}
+[106.620831] (-) TimerEvent: {}
+[106.721647] (-) TimerEvent: {}
+[106.822442] (-) TimerEvent: {}
+[106.923151] (-) TimerEvent: {}
+[107.023839] (-) TimerEvent: {}
+[107.124513] (-) TimerEvent: {}
+[107.225344] (-) TimerEvent: {}
+[107.326043] (-) TimerEvent: {}
+[107.426772] (-) TimerEvent: {}
+[107.527520] (-) TimerEvent: {}
+[107.628235] (-) TimerEvent: {}
+[107.728937] (-) TimerEvent: {}
+[107.829692] (-) TimerEvent: {}
+[107.930386] (-) TimerEvent: {}
+[108.031125] (-) TimerEvent: {}
+[108.131996] (-) TimerEvent: {}
+[108.232744] (-) TimerEvent: {}
+[108.333578] (-) TimerEvent: {}
+[108.434282] (-) TimerEvent: {}
+[108.534983] (-) TimerEvent: {}
+[108.635690] (-) TimerEvent: {}
+[108.736427] (-) TimerEvent: {}
+[108.837164] (-) TimerEvent: {}
+[108.938535] (-) TimerEvent: {}
+[109.039314] (-) TimerEvent: {}
+[109.140038] (-) TimerEvent: {}
+[109.240714] (-) TimerEvent: {}
+[109.341437] (-) TimerEvent: {}
+[109.442113] (-) TimerEvent: {}
+[109.542798] (-) TimerEvent: {}
+[109.643524] (-) TimerEvent: {}
+[109.744263] (-) TimerEvent: {}
+[109.845090] (-) TimerEvent: {}
+[109.945810] (-) TimerEvent: {}
+[110.046509] (-) TimerEvent: {}
+[110.147245] (-) TimerEvent: {}
+[110.248142] (-) TimerEvent: {}
+[110.348889] (-) TimerEvent: {}
+[110.449735] (-) TimerEvent: {}
+[110.550462] (-) TimerEvent: {}
+[110.651247] (-) TimerEvent: {}
+[110.751926] (-) TimerEvent: {}
+[110.852619] (-) TimerEvent: {}
+[110.953425] (-) TimerEvent: {}
+[111.054128] (-) TimerEvent: {}
+[111.154835] (-) TimerEvent: {}
+[111.255530] (-) TimerEvent: {}
+[111.356298] (-) TimerEvent: {}
+[111.457042] (-) TimerEvent: {}
+[111.557911] (-) TimerEvent: {}
+[111.658658] (-) TimerEvent: {}
+[111.759410] (-) TimerEvent: {}
+[111.860116] (-) TimerEvent: {}
+[111.960843] (-) TimerEvent: {}
+[112.061766] (-) TimerEvent: {}
+[112.162485] (-) TimerEvent: {}
+[112.263270] (-) TimerEvent: {}
+[112.364079] (-) TimerEvent: {}
+[112.464807] (-) TimerEvent: {}
+[112.565769] (-) TimerEvent: {}
+[112.666478] (-) TimerEvent: {}
+[112.767187] (-) TimerEvent: {}
+[112.867913] (-) TimerEvent: {}
+[112.968660] (-) TimerEvent: {}
+[113.069425] (-) TimerEvent: {}
+[113.170109] (-) TimerEvent: {}
+[113.270831] (-) TimerEvent: {}
+[113.371603] (-) TimerEvent: {}
+[113.472367] (-) TimerEvent: {}
+[113.573098] (-) TimerEvent: {}
+[113.673888] (-) TimerEvent: {}
+[113.774536] (-) TimerEvent: {}
+[113.875229] (-) TimerEvent: {}
+[113.975891] (-) TimerEvent: {}
+[114.076518] (-) TimerEvent: {}
+[114.177403] (-) TimerEvent: {}
+[114.278099] (-) TimerEvent: {}
+[114.378778] (-) TimerEvent: {}
+[114.479513] (-) TimerEvent: {}
+[114.580317] (-) TimerEvent: {}
+[114.681020] (-) TimerEvent: {}
+[114.781844] (-) TimerEvent: {}
+[114.882549] (-) TimerEvent: {}
+[114.983245] (-) TimerEvent: {}
+[115.083954] (-) TimerEvent: {}
+[115.184644] (-) TimerEvent: {}
+[115.285408] (-) TimerEvent: {}
+[115.386242] (-) TimerEvent: {}
+[115.486887] (-) TimerEvent: {}
+[115.587595] (-) TimerEvent: {}
+[115.688323] (-) TimerEvent: {}
+[115.789144] (-) TimerEvent: {}
+[115.889928] (-) TimerEvent: {}
+[115.990567] (-) TimerEvent: {}
+[116.091231] (-) TimerEvent: {}
+[116.191978] (-) TimerEvent: {}
+[116.292724] (-) TimerEvent: {}
+[116.393506] (-) TimerEvent: {}
+[116.494199] (-) TimerEvent: {}
+[116.594938] (-) TimerEvent: {}
+[116.695645] (-) TimerEvent: {}
+[116.796378] (-) TimerEvent: {}
+[116.897164] (-) TimerEvent: {}
+[116.997984] (-) TimerEvent: {}
+[117.098696] (-) TimerEvent: {}
+[117.199413] (-) TimerEvent: {}
+[117.300147] (-) TimerEvent: {}
+[117.400907] (-) TimerEvent: {}
+[117.501775] (-) TimerEvent: {}
+[117.602473] (-) TimerEvent: {}
+[117.703184] (-) TimerEvent: {}
+[117.803963] (-) TimerEvent: {}
+[117.904736] (-) TimerEvent: {}
+[118.005459] (-) TimerEvent: {}
+[118.106165] (-) TimerEvent: {}
+[118.206877] (-) TimerEvent: {}
+[118.307649] (-) TimerEvent: {}
+[118.408350] (-) TimerEvent: {}
+[118.509102] (-) TimerEvent: {}
+[118.609902] (-) TimerEvent: {}
+[118.710586] (-) TimerEvent: {}
+[118.811336] (-) TimerEvent: {}
+[118.912096] (-) TimerEvent: {}
+[119.012802] (-) TimerEvent: {}
+[119.113560] (-) TimerEvent: {}
+[119.214270] (-) TimerEvent: {}
+[119.314971] (-) TimerEvent: {}
+[119.415708] (-) TimerEvent: {}
+[119.516445] (-) TimerEvent: {}
+[119.617134] (-) TimerEvent: {}
+[119.718023] (-) TimerEvent: {}
+[119.818790] (-) TimerEvent: {}
+[119.919498] (-) TimerEvent: {}
+[120.020203] (-) TimerEvent: {}
+[120.120889] (-) TimerEvent: {}
+[120.221726] (-) TimerEvent: {}
+[120.322445] (-) TimerEvent: {}
+[120.423214] (-) TimerEvent: {}
+[120.523921] (-) TimerEvent: {}
+[120.624676] (-) TimerEvent: {}
+[120.725383] (-) TimerEvent: {}
+[120.826036] (-) TimerEvent: {}
+[120.926697] (-) TimerEvent: {}
+[121.027407] (-) TimerEvent: {}
+[121.128146] (-) TimerEvent: {}
+[121.229012] (-) TimerEvent: {}
+[121.329804] (-) TimerEvent: {}
+[121.430618] (-) TimerEvent: {}
+[121.531326] (-) TimerEvent: {}
+[121.632300] (-) TimerEvent: {}
+[121.733139] (-) TimerEvent: {}
+[121.834053] (-) TimerEvent: {}
+[121.934983] (-) TimerEvent: {}
+[122.035885] (-) TimerEvent: {}
+[122.136617] (-) TimerEvent: {}
+[122.237447] (-) TimerEvent: {}
+[122.338186] (-) TimerEvent: {}
+[122.438913] (-) TimerEvent: {}
+[122.539645] (-) TimerEvent: {}
+[122.640371] (-) TimerEvent: {}
+[122.741079] (-) TimerEvent: {}
+[122.841826] (-) TimerEvent: {}
+[122.942537] (-) TimerEvent: {}
+[123.043225] (-) TimerEvent: {}
+[123.143946] (-) TimerEvent: {}
+[123.244686] (-) TimerEvent: {}
+[123.345409] (-) TimerEvent: {}
+[123.446114] (-) TimerEvent: {}
+[123.546805] (-) TimerEvent: {}
+[123.647500] (-) TimerEvent: {}
+[123.748173] (-) TimerEvent: {}
+[123.848880] (-) TimerEvent: {}
+[123.949642] (-) TimerEvent: {}
+[124.050404] (-) TimerEvent: {}
+[124.151091] (-) TimerEvent: {}
+[124.251847] (-) TimerEvent: {}
+[124.352589] (-) TimerEvent: {}
+[124.453377] (-) TimerEvent: {}
+[124.554036] (-) TimerEvent: {}
+[124.654709] (-) TimerEvent: {}
+[124.755399] (-) TimerEvent: {}
+[124.856110] (-) TimerEvent: {}
+[124.956850] (-) TimerEvent: {}
+[125.057716] (-) TimerEvent: {}
+[125.158392] (-) TimerEvent: {}
+[125.259130] (-) TimerEvent: {}
+[125.359817] (-) TimerEvent: {}
+[125.460516] (-) TimerEvent: {}
+[125.561351] (-) TimerEvent: {}
+[125.662168] (-) TimerEvent: {}
+[125.762852] (-) TimerEvent: {}
+[125.863567] (-) TimerEvent: {}
+[125.964294] (-) TimerEvent: {}
+[126.064987] (-) TimerEvent: {}
+[126.165795] (-) TimerEvent: {}
+[126.266506] (-) TimerEvent: {}
+[126.367237] (-) TimerEvent: {}
+[126.468000] (-) TimerEvent: {}
+[126.568716] (-) TimerEvent: {}
+[126.669419] (-) TimerEvent: {}
+[126.770185] (-) TimerEvent: {}
+[126.870885] (-) TimerEvent: {}
+[126.971633] (-) TimerEvent: {}
+[127.072336] (-) TimerEvent: {}
+[127.173011] (-) TimerEvent: {}
+[127.273839] (-) TimerEvent: {}
+[127.374593] (-) TimerEvent: {}
+[127.475355] (-) TimerEvent: {}
+[127.576023] (-) TimerEvent: {}
+[127.676717] (-) TimerEvent: {}
+[127.777420] (-) TimerEvent: {}
+[127.878124] (-) TimerEvent: {}
+[127.978854] (-) TimerEvent: {}
+[128.079654] (-) TimerEvent: {}
+[128.180343] (-) TimerEvent: {}
+[128.281071] (-) TimerEvent: {}
+[128.381949] (-) TimerEvent: {}
+[128.482667] (-) TimerEvent: {}
+[128.583438] (-) TimerEvent: {}
+[128.684117] (-) TimerEvent: {}
+[128.784787] (-) TimerEvent: {}
+[128.885586] (-) TimerEvent: {}
+[128.986312] (-) TimerEvent: {}
+[129.087028] (-) TimerEvent: {}
+[129.187715] (-) TimerEvent: {}
+[129.288384] (-) TimerEvent: {}
+[129.389052] (-) TimerEvent: {}
+[129.489949] (-) TimerEvent: {}
+[129.590678] (-) TimerEvent: {}
+[129.691374] (-) TimerEvent: {}
+[129.792070] (-) TimerEvent: {}
+[129.892789] (-) TimerEvent: {}
+[129.993737] (-) TimerEvent: {}
+[130.094477] (-) TimerEvent: {}
+[130.195180] (-) TimerEvent: {}
+[130.295883] (-) TimerEvent: {}
+[130.396588] (-) TimerEvent: {}
+[130.497490] (-) TimerEvent: {}
+[130.598185] (-) TimerEvent: {}
+[130.698878] (-) TimerEvent: {}
+[130.799669] (-) TimerEvent: {}
+[130.900463] (-) TimerEvent: {}
+[131.001360] (-) TimerEvent: {}
+[131.102124] (-) TimerEvent: {}
+[131.202867] (-) TimerEvent: {}
+[131.303681] (-) TimerEvent: {}
+[131.404518] (-) TimerEvent: {}
+[131.505370] (-) TimerEvent: {}
+[131.606118] (-) TimerEvent: {}
+[131.706870] (-) TimerEvent: {}
+[131.807586] (-) TimerEvent: {}
+[131.908344] (-) TimerEvent: {}
+[132.009038] (-) TimerEvent: {}
+[132.109873] (-) TimerEvent: {}
+[132.210578] (-) TimerEvent: {}
+[132.311322] (-) TimerEvent: {}
+[132.412047] (-) TimerEvent: {}
+[132.512733] (-) TimerEvent: {}
+[132.613568] (-) TimerEvent: {}
+[132.714295] (-) TimerEvent: {}
+[132.815052] (-) TimerEvent: {}
+[132.915744] (-) TimerEvent: {}
+[133.016429] (-) TimerEvent: {}
+[133.117128] (-) TimerEvent: {}
+[133.217874] (-) TimerEvent: {}
+[133.318589] (-) TimerEvent: {}
+[133.419252] (-) TimerEvent: {}
+[133.519921] (-) TimerEvent: {}
+[133.620828] (-) TimerEvent: {}
+[133.721638] (-) TimerEvent: {}
+[133.822422] (-) TimerEvent: {}
+[133.923106] (-) TimerEvent: {}
+[134.023799] (-) TimerEvent: {}
+[134.124537] (-) TimerEvent: {}
+[134.225399] (-) TimerEvent: {}
+[134.326202] (-) TimerEvent: {}
+[134.426964] (-) TimerEvent: {}
+[134.527698] (-) TimerEvent: {}
+[134.628445] (-) TimerEvent: {}
+[134.729178] (-) TimerEvent: {}
+[134.829922] (-) TimerEvent: {}
+[134.930632] (-) TimerEvent: {}
+[135.031396] (-) TimerEvent: {}
+[135.132151] (-) TimerEvent: {}
+[135.232857] (-) TimerEvent: {}
+[135.333795] (-) TimerEvent: {}
+[135.434658] (-) TimerEvent: {}
+[135.535353] (-) TimerEvent: {}
+[135.636055] (-) TimerEvent: {}
+[135.736740] (-) TimerEvent: {}
+[135.837462] (-) TimerEvent: {}
+[135.938241] (-) TimerEvent: {}
+[136.038957] (-) TimerEvent: {}
+[136.139673] (-) TimerEvent: {}
+[136.240413] (-) TimerEvent: {}
+[136.341150] (-) TimerEvent: {}
+[136.442069] (-) TimerEvent: {}
+[136.542785] (-) TimerEvent: {}
+[136.643465] (-) TimerEvent: {}
+[136.744160] (-) TimerEvent: {}
+[136.844873] (-) TimerEvent: {}
+[136.945672] (-) TimerEvent: {}
+[137.046380] (-) TimerEvent: {}
+[137.147116] (-) TimerEvent: {}
+[137.247947] (-) TimerEvent: {}
+[137.348727] (-) TimerEvent: {}
+[137.449473] (-) TimerEvent: {}
+[137.550214] (-) TimerEvent: {}
+[137.650958] (-) TimerEvent: {}
+[137.751775] (-) TimerEvent: {}
+[137.852633] (-) TimerEvent: {}
+[137.953374] (-) TimerEvent: {}
+[138.054159] (-) TimerEvent: {}
+[138.154996] (-) TimerEvent: {}
+[138.255784] (-) TimerEvent: {}
+[138.356512] (-) TimerEvent: {}
+[138.457331] (-) TimerEvent: {}
+[138.558114] (-) TimerEvent: {}
+[138.658785] (-) TimerEvent: {}
+[138.759476] (-) TimerEvent: {}
+[138.860190] (-) TimerEvent: {}
+[138.960981] (-) TimerEvent: {}
+[139.061773] (-) TimerEvent: {}
+[139.162609] (-) TimerEvent: {}
+[139.263354] (-) TimerEvent: {}
+[139.364058] (-) TimerEvent: {}
+[139.464839] (-) TimerEvent: {}
+[139.565713] (-) TimerEvent: {}
+[139.666404] (-) TimerEvent: {}
+[139.767110] (-) TimerEvent: {}
+[139.867840] (-) TimerEvent: {}
+[139.968527] (-) TimerEvent: {}
+[140.069348] (-) TimerEvent: {}
+[140.170110] (-) TimerEvent: {}
+[140.270830] (-) TimerEvent: {}
+[140.371622] (-) TimerEvent: {}
+[140.472339] (-) TimerEvent: {}
+[140.573170] (-) TimerEvent: {}
+[140.674033] (-) TimerEvent: {}
+[140.774728] (-) TimerEvent: {}
+[140.875428] (-) TimerEvent: {}
+[140.976183] (-) TimerEvent: {}
+[141.076954] (-) TimerEvent: {}
+[141.177887] (-) TimerEvent: {}
+[141.278635] (-) TimerEvent: {}
+[141.379386] (-) TimerEvent: {}
+[141.480162] (-) TimerEvent: {}
+[141.580945] (-) TimerEvent: {}
+[141.681770] (-) TimerEvent: {}
+[141.782554] (-) TimerEvent: {}
+[141.883258] (-) TimerEvent: {}
+[141.984006] (-) TimerEvent: {}
+[142.084717] (-) TimerEvent: {}
+[142.185423] (-) TimerEvent: {}
+[142.286116] (-) TimerEvent: {}
+[142.386832] (-) TimerEvent: {}
+[142.487621] (-) TimerEvent: {}
+[142.588424] (-) TimerEvent: {}
+[142.689149] (-) TimerEvent: {}
+[142.790055] (-) TimerEvent: {}
+[142.890796] (-) TimerEvent: {}
+[142.991571] (-) TimerEvent: {}
+[143.092267] (-) TimerEvent: {}
+[143.192964] (-) TimerEvent: {}
+[143.293803] (-) TimerEvent: {}
+[143.394510] (-) TimerEvent: {}
+[143.495337] (-) TimerEvent: {}
+[143.596108] (-) TimerEvent: {}
+[143.696815] (-) TimerEvent: {}
+[143.797651] (-) TimerEvent: {}
+[143.898404] (-) TimerEvent: {}
+[143.999191] (-) TimerEvent: {}
+[144.099880] (-) TimerEvent: {}
+[144.200670] (-) TimerEvent: {}
+[144.301451] (-) TimerEvent: {}
+[144.402148] (-) TimerEvent: {}
+[144.502859] (-) TimerEvent: {}
+[144.603608] (-) TimerEvent: {}
+[144.704306] (-) TimerEvent: {}
+[144.805031] (-) TimerEvent: {}
+[144.905778] (-) TimerEvent: {}
+[145.006488] (-) TimerEvent: {}
+[145.107160] (-) TimerEvent: {}
+[145.207838] (-) TimerEvent: {}
+[145.308554] (-) TimerEvent: {}
+[145.409341] (-) TimerEvent: {}
+[145.510086] (-) TimerEvent: {}
+[145.610846] (-) TimerEvent: {}
+[145.711560] (-) TimerEvent: {}
+[145.812311] (-) TimerEvent: {}
+[145.913066] (-) TimerEvent: {}
+[146.013936] (-) TimerEvent: {}
+[146.114675] (-) TimerEvent: {}
+[146.215397] (-) TimerEvent: {}
+[146.316068] (-) TimerEvent: {}
+[146.416778] (-) TimerEvent: {}
+[146.517449] (-) TimerEvent: {}
+[146.618121] (-) TimerEvent: {}
+[146.718945] (-) TimerEvent: {}
+[146.819689] (-) TimerEvent: {}
+[146.920379] (-) TimerEvent: {}
+[147.021092] (-) TimerEvent: {}
+[147.121863] (-) TimerEvent: {}
+[147.222677] (-) TimerEvent: {}
+[147.323382] (-) TimerEvent: {}
+[147.424175] (-) TimerEvent: {}
+[147.524856] (-) TimerEvent: {}
+[147.625608] (-) TimerEvent: {}
+[147.726438] (-) TimerEvent: {}
+[147.827182] (-) TimerEvent: {}
+[147.927954] (-) TimerEvent: {}
+[148.028653] (-) TimerEvent: {}
+[148.129428] (-) TimerEvent: {}
+[148.230133] (-) TimerEvent: {}
+[148.330958] (-) TimerEvent: {}
+[148.431775] (-) TimerEvent: {}
+[148.532484] (-) TimerEvent: {}
+[148.633192] (-) TimerEvent: {}
+[148.733957] (-) TimerEvent: {}
+[148.834751] (-) TimerEvent: {}
+[148.935471] (-) TimerEvent: {}
+[149.036161] (-) TimerEvent: {}
+[149.136837] (-) TimerEvent: {}
+[149.237659] (-) TimerEvent: {}
+[149.338358] (-) TimerEvent: {}
+[149.439060] (-) TimerEvent: {}
+[149.539810] (-) TimerEvent: {}
+[149.640532] (-) TimerEvent: {}
+[149.741451] (-) TimerEvent: {}
+[149.842268] (-) TimerEvent: {}
+[149.943019] (-) TimerEvent: {}
+[150.043739] (-) TimerEvent: {}
+[150.144450] (-) TimerEvent: {}
+[150.245310] (-) TimerEvent: {}
+[150.346018] (-) TimerEvent: {}
+[150.446867] (-) TimerEvent: {}
+[150.547746] (-) TimerEvent: {}
+[150.648552] (-) TimerEvent: {}
+[150.749380] (-) TimerEvent: {}
+[150.850104] (-) TimerEvent: {}
+[150.950930] (-) TimerEvent: {}
+[151.051767] (-) TimerEvent: {}
+[151.152496] (-) TimerEvent: {}
+[151.253399] (-) TimerEvent: {}
+[151.354145] (-) TimerEvent: {}
+[151.455017] (-) TimerEvent: {}
+[151.555776] (-) TimerEvent: {}
+[151.656529] (-) TimerEvent: {}
+[151.757361] (-) TimerEvent: {}
+[151.858271] (-) TimerEvent: {}
+[151.959056] (-) TimerEvent: {}
+[152.059822] (-) TimerEvent: {}
+[152.160725] (-) TimerEvent: {}
+[152.261470] (-) TimerEvent: {}
+[152.362129] (-) TimerEvent: {}
+[152.462816] (-) TimerEvent: {}
+[152.563565] (-) TimerEvent: {}
+[152.664330] (-) TimerEvent: {}
+[152.765064] (-) TimerEvent: {}
+[152.865886] (-) TimerEvent: {}
+[152.966552] (-) TimerEvent: {}
+[153.067260] (-) TimerEvent: {}
+[153.167971] (-) TimerEvent: {}
+[153.268718] (-) TimerEvent: {}
+[153.369410] (-) TimerEvent: {}
+[153.470080] (-) TimerEvent: {}
+[153.570752] (-) TimerEvent: {}
+[153.671433] (-) TimerEvent: {}
+[153.772266] (-) TimerEvent: {}
+[153.873033] (-) TimerEvent: {}
+[153.973896] (-) TimerEvent: {}
+[154.074571] (-) TimerEvent: {}
+[154.175305] (-) TimerEvent: {}
+[154.276035] (-) TimerEvent: {}
+[154.376790] (-) TimerEvent: {}
+[154.477502] (-) TimerEvent: {}
+[154.578343] (-) TimerEvent: {}
+[154.679066] (-) TimerEvent: {}
+[154.779857] (-) TimerEvent: {}
+[154.880557] (-) TimerEvent: {}
+[154.981393] (-) TimerEvent: {}
+[155.082113] (-) TimerEvent: {}
+[155.182829] (-) TimerEvent: {}
+[155.283595] (-) TimerEvent: {}
+[155.384284] (-) TimerEvent: {}
+[155.485025] (-) TimerEvent: {}
+[155.585892] (-) TimerEvent: {}
+[155.686574] (-) TimerEvent: {}
+[155.787328] (-) TimerEvent: {}
+[155.888117] (-) TimerEvent: {}
+[155.988834] (-) TimerEvent: {}
+[156.089737] (-) TimerEvent: {}
+[156.190478] (-) TimerEvent: {}
+[156.291210] (-) TimerEvent: {}
+[156.391970] (-) TimerEvent: {}
+[156.492703] (-) TimerEvent: {}
+[156.593468] (-) TimerEvent: {}
+[156.694139] (-) TimerEvent: {}
+[156.794852] (-) TimerEvent: {}
+[156.895545] (-) TimerEvent: {}
+[156.996341] (-) TimerEvent: {}
+[157.097140] (-) TimerEvent: {}
+[157.197954] (-) TimerEvent: {}
+[157.298673] (-) TimerEvent: {}
+[157.399359] (-) TimerEvent: {}
+[157.500063] (-) TimerEvent: {}
+[157.600795] (-) TimerEvent: {}
+[157.701470] (-) TimerEvent: {}
+[157.802180] (-) TimerEvent: {}
+[157.902927] (-) TimerEvent: {}
+[158.003685] (-) TimerEvent: {}
+[158.104441] (-) TimerEvent: {}
+[158.205149] (-) TimerEvent: {}
+[158.305911] (-) TimerEvent: {}
+[158.406659] (-) TimerEvent: {}
+[158.507404] (-) TimerEvent: {}
+[158.608201] (-) TimerEvent: {}
+[158.708926] (-) TimerEvent: {}
+[158.809807] (-) TimerEvent: {}
+[158.910782] (-) TimerEvent: {}
+[159.011556] (-) TimerEvent: {}
+[159.112299] (-) TimerEvent: {}
+[159.212994] (-) TimerEvent: {}
+[159.313820] (-) TimerEvent: {}
+[159.414537] (-) TimerEvent: {}
+[159.515238] (-) TimerEvent: {}
+[159.615969] (-) TimerEvent: {}
+[159.716734] (-) TimerEvent: {}
+[159.817483] (-) TimerEvent: {}
+[159.918221] (-) TimerEvent: {}
+[160.018914] (-) TimerEvent: {}
+[160.119700] (-) TimerEvent: {}
+[160.220570] (-) TimerEvent: {}
+[160.321351] (-) TimerEvent: {}
+[160.422072] (-) TimerEvent: {}
+[160.522799] (-) TimerEvent: {}
+[160.623508] (-) TimerEvent: {}
+[160.724162] (-) TimerEvent: {}
+[160.824836] (-) TimerEvent: {}
+[160.925585] (-) TimerEvent: {}
+[161.026372] (-) TimerEvent: {}
+[161.127132] (-) TimerEvent: {}
+[161.227880] (-) TimerEvent: {}
+[161.328687] (-) TimerEvent: {}
+[161.429407] (-) TimerEvent: {}
+[161.530104] (-) TimerEvent: {}
+[161.630874] (-) TimerEvent: {}
+[161.731642] (-) TimerEvent: {}
+[161.832372] (-) TimerEvent: {}
+[161.933129] (-) TimerEvent: {}
+[162.033965] (-) TimerEvent: {}
+[162.134708] (-) TimerEvent: {}
+[162.235466] (-) TimerEvent: {}
+[162.336224] (-) TimerEvent: {}
+[162.436953] (-) TimerEvent: {}
+[162.537780] (-) TimerEvent: {}
+[162.638521] (-) TimerEvent: {}
+[162.739243] (-) TimerEvent: {}
+[162.839985] (-) TimerEvent: {}
+[162.940779] (-) TimerEvent: {}
+[163.041754] (-) TimerEvent: {}
+[163.142530] (-) TimerEvent: {}
+[163.243317] (-) TimerEvent: {}
+[163.344017] (-) TimerEvent: {}
+[163.444749] (-) TimerEvent: {}
+[163.545560] (-) TimerEvent: {}
+[163.646277] (-) TimerEvent: {}
+[163.747097] (-) TimerEvent: {}
+[163.847942] (-) TimerEvent: {}
+[163.948696] (-) TimerEvent: {}
+[164.049404] (-) TimerEvent: {}
+[164.150065] (-) TimerEvent: {}
+[164.250774] (-) TimerEvent: {}
+[164.351563] (-) TimerEvent: {}
+[164.452301] (-) TimerEvent: {}
+[164.553019] (-) TimerEvent: {}
+[164.653726] (-) TimerEvent: {}
+[164.754458] (-) TimerEvent: {}
+[164.855217] (-) TimerEvent: {}
+[164.955996] (-) TimerEvent: {}
+[165.056792] (-) TimerEvent: {}
+[165.157495] (-) TimerEvent: {}
+[165.258207] (-) TimerEvent: {}
+[165.359006] (-) TimerEvent: {}
+[165.459731] (-) TimerEvent: {}
+[165.560422] (-) TimerEvent: {}
+[165.661082] (-) TimerEvent: {}
+[165.762001] (-) TimerEvent: {}
+[165.862778] (-) TimerEvent: {}
+[165.963497] (-) TimerEvent: {}
+[166.064251] (-) TimerEvent: {}
+[166.165019] (-) TimerEvent: {}
+[166.265921] (-) TimerEvent: {}
+[166.366635] (-) TimerEvent: {}
+[166.467309] (-) TimerEvent: {}
+[166.568067] (-) TimerEvent: {}
+[166.668767] (-) TimerEvent: {}
+[166.769551] (-) TimerEvent: {}
+[166.870265] (-) TimerEvent: {}
+[166.971057] (-) TimerEvent: {}
+[167.071746] (-) TimerEvent: {}
+[167.172428] (-) TimerEvent: {}
+[167.273188] (-) TimerEvent: {}
+[167.373999] (-) TimerEvent: {}
+[167.474732] (-) TimerEvent: {}
+[167.575469] (-) TimerEvent: {}
+[167.676225] (-) TimerEvent: {}
+[167.776940] (-) TimerEvent: {}
+[167.877758] (-) TimerEvent: {}
+[167.978444] (-) TimerEvent: {}
+[168.079146] (-) TimerEvent: {}
+[168.179837] (-) TimerEvent: {}
+[168.280620] (-) TimerEvent: {}
+[168.381386] (-) TimerEvent: {}
+[168.482088] (-) TimerEvent: {}
+[168.582852] (-) TimerEvent: {}
+[168.683579] (-) TimerEvent: {}
+[168.784298] (-) TimerEvent: {}
+[168.885057] (-) TimerEvent: {}
+[168.985870] (-) TimerEvent: {}
+[169.086538] (-) TimerEvent: {}
+[169.187285] (-) TimerEvent: {}
+[169.288039] (-) TimerEvent: {}
+[169.388744] (-) TimerEvent: {}
+[169.489728] (-) TimerEvent: {}
+[169.590450] (-) TimerEvent: {}
+[169.691200] (-) TimerEvent: {}
+[169.791910] (-) TimerEvent: {}
+[169.892556] (-) TimerEvent: {}
+[169.993405] (-) TimerEvent: {}
+[170.094123] (-) TimerEvent: {}
+[170.194789] (-) TimerEvent: {}
+[170.295464] (-) TimerEvent: {}
+[170.396293] (-) TimerEvent: {}
+[170.497028] (-) TimerEvent: {}
+[170.597865] (-) TimerEvent: {}
+[170.698644] (-) TimerEvent: {}
+[170.799404] (-) TimerEvent: {}
+[170.900179] (-) TimerEvent: {}
+[171.000925] (-) TimerEvent: {}
+[171.101759] (-) TimerEvent: {}
+[171.202506] (-) TimerEvent: {}
+[171.303193] (-) TimerEvent: {}
+[171.403798] (-) TimerEvent: {}
+[171.504555] (-) TimerEvent: {}
+[171.605371] (-) TimerEvent: {}
+[171.706165] (-) TimerEvent: {}
+[171.806937] (-) TimerEvent: {}
+[171.907685] (-) TimerEvent: {}
+[172.008365] (-) TimerEvent: {}
+[172.109044] (-) TimerEvent: {}
+[172.209815] (-) TimerEvent: {}
+[172.310505] (-) TimerEvent: {}
+[172.411325] (-) TimerEvent: {}
+[172.512198] (-) TimerEvent: {}
+[172.613040] (-) TimerEvent: {}
+[172.713994] (-) TimerEvent: {}
+[172.814798] (-) TimerEvent: {}
+[172.915517] (-) TimerEvent: {}
+[173.016285] (-) TimerEvent: {}
+[173.117070] (-) TimerEvent: {}
+[173.217890] (-) TimerEvent: {}
+[173.318630] (-) TimerEvent: {}
+[173.419361] (-) TimerEvent: {}
+[173.520099] (-) TimerEvent: {}
+[173.620866] (-) TimerEvent: {}
+[173.721680] (-) TimerEvent: {}
+[173.822549] (-) TimerEvent: {}
+[173.923259] (-) TimerEvent: {}
+[174.023958] (-) TimerEvent: {}
+[174.124806] (-) TimerEvent: {}
+[174.225717] (-) TimerEvent: {}
+[174.326589] (-) TimerEvent: {}
+[174.427340] (-) TimerEvent: {}
+[174.528151] (-) TimerEvent: {}
+[174.628887] (-) TimerEvent: {}
+[174.729793] (-) TimerEvent: {}
+[174.830581] (-) TimerEvent: {}
+[174.931363] (-) TimerEvent: {}
+[175.032115] (-) TimerEvent: {}
+[175.132793] (-) TimerEvent: {}
+[175.233601] (-) TimerEvent: {}
+[175.334378] (-) TimerEvent: {}
+[175.435148] (-) TimerEvent: {}
+[175.535895] (-) TimerEvent: {}
+[175.636629] (-) TimerEvent: {}
+[175.737378] (-) TimerEvent: {}
+[175.838150] (-) TimerEvent: {}
+[175.938895] (-) TimerEvent: {}
+[176.039646] (-) TimerEvent: {}
+[176.140392] (-) TimerEvent: {}
+[176.241111] (-) TimerEvent: {}
+[176.342021] (-) TimerEvent: {}
+[176.442790] (-) TimerEvent: {}
+[176.543590] (-) TimerEvent: {}
+[176.644311] (-) TimerEvent: {}
+[176.745060] (-) TimerEvent: {}
+[176.846025] (-) TimerEvent: {}
+[176.946806] (-) TimerEvent: {}
+[177.047610] (-) TimerEvent: {}
+[177.148308] (-) TimerEvent: {}
+[177.249340] (-) TimerEvent: {}
+[177.350061] (-) TimerEvent: {}
+[177.450792] (-) TimerEvent: {}
+[177.551589] (-) TimerEvent: {}
+[177.652337] (-) TimerEvent: {}
+[177.753056] (-) TimerEvent: {}
+[177.853935] (-) TimerEvent: {}
+[177.954668] (-) TimerEvent: {}
+[178.055401] (-) TimerEvent: {}
+[178.156168] (-) TimerEvent: {}
+[178.257013] (-) TimerEvent: {}
+[178.357915] (-) TimerEvent: {}
+[178.458775] (-) TimerEvent: {}
+[178.559501] (-) TimerEvent: {}
+[178.660169] (-) TimerEvent: {}
+[178.760865] (-) TimerEvent: {}
+[178.861703] (-) TimerEvent: {}
+[178.962412] (-) TimerEvent: {}
+[179.063160] (-) TimerEvent: {}
+[179.163929] (-) TimerEvent: {}
+[179.264725] (-) TimerEvent: {}
+[179.365675] (-) TimerEvent: {}
+[179.466488] (-) TimerEvent: {}
+[179.567239] (-) TimerEvent: {}
+[179.667983] (-) TimerEvent: {}
+[179.768816] (-) TimerEvent: {}
+[179.869600] (-) TimerEvent: {}
+[179.970375] (-) TimerEvent: {}
+[180.071090] (-) TimerEvent: {}
+[180.171921] (-) TimerEvent: {}
+[180.272607] (-) TimerEvent: {}
+[180.373490] (-) TimerEvent: {}
+[180.474207] (-) TimerEvent: {}
+[180.574983] (-) TimerEvent: {}
+[180.675732] (-) TimerEvent: {}
+[180.776489] (-) TimerEvent: {}
+[180.877180] (-) TimerEvent: {}
+[180.977951] (-) TimerEvent: {}
+[181.078655] (-) TimerEvent: {}
+[181.179413] (-) TimerEvent: {}
+[181.280150] (-) TimerEvent: {}
+[181.381018] (-) TimerEvent: {}
+[181.481828] (-) TimerEvent: {}
+[181.582610] (-) TimerEvent: {}
+[181.683377] (-) TimerEvent: {}
+[181.784137] (-) TimerEvent: {}
+[181.884927] (-) TimerEvent: {}
+[181.985845] (-) TimerEvent: {}
+[182.086641] (-) TimerEvent: {}
+[182.187389] (-) TimerEvent: {}
+[182.288116] (-) TimerEvent: {}
+[182.388816] (-) TimerEvent: {}
+[182.489618] (-) TimerEvent: {}
+[182.590377] (-) TimerEvent: {}
+[182.691206] (-) TimerEvent: {}
+[182.791985] (-) TimerEvent: {}
+[182.892713] (-) TimerEvent: {}
+[182.993483] (-) TimerEvent: {}
+[183.094296] (-) TimerEvent: {}
+[183.195040] (-) TimerEvent: {}
+[183.295763] (-) TimerEvent: {}
+[183.396456] (-) TimerEvent: {}
+[183.497363] (-) TimerEvent: {}
+[183.598031] (-) TimerEvent: {}
+[183.698719] (-) TimerEvent: {}
+[183.799477] (-) TimerEvent: {}
+[183.900473] (-) TimerEvent: {}
+[184.001171] (-) TimerEvent: {}
+[184.101978] (-) TimerEvent: {}
+[184.202700] (-) TimerEvent: {}
+[184.303513] (-) TimerEvent: {}
+[184.404196] (-) TimerEvent: {}
+[184.504939] (-) TimerEvent: {}
+[184.605722] (-) TimerEvent: {}
+[184.706466] (-) TimerEvent: {}
+[184.807183] (-) TimerEvent: {}
+[184.907892] (-) TimerEvent: {}
+[185.008664] (-) TimerEvent: {}
+[185.109491] (-) TimerEvent: {}
+[185.210173] (-) TimerEvent: {}
+[185.310854] (-) TimerEvent: {}
+[185.411740] (-) TimerEvent: {}
+[185.512448] (-) TimerEvent: {}
+[185.613146] (-) TimerEvent: {}
+[185.713970] (-) TimerEvent: {}
+[185.814678] (-) TimerEvent: {}
+[185.915389] (-) TimerEvent: {}
+[186.016082] (-) TimerEvent: {}
+[186.116810] (-) TimerEvent: {}
+[186.217654] (-) TimerEvent: {}
+[186.318410] (-) TimerEvent: {}
+[186.419104] (-) TimerEvent: {}
+[186.519834] (-) TimerEvent: {}
+[186.620564] (-) TimerEvent: {}
+[186.721377] (-) TimerEvent: {}
+[186.822132] (-) TimerEvent: {}
+[186.922832] (-) TimerEvent: {}
+[187.023477] (-) TimerEvent: {}
+[187.124193] (-) TimerEvent: {}
+[187.224897] (-) TimerEvent: {}
+[187.325719] (-) TimerEvent: {}
+[187.426493] (-) TimerEvent: {}
+[187.527170] (-) TimerEvent: {}
+[187.627894] (-) TimerEvent: {}
+[187.728669] (-) TimerEvent: {}
+[187.829690] (-) TimerEvent: {}
+[187.930471] (-) TimerEvent: {}
+[188.031210] (-) TimerEvent: {}
+[188.131901] (-) TimerEvent: {}
+[188.232585] (-) TimerEvent: {}
+[188.333371] (-) TimerEvent: {}
+[188.434115] (-) TimerEvent: {}
+[188.534887] (-) TimerEvent: {}
+[188.635623] (-) TimerEvent: {}
+[188.736375] (-) TimerEvent: {}
+[188.837174] (-) TimerEvent: {}
+[188.938004] (-) TimerEvent: {}
+[189.038705] (-) TimerEvent: {}
+[189.139443] (-) TimerEvent: {}
+[189.240143] (-) TimerEvent: {}
+[189.340839] (-) TimerEvent: {}
+[189.441802] (-) TimerEvent: {}
+[189.542517] (-) TimerEvent: {}
+[189.643179] (-) TimerEvent: {}
+[189.743896] (-) TimerEvent: {}
+[189.844628] (-) TimerEvent: {}
+[189.945450] (-) TimerEvent: {}
+[190.046159] (-) TimerEvent: {}
+[190.146958] (-) TimerEvent: {}
+[190.247747] (-) TimerEvent: {}
+[190.348519] (-) TimerEvent: {}
+[190.449358] (-) TimerEvent: {}
+[190.550216] (-) TimerEvent: {}
+[190.651076] (-) TimerEvent: {}
+[190.751799] (-) TimerEvent: {}
+[190.852544] (-) TimerEvent: {}
+[190.953357] (-) TimerEvent: {}
+[191.054072] (-) TimerEvent: {}
+[191.154835] (-) TimerEvent: {}
+[191.255488] (-) TimerEvent: {}
+[191.356200] (-) TimerEvent: {}
+[191.456935] (-) TimerEvent: {}
+[191.557764] (-) TimerEvent: {}
+[191.658448] (-) TimerEvent: {}
+[191.759254] (-) TimerEvent: {}
+[191.860071] (-) TimerEvent: {}
+[191.960785] (-) TimerEvent: {}
+[192.061587] (-) TimerEvent: {}
+[192.162407] (-) TimerEvent: {}
+[192.263158] (-) TimerEvent: {}
+[192.363921] (-) TimerEvent: {}
+[192.464671] (-) TimerEvent: {}
+[192.565405] (-) TimerEvent: {}
+[192.666183] (-) TimerEvent: {}
+[192.766902] (-) TimerEvent: {}
+[192.867667] (-) TimerEvent: {}
+[192.968536] (-) TimerEvent: {}
+[193.069426] (-) TimerEvent: {}
+[193.170236] (-) TimerEvent: {}
+[193.271138] (-) TimerEvent: {}
+[193.371898] (-) TimerEvent: {}
+[193.472580] (-) TimerEvent: {}
+[193.573398] (-) TimerEvent: {}
+[193.674112] (-) TimerEvent: {}
+[193.774905] (-) TimerEvent: {}
+[193.875638] (-) TimerEvent: {}
+[193.976425] (-) TimerEvent: {}
+[194.077147] (-) TimerEvent: {}
+[194.178022] (-) TimerEvent: {}
+[194.278717] (-) TimerEvent: {}
+[194.379425] (-) TimerEvent: {}
+[194.480213] (-) TimerEvent: {}
+[194.580955] (-) TimerEvent: {}
+[194.681723] (-) TimerEvent: {}
+[194.782453] (-) TimerEvent: {}
+[194.883168] (-) TimerEvent: {}
+[194.984011] (-) TimerEvent: {}
+[195.084722] (-) TimerEvent: {}
+[195.185466] (-) TimerEvent: {}
+[195.286226] (-) TimerEvent: {}
+[195.386905] (-) TimerEvent: {}
+[195.487682] (-) TimerEvent: {}
+[195.588401] (-) TimerEvent: {}
+[195.689309] (-) TimerEvent: {}
+[195.790076] (-) TimerEvent: {}
+[195.890787] (-) TimerEvent: {}
+[195.991598] (-) TimerEvent: {}
+[196.092364] (-) TimerEvent: {}
+[196.193304] (-) TimerEvent: {}
+[196.294026] (-) TimerEvent: {}
+[196.394709] (-) TimerEvent: {}
+[196.495441] (-) TimerEvent: {}
+[196.596210] (-) TimerEvent: {}
+[196.697024] (-) TimerEvent: {}
+[196.797847] (-) TimerEvent: {}
+[196.898566] (-) TimerEvent: {}
+[196.999286] (-) TimerEvent: {}
+[197.100053] (-) TimerEvent: {}
+[197.200779] (-) TimerEvent: {}
+[197.301581] (-) TimerEvent: {}
+[197.402230] (-) TimerEvent: {}
+[197.502939] (-) TimerEvent: {}
+[197.603677] (-) TimerEvent: {}
+[197.704417] (-) TimerEvent: {}
+[197.805347] (-) TimerEvent: {}
+[197.906085] (-) TimerEvent: {}
+[198.006826] (-) TimerEvent: {}
+[198.107651] (-) TimerEvent: {}
+[198.208406] (-) TimerEvent: {}
+[198.309147] (-) TimerEvent: {}
+[198.409977] (-) TimerEvent: {}
+[198.510716] (-) TimerEvent: {}
+[198.611498] (-) TimerEvent: {}
+[198.712193] (-) TimerEvent: {}
+[198.813035] (-) TimerEvent: {}
+[198.913882] (-) TimerEvent: {}
+[199.014613] (-) TimerEvent: {}
+[199.115319] (-) TimerEvent: {}
+[199.216026] (-) TimerEvent: {}
+[199.316743] (-) TimerEvent: {}
+[199.417481] (-) TimerEvent: {}
+[199.518184] (-) TimerEvent: {}
+[199.618899] (-) TimerEvent: {}
+[199.719891] (-) TimerEvent: {}
+[199.820599] (-) TimerEvent: {}
+[199.921355] (-) TimerEvent: {}
+[200.022129] (-) TimerEvent: {}
+[200.122882] (-) TimerEvent: {}
+[200.223623] (-) TimerEvent: {}
+[200.324400] (-) TimerEvent: {}
+[200.428438] (-) TimerEvent: {}
+[200.529363] (-) TimerEvent: {}
+[200.630249] (-) TimerEvent: {}
+[200.731018] (-) TimerEvent: {}
+[200.831977] (-) TimerEvent: {}
+[200.932922] (-) TimerEvent: {}
+[201.033701] (-) TimerEvent: {}
+[201.134448] (-) TimerEvent: {}
+[201.235129] (-) TimerEvent: {}
+[201.335824] (-) TimerEvent: {}
+[201.436558] (-) TimerEvent: {}
+[201.537343] (-) TimerEvent: {}
+[201.638184] (-) TimerEvent: {}
+[201.738914] (-) TimerEvent: {}
+[201.839663] (-) TimerEvent: {}
+[201.940444] (-) TimerEvent: {}
+[202.041158] (-) TimerEvent: {}
+[202.142039] (-) TimerEvent: {}
+[202.242742] (-) TimerEvent: {}
+[202.343468] (-) TimerEvent: {}
+[202.444243] (-) TimerEvent: {}
+[202.545004] (-) TimerEvent: {}
+[202.645833] (-) TimerEvent: {}
+[202.746600] (-) TimerEvent: {}
+[202.847426] (-) TimerEvent: {}
+[202.948231] (-) TimerEvent: {}
+[203.049020] (-) TimerEvent: {}
+[203.149815] (-) TimerEvent: {}
+[203.250541] (-) TimerEvent: {}
+[203.351286] (-) TimerEvent: {}
+[203.451985] (-) TimerEvent: {}
+[203.552719] (-) TimerEvent: {}
+[203.653433] (-) TimerEvent: {}
+[203.754165] (-) TimerEvent: {}
+[203.854909] (-) TimerEvent: {}
+[203.955682] (-) TimerEvent: {}
+[204.056490] (-) TimerEvent: {}
+[204.157377] (-) TimerEvent: {}
+[204.258174] (-) TimerEvent: {}
+[204.358953] (-) TimerEvent: {}
+[204.459811] (-) TimerEvent: {}
+[204.560598] (-) TimerEvent: {}
+[204.661501] (-) TimerEvent: {}
+[204.762267] (-) TimerEvent: {}
+[204.862953] (-) TimerEvent: {}
+[204.963661] (-) TimerEvent: {}
+[205.064491] (-) TimerEvent: {}
+[205.165305] (-) TimerEvent: {}
+[205.266161] (-) TimerEvent: {}
+[205.366906] (-) TimerEvent: {}
+[205.467640] (-) TimerEvent: {}
+[205.568444] (-) TimerEvent: {}
+[205.669165] (-) TimerEvent: {}
+[205.770051] (-) TimerEvent: {}
+[205.870892] (-) TimerEvent: {}
+[205.971670] (-) TimerEvent: {}
+[206.072383] (-) TimerEvent: {}
+[206.173099] (-) TimerEvent: {}
+[206.273881] (-) TimerEvent: {}
+[206.374710] (-) TimerEvent: {}
+[206.475469] (-) TimerEvent: {}
+[206.576264] (-) TimerEvent: {}
+[206.677009] (-) TimerEvent: {}
+[206.777790] (-) TimerEvent: {}
+[206.878473] (-) TimerEvent: {}
+[206.979155] (-) TimerEvent: {}
+[207.079870] (-) TimerEvent: {}
+[207.180605] (-) TimerEvent: {}
+[207.281463] (-) TimerEvent: {}
+[207.306168] (mobile_manipulator) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[207.309561] (mobile_manipulator) StdoutLine: {'line': b'-- Looking for ignition-transport8 -- found version 8.2.1\n'}
+[207.312941] (mobile_manipulator) StdoutLine: {'line': b'-- Searching for dependencies of ignition-transport8\n'}
+[207.381689] (-) TimerEvent: {}
+[207.482370] (-) TimerEvent: {}
+[207.583221] (-) TimerEvent: {}
+[207.684072] (-) TimerEvent: {}
+[207.784921] (-) TimerEvent: {}
+[207.885927] (-) TimerEvent: {}
+[207.986652] (-) TimerEvent: {}
+[208.087443] (-) TimerEvent: {}
+[208.188244] (-) TimerEvent: {}
+[208.288930] (-) TimerEvent: {}
+[208.389915] (-) TimerEvent: {}
+[208.490718] (-) TimerEvent: {}
+[208.591450] (-) TimerEvent: {}
+[208.692205] (-) TimerEvent: {}
+[208.793003] (-) TimerEvent: {}
+[208.893814] (-) TimerEvent: {}
+[208.994558] (-) TimerEvent: {}
+[209.095393] (-) TimerEvent: {}
+[209.196154] (-) TimerEvent: {}
+[209.296992] (-) TimerEvent: {}
+[209.397946] (-) TimerEvent: {}
+[209.498627] (-) TimerEvent: {}
+[209.599307] (-) TimerEvent: {}
+[209.700083] (-) TimerEvent: {}
+[209.800856] (-) TimerEvent: {}
+[209.901720] (-) TimerEvent: {}
+[210.002464] (-) TimerEvent: {}
+[210.103262] (-) TimerEvent: {}
+[210.204005] (-) TimerEvent: {}
+[210.304737] (-) TimerEvent: {}
+[210.405628] (-) TimerEvent: {}
+[210.506352] (-) TimerEvent: {}
+[210.607115] (-) TimerEvent: {}
+[210.707831] (-) TimerEvent: {}
+[210.808598] (-) TimerEvent: {}
+[210.909388] (-) TimerEvent: {}
+[211.010135] (-) TimerEvent: {}
+[211.110913] (-) TimerEvent: {}
+[211.211707] (-) TimerEvent: {}
+[211.312408] (-) TimerEvent: {}
+[211.413196] (-) TimerEvent: {}
+[211.513958] (-) TimerEvent: {}
+[211.614656] (-) TimerEvent: {}
+[211.715352] (-) TimerEvent: {}
+[211.816020] (-) TimerEvent: {}
+[211.916755] (-) TimerEvent: {}
+[212.017477] (-) TimerEvent: {}
+[212.118195] (-) TimerEvent: {}
+[212.218983] (-) TimerEvent: {}
+[212.319745] (-) TimerEvent: {}
+[212.420508] (-) TimerEvent: {}
+[212.521461] (-) TimerEvent: {}
+[212.622182] (-) TimerEvent: {}
+[212.722889] (-) TimerEvent: {}
+[212.823680] (-) TimerEvent: {}
+[212.924373] (-) TimerEvent: {}
+[213.025092] (-) TimerEvent: {}
+[213.125874] (-) TimerEvent: {}
+[213.226536] (-) TimerEvent: {}
+[213.327255] (-) TimerEvent: {}
+[213.338992] (mobile_manipulator) StdoutLine: {'line': b'-- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found suitable version "3.12.4", minimum required is "3") \n'}
+[213.427536] (-) TimerEvent: {}
+[213.528451] (-) TimerEvent: {}
+[213.629194] (-) TimerEvent: {}
+[213.729993] (-) TimerEvent: {}
+[213.830844] (-) TimerEvent: {}
+[213.931633] (-) TimerEvent: {}
+[214.032356] (-) TimerEvent: {}
+[214.133146] (-) TimerEvent: {}
+[214.233953] (-) TimerEvent: {}
+[214.334871] (-) TimerEvent: {}
+[214.435582] (-) TimerEvent: {}
+[214.536278] (-) TimerEvent: {}
+[214.637421] (-) TimerEvent: {}
+[214.738189] (-) TimerEvent: {}
+[214.838927] (-) TimerEvent: {}
+[214.939671] (-) TimerEvent: {}
+[215.040354] (-) TimerEvent: {}
+[215.141048] (-) TimerEvent: {}
+[215.241816] (-) TimerEvent: {}
+[215.342506] (-) TimerEvent: {}
+[215.443239] (-) TimerEvent: {}
+[215.544011] (-) TimerEvent: {}
+[215.644712] (-) TimerEvent: {}
+[215.745441] (-) TimerEvent: {}
+[215.846133] (-) TimerEvent: {}
+[215.946993] (-) TimerEvent: {}
+[216.047786] (-) TimerEvent: {}
+[216.148573] (-) TimerEvent: {}
+[216.249351] (-) TimerEvent: {}
+[216.350005] (-) TimerEvent: {}
+[216.450762] (-) TimerEvent: {}
+[216.551556] (-) TimerEvent: {}
+[216.652370] (-) TimerEvent: {}
+[216.753161] (-) TimerEvent: {}
+[216.853990] (-) TimerEvent: {}
+[216.954689] (-) TimerEvent: {}
+[217.055357] (-) TimerEvent: {}
+[217.156175] (-) TimerEvent: {}
+[217.256991] (-) TimerEvent: {}
+[217.357854] (-) TimerEvent: {}
+[217.458609] (-) TimerEvent: {}
+[217.559356] (-) TimerEvent: {}
+[217.660108] (-) TimerEvent: {}
+[217.760869] (-) TimerEvent: {}
+[217.861853] (-) TimerEvent: {}
+[217.962580] (-) TimerEvent: {}
+[218.063271] (-) TimerEvent: {}
+[218.164016] (-) TimerEvent: {}
+[218.264745] (-) TimerEvent: {}
+[218.365504] (-) TimerEvent: {}
+[218.466243] (-) TimerEvent: {}
+[218.566968] (-) TimerEvent: {}
+[218.667763] (-) TimerEvent: {}
+[218.768469] (-) TimerEvent: {}
+[218.869299] (-) TimerEvent: {}
+[218.970038] (-) TimerEvent: {}
+[219.070748] (-) TimerEvent: {}
+[219.171475] (-) TimerEvent: {}
+[219.272217] (-) TimerEvent: {}
+[219.372945] (-) TimerEvent: {}
+[219.404566] (mobile_manipulator) StdoutLine: {'line': b'-- Config-file not installed for ZeroMQ -- checking for pkg-config\n'}
+[219.469623] (mobile_manipulator) StdoutLine: {'line': b"-- Checking for module 'libzmq >= 4'\n"}
+[219.473139] (-) TimerEvent: {}
+[219.531332] (mobile_manipulator) StdoutLine: {'line': b'--   Found libzmq , version 4.3.4\n'}
+[219.573434] (-) TimerEvent: {}
+[219.674129] (-) TimerEvent: {}
+[219.737987] (mobile_manipulator) StdoutLine: {'line': b"-- Checking for module 'uuid'\n"}
+[219.774427] (-) TimerEvent: {}
+[219.791665] (mobile_manipulator) StdoutLine: {'line': b'--   Found uuid, version 2.37.2\n'}
+[219.874681] (-) TimerEvent: {}
+[219.965829] (mobile_manipulator) StdoutLine: {'line': b'-- Looking for ignition-msgs5 -- found version 5.8.1\n'}
+[219.967412] (mobile_manipulator) StdoutLine: {'line': b'-- Searching for dependencies of ignition-msgs5\n'}
+[219.974880] (-) TimerEvent: {}
+[220.075628] (-) TimerEvent: {}
+[220.176402] (-) TimerEvent: {}
+[220.277072] (-) TimerEvent: {}
+[220.377959] (-) TimerEvent: {}
+[220.478655] (-) TimerEvent: {}
+[220.579425] (-) TimerEvent: {}
+[220.680231] (-) TimerEvent: {}
+[220.780959] (-) TimerEvent: {}
+[220.881769] (-) TimerEvent: {}
+[220.982539] (-) TimerEvent: {}
+[221.083309] (-) TimerEvent: {}
+[221.184063] (-) TimerEvent: {}
+[221.284791] (-) TimerEvent: {}
+[221.385706] (-) TimerEvent: {}
+[221.486505] (-) TimerEvent: {}
+[221.587244] (-) TimerEvent: {}
+[221.688032] (-) TimerEvent: {}
+[221.788785] (-) TimerEvent: {}
+[221.889731] (-) TimerEvent: {}
+[221.990445] (-) TimerEvent: {}
+[222.091212] (-) TimerEvent: {}
+[222.191953] (-) TimerEvent: {}
+[222.292713] (-) TimerEvent: {}
+[222.393446] (-) TimerEvent: {}
+[222.494222] (-) TimerEvent: {}
+[222.594911] (-) TimerEvent: {}
+[222.695602] (-) TimerEvent: {}
+[222.796295] (-) TimerEvent: {}
+[222.897069] (-) TimerEvent: {}
+[222.997828] (-) TimerEvent: {}
+[223.098558] (-) TimerEvent: {}
+[223.199241] (-) TimerEvent: {}
+[223.299918] (-) TimerEvent: {}
+[223.400690] (-) TimerEvent: {}
+[223.501533] (-) TimerEvent: {}
+[223.602297] (-) TimerEvent: {}
+[223.703026] (-) TimerEvent: {}
+[223.803803] (-) TimerEvent: {}
+[223.904550] (-) TimerEvent: {}
+[224.005429] (-) TimerEvent: {}
+[224.106203] (-) TimerEvent: {}
+[224.207062] (-) TimerEvent: {}
+[224.307818] (-) TimerEvent: {}
+[224.408490] (-) TimerEvent: {}
+[224.509358] (-) TimerEvent: {}
+[224.610023] (-) TimerEvent: {}
+[224.710789] (-) TimerEvent: {}
+[224.811576] (-) TimerEvent: {}
+[224.912357] (-) TimerEvent: {}
+[225.013128] (-) TimerEvent: {}
+[225.114002] (-) TimerEvent: {}
+[225.214732] (-) TimerEvent: {}
+[225.315515] (-) TimerEvent: {}
+[225.416290] (-) TimerEvent: {}
+[225.517154] (-) TimerEvent: {}
+[225.617981] (-) TimerEvent: {}
+[225.718723] (-) TimerEvent: {}
+[225.816468] (mobile_manipulator) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[225.818926] (-) TimerEvent: {}
+[225.881355] (mobile_manipulator) StdoutLine: {'line': b'-- Looking for ignition-msgs5 -- found version 5.8.1\n'}
+[225.884014] (mobile_manipulator) StdoutLine: {'line': b'-- Looking for ignition-common3 -- found version 3.14.0\n'}
+[225.885550] (mobile_manipulator) StdoutLine: {'line': b'-- Searching for dependencies of ignition-common3\n'}
+[225.886975] (mobile_manipulator) StdoutLine: {'line': b'-- Looking for dlfcn.h - found\n'}
+[225.887279] (mobile_manipulator) StdoutLine: {'line': b'-- Looking for libdl - found\n'}
+[225.919150] (-) TimerEvent: {}
+[226.019866] (-) TimerEvent: {}
+[226.120575] (-) TimerEvent: {}
+[226.221427] (-) TimerEvent: {}
+[226.322299] (-) TimerEvent: {}
+[226.360542] (mobile_manipulator) StdoutLine: {'line': b'-- Searching for <ignition-common3> component [graphics]\n'}
+[226.363784] (mobile_manipulator) StdoutLine: {'line': b'-- Looking for ignition-common3-graphics -- found version 3.14.0\n'}
+[226.365430] (mobile_manipulator) StdoutLine: {'line': b'-- Searching for dependencies of ignition-common3-graphics\n'}
+[226.366516] (mobile_manipulator) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[226.373537] (mobile_manipulator) StdoutLine: {'line': b'-- Looking for ignition-fuel_tools4 -- found version 4.4.0\n'}
+[226.376397] (mobile_manipulator) StdoutLine: {'line': b'-- Searching for dependencies of ignition-fuel_tools4\n'}
+[226.422576] (-) TimerEvent: {}
+[226.523287] (-) TimerEvent: {}
+[226.624039] (-) TimerEvent: {}
+[226.724890] (-) TimerEvent: {}
+[226.825782] (-) TimerEvent: {}
+[226.926723] (-) TimerEvent: {}
+[227.027543] (-) TimerEvent: {}
+[227.128262] (-) TimerEvent: {}
+[227.229080] (-) TimerEvent: {}
+[227.329975] (-) TimerEvent: {}
+[227.430737] (-) TimerEvent: {}
+[227.531496] (-) TimerEvent: {}
+[227.632278] (-) TimerEvent: {}
+[227.733012] (-) TimerEvent: {}
+[227.833926] (-) TimerEvent: {}
+[227.934815] (-) TimerEvent: {}
+[228.035607] (-) TimerEvent: {}
+[228.136372] (-) TimerEvent: {}
+[228.237172] (-) TimerEvent: {}
+[228.338017] (-) TimerEvent: {}
+[228.438900] (-) TimerEvent: {}
+[228.539747] (-) TimerEvent: {}
+[228.640473] (-) TimerEvent: {}
+[228.741181] (-) TimerEvent: {}
+[228.842005] (-) TimerEvent: {}
+[228.942812] (-) TimerEvent: {}
+[229.043530] (-) TimerEvent: {}
+[229.144250] (-) TimerEvent: {}
+[229.245062] (-) TimerEvent: {}
+[229.345983] (-) TimerEvent: {}
+[229.446864] (-) TimerEvent: {}
+[229.547640] (-) TimerEvent: {}
+[229.648400] (-) TimerEvent: {}
+[229.749137] (-) TimerEvent: {}
+[229.850141] (-) TimerEvent: {}
+[229.950941] (-) TimerEvent: {}
+[230.051678] (-) TimerEvent: {}
+[230.152386] (-) TimerEvent: {}
+[230.253112] (-) TimerEvent: {}
+[230.353921] (-) TimerEvent: {}
+[230.454681] (-) TimerEvent: {}
+[230.555442] (-) TimerEvent: {}
+[230.656209] (-) TimerEvent: {}
+[230.757076] (-) TimerEvent: {}
+[230.857791] (-) TimerEvent: {}
+[230.958512] (-) TimerEvent: {}
+[231.059316] (-) TimerEvent: {}
+[231.160081] (-) TimerEvent: {}
+[231.260839] (-) TimerEvent: {}
+[231.361675] (-) TimerEvent: {}
+[231.462438] (-) TimerEvent: {}
+[231.563331] (-) TimerEvent: {}
+[231.664051] (-) TimerEvent: {}
+[231.764771] (-) TimerEvent: {}
+[231.865715] (-) TimerEvent: {}
+[231.966423] (-) TimerEvent: {}
+[232.067159] (-) TimerEvent: {}
+[232.167897] (-) TimerEvent: {}
+[232.268620] (-) TimerEvent: {}
+[232.369411] (-) TimerEvent: {}
+[232.470136] (-) TimerEvent: {}
+[232.570871] (-) TimerEvent: {}
+[232.671601] (-) TimerEvent: {}
+[232.772464] (-) TimerEvent: {}
+[232.873339] (-) TimerEvent: {}
+[232.974077] (-) TimerEvent: {}
+[233.074788] (-) TimerEvent: {}
+[233.175533] (-) TimerEvent: {}
+[233.276226] (-) TimerEvent: {}
+[233.316964] (mobile_manipulator) StdoutLine: {'line': b"-- Checking for module 'jsoncpp'\n"}
+[233.372288] (mobile_manipulator) StdoutLine: {'line': b'--   Found jsoncpp, version 1.9.5\n'}
+[233.376477] (-) TimerEvent: {}
+[233.477376] (-) TimerEvent: {}
+[233.532625] (mobile_manipulator) StdoutLine: {'line': b"-- Checking for module 'libzip'\n"}
+[233.577519] (-) TimerEvent: {}
+[233.586580] (mobile_manipulator) StdoutLine: {'line': b'--   Found libzip, version 1.7.3\n'}
+[233.677786] (-) TimerEvent: {}
+[233.726073] (mobile_manipulator) StdoutLine: {'line': b'-- Looking for ignition-common3 -- found version 3.14.0\n'}
+[233.727369] (mobile_manipulator) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[233.728882] (mobile_manipulator) StdoutLine: {'line': b'-- Looking for ignition-msgs5 -- found version 5.8.1\n'}
+[233.777991] (-) TimerEvent: {}
+[233.779168] (mobile_manipulator) StdoutLine: {'line': b'-- Gazebo version: 11.10\n'}
+[233.784617] (mobile_manipulator) StdoutLine: {'line': b'-- Found gazebo_ros2_control: 0.4.10 (/opt/ros/humble/share/gazebo_ros2_control/cmake)\n'}
+[233.878214] (-) TimerEvent: {}
+[233.978882] (-) TimerEvent: {}
+[234.039584] (mobile_manipulator) StdoutLine: {'line': b'-- Found mobile_base: 1.0.0 (/home/polaris0x45/ros2_ws/install/mobile_base/share/mobile_base/cmake)\n'}
+[234.042851] (mobile_manipulator) StdoutLine: {'line': b'-- Found robotic_arm: 1.0.0 (/home/polaris0x45/ros2_ws/install/robotic_arm/share/robotic_arm/cmake)\n'}
+[234.047962] (mobile_manipulator) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[234.079079] (-) TimerEvent: {}
+[234.179778] (-) TimerEvent: {}
+[234.280519] (-) TimerEvent: {}
+[234.381191] (-) TimerEvent: {}
+[234.416736] (mobile_manipulator) StdoutLine: {'line': b"-- Added test 'copyright' to check source files copyright and LICENSE\n"}
+[234.431054] (mobile_manipulator) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[234.433629] (mobile_manipulator) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[234.435601] (mobile_manipulator) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257\n"}
+[234.441677] (mobile_manipulator) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[234.450648] (mobile_manipulator) StdoutLine: {'line': b'-- Configuring done\n'}
+[234.481439] (-) TimerEvent: {}
+[234.503862] (mobile_manipulator) StdoutLine: {'line': b'-- Generating done\n'}
+[234.523059] (mobile_manipulator) StdoutLine: {'line': b'-- Build files have been written to: /home/polaris0x45/ros2_ws/build/mobile_manipulator\n'}
+[234.581685] (-) TimerEvent: {}
+[234.682375] (-) TimerEvent: {}
+[234.697575] (mobile_manipulator) CommandEnded: {'returncode': 0}
+[234.702221] (mobile_manipulator) JobProgress: {'identifier': 'mobile_manipulator', 'progress': 'install'}
+[234.702811] (mobile_manipulator) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/polaris0x45/ros2_ws/build/mobile_manipulator'], 'cwd': '/home/polaris0x45/ros2_ws/build/mobile_manipulator', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'polaris0x45'), ('SHLVL', '3'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/polaris0x45'), ('OLDPWD', '/home/polaris0x45/ros2_ws'), ('GAZEBO_MASTER_URI', 'http://127.0.0.1:11346'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/polaris0x45/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'polaris0x45'), ('NAME', 'Delta'), ('WSL_INTEROP', '/run/WSL/89278_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', '/home/polaris0x45/ros2_ws/src/follower/models:/home/polaris0x45/ros2_ws/src/follower/models::/home/polaris0x45/ros2_ws/src/follower/models:/home/polaris0x45/ros2_ws/src/follower/models:/home/polaris0x45/ros2_ws/src/follower/models'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.9/bin:/mnt/c/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.9/libnvvp:/mnt/c/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.9/bin:/mnt/c/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.9/libnvvp:/mnt/c/Program Files/Microsoft MPI/Bin/:/mnt/c/Program Files/Common Files/Oracle/Java/javapath:/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath:/mnt/c/Python310/Scripts/:/mnt/c/Python310/:/mnt/c/Program Files (x86)/Common Files/Intel/Shared Libraries/redist/intel64/compiler:/mnt/c/windows/system32:/mnt/c/windows:/mnt/c/windows/System32/Wbem:/mnt/c/windows/System32/WindowsPowerShell/v1.0/:/mnt/c/windows/System32/OpenSSH/:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA NvDLISR:/mnt/c/Program Files/MATLAB/R2023a/bin:/mnt/c/Program Files/MATLAB/R2022b/bin:/mnt/c/ProgramData/chocolatey/bin:/mnt/c/tools/Manim/Scripts:/mnt/c/Program Files/dotnet/:/mnt/c/Program Files/MATLAB/R2023b/runtime/win64:/mnt/c/Program Files/MATLAB/R2023b/bin:/mnt/d/MATLAB/R2023a/bin:/mnt/c/Program Files/Java/jdk-11/bin:/mnt/c/Program Files/PuTTY/:/mnt/c/Program Files (x86)/Windows Kits/8.1/Windows Performance Toolkit/:/mnt/c/Program Files/Microsoft SQL Server/150/Tools/Binn/:/mnt/c/Program Files/MSC.Software/Adams Student Edition/2024_1/bin:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files/Git LFS:/mnt/d/cursor/resources/app/bin:/mnt/c/Program Files/Docker/Docker/resources/bin:/mnt/c/Program Files/NVIDIA Corporation/Nsight Compute 2025.2.0/:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR:/mnt/c/Program Files/CMake/bin:/mnt/c/Users/DHRUV/.cargo/bin:/mnt/c/Users/DHRUV/miniconda3:/mnt/d/cursor/resources/app/bin:/mnt/c/Users/DHRUV/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/DHRUV/AppData/Local/Microsoft/WinGet/Links:/mnt/c/Users/DHRUV/.cursor/extensions/ms-python.debugpy-2025.14.1-win32-x64/bundled/scripts/noConfigScripts:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000/'), ('DISPLAY', ':0'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/polaris0x45/ros2_ws/install/mobile_manipulator:/home/polaris0x45/ros2_ws/install/robotic_arm:/home/polaris0x45/ros2_ws/install/mobile_base:/home/polaris0x45/ros2_ws/install/robotic_arms_control:/home/polaris0x45/ros2_ws/install/franka_description:/home/polaris0x45/ros2_ws/install/simple_arm:/home/polaris0x45/ros2_ws/install/mobile_arm:/home/polaris0x45/ros2_ws/install/follower:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/polaris0x45/ros2_ws/build/mobile_manipulator'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/polaris0x45/ros2_ws/build/robotic_arms_control:/home/polaris0x45/ros2_ws/install/robotic_arms_control/lib/python3.10/site-packages:/home/polaris0x45/ros2_ws/build/follower:/home/polaris0x45/ros2_ws/install/follower/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('CMAKE_PREFIX_PATH', '/home/polaris0x45/ros2_ws/install/robotic_arm:/home/polaris0x45/ros2_ws/install/mobile_base:/home/polaris0x45/ros2_ws/install/mobile_manipulator:/home/polaris0x45/ros2_ws/install/franka_description:/home/polaris0x45/ros2_ws/install/simple_arm:/home/polaris0x45/ros2_ws/install/mobile_arm:/home/polaris0x45/ros2_ws/install/robotic_arms_control:/home/polaris0x45/ros2_ws/install/follower:/opt/ros/humble'), ('WSLENV', '')]), 'shell': False}
+[234.726965] (mobile_manipulator) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[234.729087] (mobile_manipulator) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[234.731152] (mobile_manipulator) StdoutLine: {'line': b'-- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/mobile_manipulator/share/mobile_manipulator//launch/basic_system.launch.py\n'}
+[234.732071] (mobile_manipulator) StdoutLine: {'line': b'-- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/mobile_manipulator/share/mobile_manipulator//launch/integrated_system.launch.py\n'}
+[234.732893] (mobile_manipulator) StdoutLine: {'line': b'-- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/mobile_manipulator/share/mobile_manipulator//launch/simple_basic_system.launch.py\n'}
+[234.734858] (mobile_manipulator) StdoutLine: {'line': b'-- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/mobile_manipulator/share/mobile_manipulator//worlds/empty_world.world\n'}
+[234.736999] (mobile_manipulator) StdoutLine: {'line': b'-- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/mobile_manipulator/share/mobile_manipulator//models/mobile_manipulator/model.config\n'}
+[234.738055] (mobile_manipulator) StdoutLine: {'line': b'-- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/mobile_manipulator/share/mobile_manipulator//models/mobile_manipulator/model.sdf\n'}
+[234.740386] (mobile_manipulator) StdoutLine: {'line': b'-- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/mobile_manipulator/share/ament_index/resource_index/package_run_dependencies/mobile_manipulator\n'}
+[234.741333] (mobile_manipulator) StdoutLine: {'line': b'-- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/mobile_manipulator/share/ament_index/resource_index/parent_prefix_path/mobile_manipulator\n'}
+[234.742785] (mobile_manipulator) StdoutLine: {'line': b'-- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/mobile_manipulator/share/mobile_manipulator/environment/ament_prefix_path.sh\n'}
+[234.743998] (mobile_manipulator) StdoutLine: {'line': b'-- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/mobile_manipulator/share/mobile_manipulator/environment/ament_prefix_path.dsv\n'}
+[234.745462] (mobile_manipulator) StdoutLine: {'line': b'-- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/mobile_manipulator/share/mobile_manipulator/environment/path.sh\n'}
+[234.746640] (mobile_manipulator) StdoutLine: {'line': b'-- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/mobile_manipulator/share/mobile_manipulator/environment/path.dsv\n'}
+[234.748477] (mobile_manipulator) StdoutLine: {'line': b'-- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/mobile_manipulator/share/mobile_manipulator/local_setup.bash\n'}
+[234.750424] (mobile_manipulator) StdoutLine: {'line': b'-- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/mobile_manipulator/share/mobile_manipulator/local_setup.sh\n'}
+[234.751514] (mobile_manipulator) StdoutLine: {'line': b'-- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/mobile_manipulator/share/mobile_manipulator/local_setup.zsh\n'}
+[234.752843] (mobile_manipulator) StdoutLine: {'line': b'-- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/mobile_manipulator/share/mobile_manipulator/local_setup.dsv\n'}
+[234.753538] (mobile_manipulator) StdoutLine: {'line': b'-- Symlinking: /home/polaris0x45/ros2_ws/install/mobile_manipulator/share/mobile_manipulator/package.dsv\n'}
+[234.782624] (-) TimerEvent: {}
+[234.791204] (mobile_manipulator) StdoutLine: {'line': b'-- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/mobile_manipulator/share/ament_index/resource_index/packages/mobile_manipulator\n'}
+[234.792204] (mobile_manipulator) StdoutLine: {'line': b'-- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/mobile_manipulator/share/mobile_manipulator/cmake/mobile_manipulatorConfig.cmake\n'}
+[234.793113] (mobile_manipulator) StdoutLine: {'line': b'-- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/mobile_manipulator/share/mobile_manipulator/cmake/mobile_manipulatorConfig-version.cmake\n'}
+[234.794258] (mobile_manipulator) StdoutLine: {'line': b'-- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/mobile_manipulator/share/mobile_manipulator/package.xml\n'}
+[234.801964] (mobile_manipulator) CommandEnded: {'returncode': 0}
+[234.854902] (mobile_manipulator) JobEnded: {'identifier': 'mobile_manipulator', 'rc': 0}
+[234.858763] (-) EventReactorShutdown: {}

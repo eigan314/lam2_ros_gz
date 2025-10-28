@@ -1,0 +1,69 @@
+[1.946s] Invoking command in '/home/polaris0x45/ros2_ws/build/follower': PYTHONPATH=/home/polaris0x45/ros2_ws/build/follower/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/polaris0x45/ros2_ws/install/follower/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/polaris0x45/ros2_ws/build/follower/build
+[2.491s] /usr/lib/python3/dist-packages/setuptools/dist.py:723: UserWarning: Usage of dash-separated 'script-dir' will not be supported in future versions. Please use the underscore name 'script_dir' instead
+[2.491s]   warnings.warn(
+[2.551s] running develop
+[2.905s] Removing /home/polaris0x45/ros2_ws/install/follower/lib/python3.10/site-packages/follower.egg-link (link to .)
+[3.005s] Invoked command in '/home/polaris0x45/ros2_ws/build/follower' returned '0': PYTHONPATH=/home/polaris0x45/ros2_ws/build/follower/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/polaris0x45/ros2_ws/install/follower/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/polaris0x45/ros2_ws/build/follower/build
+[3.009s] Invoking command in '/home/polaris0x45/ros2_ws/src/follower': PYTHONPATH=/home/polaris0x45/ros2_ws/build/follower/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/polaris0x45/ros2_ws/install/follower/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/follower build --build-base /home/polaris0x45/ros2_ws/build/follower/build install --record /home/polaris0x45/ros2_ws/build/follower/install.log --install-scripts $base/lib/follower --single-version-externally-managed install_data --force
+[3.513s] /usr/lib/python3/dist-packages/setuptools/dist.py:723: UserWarning: Usage of dash-separated 'script-dir' will not be supported in future versions. Please use the underscore name 'script_dir' instead
+[3.513s]   warnings.warn(
+[3.534s] running egg_info
+[3.535s] writing ../../build/follower/follower.egg-info/PKG-INFO
+[3.536s] writing dependency_links to ../../build/follower/follower.egg-info/dependency_links.txt
+[3.536s] writing entry points to ../../build/follower/follower.egg-info/entry_points.txt
+[3.537s] writing requirements to ../../build/follower/follower.egg-info/requires.txt
+[3.537s] writing top-level names to ../../build/follower/follower.egg-info/top_level.txt
+[3.549s] reading manifest file '../../build/follower/follower.egg-info/SOURCES.txt'
+[3.551s] adding license file 'NOTICE'
+[3.553s] writing manifest file '../../build/follower/follower.egg-info/SOURCES.txt'
+[3.553s] running build
+[3.553s] running build_py
+[3.554s] copying follower/test_topic.py -> /home/polaris0x45/ros2_ws/build/follower/build/lib/follower
+[3.556s] copying follower/__init__.py -> /home/polaris0x45/ros2_ws/build/follower/build/lib/follower
+[3.557s] copying follower/follower_node.py -> /home/polaris0x45/ros2_ws/build/follower/build/lib/follower
+[3.558s] running install
+[3.559s] running install_lib
+[3.561s] creating /home/polaris0x45/ros2_ws/install/follower/lib/python3.10/site-packages/follower
+[3.564s] copying /home/polaris0x45/ros2_ws/build/follower/build/lib/follower/test_topic.py -> /home/polaris0x45/ros2_ws/install/follower/lib/python3.10/site-packages/follower
+[3.564s] copying /home/polaris0x45/ros2_ws/build/follower/build/lib/follower/__init__.py -> /home/polaris0x45/ros2_ws/install/follower/lib/python3.10/site-packages/follower
+[3.564s] copying /home/polaris0x45/ros2_ws/build/follower/build/lib/follower/follower_node.py -> /home/polaris0x45/ros2_ws/install/follower/lib/python3.10/site-packages/follower
+[3.565s] byte-compiling /home/polaris0x45/ros2_ws/install/follower/lib/python3.10/site-packages/follower/test_topic.py to test_topic.cpython-310.pyc
+[3.568s] byte-compiling /home/polaris0x45/ros2_ws/install/follower/lib/python3.10/site-packages/follower/__init__.py to __init__.cpython-310.pyc
+[3.570s] byte-compiling /home/polaris0x45/ros2_ws/install/follower/lib/python3.10/site-packages/follower/follower_node.py to follower_node.cpython-310.pyc
+[3.576s] running install_data
+[3.576s] copying resource/follower -> /home/polaris0x45/ros2_ws/install/follower/share/ament_index/resource_index/packages
+[3.577s] copying package.xml -> /home/polaris0x45/ros2_ws/install/follower/share/follower
+[3.578s] copying launch/bringup.launch.py -> /home/polaris0x45/ros2_ws/install/follower/share/follower
+[3.581s] copying launch/new_track.launch.py -> /home/polaris0x45/ros2_ws/install/follower/share/follower
+[3.583s] copying launch/simple_panda_follower.launch.py -> /home/polaris0x45/ros2_ws/install/follower/share/follower
+[3.585s] copying launch/panda_and_follower.launch.py -> /home/polaris0x45/ros2_ws/install/follower/share/follower
+[3.586s] copying worlds/new_track.world -> /home/polaris0x45/ros2_ws/install/follower/share/follower
+[3.586s] copying models/gates/gate2/model.sdf -> /home/polaris0x45/ros2_ws/install/follower/share/follower/models/gates/gate2
+[3.588s] copying models/gates/gate2/model.config -> /home/polaris0x45/ros2_ws/install/follower/share/follower/models/gates/gate2
+[3.589s] copying models/gates/gate3/model.sdf -> /home/polaris0x45/ros2_ws/install/follower/share/follower/models/gates/gate3
+[3.590s] copying models/gates/gate3/model.config -> /home/polaris0x45/ros2_ws/install/follower/share/follower/models/gates/gate3
+[3.591s] copying models/gates/gate1/model.sdf -> /home/polaris0x45/ros2_ws/install/follower/share/follower/models/gates/gate1
+[3.592s] copying models/gates/gate1/model.config -> /home/polaris0x45/ros2_ws/install/follower/share/follower/models/gates/gate1
+[3.593s] copying models/custom_turtlebot/model.sdf -> /home/polaris0x45/ros2_ws/install/follower/share/follower/models/custom_turtlebot
+[3.595s] copying models/custom_turtlebot/NOTICE -> /home/polaris0x45/ros2_ws/install/follower/share/follower/models/custom_turtlebot
+[3.596s] copying models/custom_turtlebot/model.config -> /home/polaris0x45/ros2_ws/install/follower/share/follower/models/custom_turtlebot
+[3.597s] copying models/custom_turtlebot/old_model.sdf -> /home/polaris0x45/ros2_ws/install/follower/share/follower/models/custom_turtlebot
+[3.599s] copying models/custom_turtlebot/LICENSE -> /home/polaris0x45/ros2_ws/install/follower/share/follower/models/custom_turtlebot
+[3.599s] copying models/custom_turtlebot/meshes/tire.dae -> /home/polaris0x45/ros2_ws/install/follower/share/follower/models/custom_turtlebot/meshes
+[3.601s] copying models/custom_turtlebot/meshes/lds.dae -> /home/polaris0x45/ros2_ws/install/follower/share/follower/models/custom_turtlebot/meshes
+[3.602s] copying models/custom_turtlebot/meshes/waffle_pi_base.dae -> /home/polaris0x45/ros2_ws/install/follower/share/follower/models/custom_turtlebot/meshes
+[3.604s] copying models/screen/model.sdf -> /home/polaris0x45/ros2_ws/install/follower/share/follower/models/screen
+[3.613s] copying models/screen/model.config -> /home/polaris0x45/ros2_ws/install/follower/share/follower/models/screen
+[3.615s] copying models/screen/meshes/screen.STL -> /home/polaris0x45/ros2_ws/install/follower/share/follower/models/screen/meshes
+[3.616s] copying models/track2/model.sdf -> /home/polaris0x45/ros2_ws/install/follower/share/follower/models/track2
+[3.618s] copying models/track2/model.config -> /home/polaris0x45/ros2_ws/install/follower/share/follower/models/track2
+[3.618s] copying models/track2/materials/textures/Track2.png -> /home/polaris0x45/ros2_ws/install/follower/share/follower/models/track2/materials/textures
+[3.620s] copying models/track2/materials/textures/original_track.png -> /home/polaris0x45/ros2_ws/install/follower/share/follower/models/track2/materials/textures
+[3.622s] copying models/track2/materials/scripts/track.material -> /home/polaris0x45/ros2_ws/install/follower/share/follower/models/track2/materials/scripts
+[3.623s] running install_egg_info
+[3.628s] Copying ../../build/follower/follower.egg-info to /home/polaris0x45/ros2_ws/install/follower/lib/python3.10/site-packages/follower-0.0.0-py3.10.egg-info
+[3.636s] running install_scripts
+[3.680s] Installing follower_node script to /home/polaris0x45/ros2_ws/install/follower/lib/follower
+[3.681s] Installing tester script to /home/polaris0x45/ros2_ws/install/follower/lib/follower
+[3.682s] writing list of installed files to '/home/polaris0x45/ros2_ws/build/follower/install.log'
+[3.774s] Invoked command in '/home/polaris0x45/ros2_ws/src/follower' returned '0': PYTHONPATH=/home/polaris0x45/ros2_ws/build/follower/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/polaris0x45/ros2_ws/install/follower/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/follower build --build-base /home/polaris0x45/ros2_ws/build/follower/build install --record /home/polaris0x45/ros2_ws/build/follower/install.log --install-scripts $base/lib/follower --single-version-externally-managed install_data --force

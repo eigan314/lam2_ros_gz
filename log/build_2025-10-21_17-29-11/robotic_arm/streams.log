@@ -1,0 +1,102 @@
+[0.036s] Invoking command in '/home/polaris0x45/ros2_ws/build/robotic_arm': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/polaris0x45/ros2_ws/install/robotic_arms_control:/home/polaris0x45/ros2_ws/install/follower:/opt/ros/humble /usr/bin/cmake --build /home/polaris0x45/ros2_ws/build/robotic_arm -- -j16 -l16
+[0.100s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.414s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.432s] -- Found rclcpp: 16.0.15 (/opt/ros/humble/share/rclcpp/cmake)
+[0.838s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.843s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.856s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.877s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.903s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.970s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.974s] -- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[6.753s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[6.848s] -- Found geometry_msgs: 4.9.0 (/opt/ros/humble/share/geometry_msgs/cmake)
+[6.871s] -- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)
+[6.904s] -- Found trajectory_msgs: 4.9.0 (/opt/ros/humble/share/trajectory_msgs/cmake)
+[6.936s] -- Found control_msgs: 4.8.0 (/opt/ros/humble/share/control_msgs/cmake)
+[7.043s] -- Found tf2: 0.25.16 (/opt/ros/humble/share/tf2/cmake)
+[7.052s] -- Found tf2_ros: 0.25.16 (/opt/ros/humble/share/tf2_ros/cmake)
+[7.156s] -- Found robot_state_publisher: 3.0.3 (/opt/ros/humble/share/robot_state_publisher/cmake)
+[7.164s] -- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+[7.166s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[8.501s] -- Found gazebo_ros: 3.9.0 (/opt/ros/humble/share/gazebo_ros/cmake)
+[8.577s] -- Found DART: /usr/include (Required is at least version "6.6") found components: dart 
+[8.648s] -- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found version "3.12.4") 
+[8.651s] -- Looking for ignition-math6 -- found version 6.15.1
+[8.661s] -- Searching for dependencies of ignition-math6
+[8.663s] -- Looking for OGRE...
+[8.677s] -- Found Ogre Ghadamon (1.9.0)
+[8.677s] -- Found OGRE: optimized;/usr/lib/x86_64-linux-gnu/libOgreMain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreMain.so
+[8.698s] -- Looking for OGRE_Paging...
+[8.698s] -- Found OGRE_Paging: optimized;/usr/lib/x86_64-linux-gnu/libOgrePaging.so;debug;/usr/lib/x86_64-linux-gnu/libOgrePaging.so
+[8.699s] -- Looking for OGRE_Terrain...
+[8.699s] -- Found OGRE_Terrain: optimized;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so
+[8.699s] -- Looking for OGRE_Property...
+[8.699s] -- Found OGRE_Property: optimized;/usr/lib/x86_64-linux-gnu/libOgreProperty.so;debug;/usr/lib/x86_64-linux-gnu/libOgreProperty.so
+[8.699s] -- Looking for OGRE_RTShaderSystem...
+[8.699s] -- Found OGRE_RTShaderSystem: optimized;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so;debug;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so
+[8.700s] -- Looking for OGRE_Volume...
+[8.700s] -- Found OGRE_Volume: optimized;/usr/lib/x86_64-linux-gnu/libOgreVolume.so;debug;/usr/lib/x86_64-linux-gnu/libOgreVolume.so
+[8.700s] -- Looking for OGRE_Overlay...
+[8.700s] -- Found OGRE_Overlay: optimized;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so;debug;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so
+[38.217s] -- Looking for ignition-math6 -- found version 6.15.1
+[38.218s] -- Looking for ignition-transport8 -- found version 8.2.1
+[38.219s] -- Searching for dependencies of ignition-transport8
+[39.729s] -- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found suitable version "3.12.4", minimum required is "3") 
+[41.191s] -- Config-file not installed for ZeroMQ -- checking for pkg-config
+[41.204s] -- Checking for module 'libzmq >= 4'
+[41.241s] --   Found libzmq , version 4.3.4
+[41.360s] -- Checking for module 'uuid'
+[41.398s] --   Found uuid, version 2.37.2
+[41.492s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[41.492s] -- Searching for dependencies of ignition-msgs5
+[42.903s] -- Looking for ignition-math6 -- found version 6.15.1
+[42.918s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[42.919s] -- Looking for ignition-common3 -- found version 3.14.0
+[42.920s] -- Searching for dependencies of ignition-common3
+[42.921s] -- Looking for dlfcn.h - found
+[42.921s] -- Looking for libdl - found
+[43.083s] -- Searching for <ignition-common3> component [graphics]
+[43.084s] -- Looking for ignition-common3-graphics -- found version 3.14.0
+[43.085s] -- Searching for dependencies of ignition-common3-graphics
+[43.086s] -- Looking for ignition-math6 -- found version 6.15.1
+[43.088s] -- Looking for ignition-fuel_tools4 -- found version 4.4.0
+[43.089s] -- Searching for dependencies of ignition-fuel_tools4
+[44.922s] -- Checking for module 'jsoncpp'
+[44.958s] --   Found jsoncpp, version 1.9.5
+[45.063s] -- Checking for module 'libzip'
+[45.099s] --   Found libzip, version 1.7.3
+[45.191s] -- Looking for ignition-common3 -- found version 3.14.0
+[45.192s] -- Looking for ignition-math6 -- found version 6.15.1
+[45.193s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[45.196s] -- Gazebo version: 11.10
+[45.198s] -- Found gazebo_ros2_control: 0.4.10 (/opt/ros/humble/share/gazebo_ros2_control/cmake)
+[45.309s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[45.481s] -- Added test 'copyright' to check source files copyright and LICENSE
+[45.487s] -- Added test 'lint_cmake' to check CMake code style
+[45.493s] -- Added test 'xmllint' to check XML markup files
+[45.495s] -- Configuring done
+[45.517s] -- Generating done
+[45.527s] -- Build files have been written to: /home/polaris0x45/ros2_ws/build/robotic_arm
+[45.620s] Invoked command in '/home/polaris0x45/ros2_ws/build/robotic_arm' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/polaris0x45/ros2_ws/install/robotic_arms_control:/home/polaris0x45/ros2_ws/install/follower:/opt/ros/humble /usr/bin/cmake --build /home/polaris0x45/ros2_ws/build/robotic_arm -- -j16 -l16
+[45.646s] Invoking command in '/home/polaris0x45/ros2_ws/build/robotic_arm': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/polaris0x45/ros2_ws/install/robotic_arms_control:/home/polaris0x45/ros2_ws/install/follower:/opt/ros/humble /usr/bin/cmake --install /home/polaris0x45/ros2_ws/build/robotic_arm
+[45.664s] -- Install configuration: ""
+[45.665s] -- Execute custom install script
+[45.667s] -- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/robotic_arm/share/robotic_arm//models/simple_arm/model.config
+[45.667s] -- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/robotic_arm/share/robotic_arm//models/simple_arm/model.sdf
+[45.668s] -- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/robotic_arm/share/ament_index/resource_index/package_run_dependencies/robotic_arm
+[45.670s] -- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/robotic_arm/share/ament_index/resource_index/parent_prefix_path/robotic_arm
+[45.670s] -- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/robotic_arm/share/robotic_arm/environment/ament_prefix_path.sh
+[45.671s] -- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/robotic_arm/share/robotic_arm/environment/ament_prefix_path.dsv
+[45.671s] -- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/robotic_arm/share/robotic_arm/environment/path.sh
+[45.671s] -- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/robotic_arm/share/robotic_arm/environment/path.dsv
+[45.671s] -- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/robotic_arm/share/robotic_arm/local_setup.bash
+[45.672s] -- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/robotic_arm/share/robotic_arm/local_setup.sh
+[45.673s] -- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/robotic_arm/share/robotic_arm/local_setup.zsh
+[45.673s] -- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/robotic_arm/share/robotic_arm/local_setup.dsv
+[45.674s] -- Symlinking: /home/polaris0x45/ros2_ws/install/robotic_arm/share/robotic_arm/package.dsv
+[45.695s] -- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/robotic_arm/share/ament_index/resource_index/packages/robotic_arm
+[45.696s] -- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/robotic_arm/share/robotic_arm/cmake/robotic_armConfig.cmake
+[45.696s] -- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/robotic_arm/share/robotic_arm/cmake/robotic_armConfig-version.cmake
+[45.696s] -- Up-to-date symlink: /home/polaris0x45/ros2_ws/install/robotic_arm/share/robotic_arm/package.xml
+[45.703s] Invoked command in '/home/polaris0x45/ros2_ws/build/robotic_arm' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/polaris0x45/ros2_ws/install/robotic_arms_control:/home/polaris0x45/ros2_ws/install/follower:/opt/ros/humble /usr/bin/cmake --install /home/polaris0x45/ros2_ws/build/robotic_arm
